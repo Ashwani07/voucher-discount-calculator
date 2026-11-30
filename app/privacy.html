@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>VouchWise Privacy Policy</title>
+<meta name="description" content="How the VouchWise app handles your data.">
+<style>
+  :root {
+    --bg: #fafbfc; --ink: #17212b; --muted: #55626f; --line: #dde3e8; --accent: #0f7a63; --accent-ink: #0b5e4c;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0e151b; --ink: #e6ecf1; --muted: #9aa8b4; --line: #26323c; --accent: #3cc2a0; --accent-ink: #6fdcc1; }
+  }
+  *, *::before, *::after { box-sizing: inherit; }
+  html { color-scheme: light dark; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.65 Charter, "Iowan Old Style", Georgia, "Times New Roman", serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  header { margin-bottom: 2rem; }
+  .brand { font: 700 1.05rem/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--accent); letter-spacing: 0.01em; }
+  .brand span { color: var(--ink); }
+  h1, h2 { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.25; }
+  h1 { font-size: 2rem; margin: 1.25rem 0 0.35rem; }
+  h2 { font-size: 1.2rem; margin: 2.2rem 0 0.5rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+  p, ul { margin: 0.7rem 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.35rem 0; }
+  .meta { color: var(--muted); font-size: 0.95rem; margin: 0; }
+  .lead { font-size: 1.15rem; }
+  a { color: var(--accent-ink); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  nav { margin-top: 1rem; font: 0.95rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">Vouch<span>Wise</span></div>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated: 29 November 2026</p>
+  <nav><a href="/app/delete-account">How to delete your account and data</a></nav>
+</header>
+
+<p class="lead">VouchWise is a personal finance ledger for gift vouchers, split payments and credit card bills. This page explains what the app stores, where it goes and how you can delete it.</p>
+<p>VouchWise (“the app”) is published by Ashwani Jindal, India (“we”). Contact: <a href="mailto:vouchwise.feedback@gmail.com">vouchwise.feedback@gmail.com</a>.</p>
+
+<h2>1. What the app stores</h2>
+<p>Only what you enter or import yourself: transactions, notes, categories and budgets, payment method names (banks, cards, wallets, cash), the last digits of a card or account if you choose to add them, gift voucher details including voucher codes and PINs you type in, and account names such as Personal or Spouse.</p>
+<p>The app never asks for full card numbers, bank passwords, UPI PINs or OTPs.</p>
+
+<h2>2. Permissions</h2>
+<p>The app asks for no sensitive permissions. It does not read your SMS, contacts, location, camera, microphone, photos or files. It uses internet access and network-state access only. A bank message is processed only when you paste or share its text into the app yourself.</p>
+
+<h2>3. Where your data lives</h2>
+<ul>
+  <li><strong>On your phone.</strong> The app keeps a local copy of your data on the device so you can log expenses and use vouchers even without an internet connection. If you want your data to stay strictly on your phone at all times, turn on Flight Mode in Settings (Cloud & Data Tools).</li>
+  <li><strong>In the cloud.</strong> When online (unless Flight Mode is turned on in the app), your data syncs to Google Firebase (Cloud Firestore) under your own account - either your Google account or an anonymous account created when you choose Start fresh - separated from every other user. It is encrypted in transit and at rest by Google. It is not end-to-end encrypted, so the operator of the project could technically access it. We do not look at it and we do not sell it.</li>
+  <li><strong>Sign-in.</strong> Google Sign-In (we receive your Google account identifier and e-mail address), or an anonymous account if you choose Start fresh without signing in.</li>
+</ul>
+
+<h2>4. Optional smart text parsing</h2>
+<p>Most bank messages are read on your phone and never leave it. When a pasted message cannot be read confidently on the phone, the app may send a cleaned-up copy of the text to our server, which asks the Google Gemini API to pick out the amount, merchant, category, date, whether it was a debit or a credit, and the last 3 or 4 digits of the card or account. Google’s terms for the Gemini API apply to this step.</p>
+<p>Before anything is sent, the phone removes full card and account numbers (9 or more digits), phone numbers, e-mail addresses, UPI ids, OTPs and PINs. Your payment method names, saved last digits and SMS names are never sent. Matching the result to your payment method happens only on your phone. The text is used to produce the result and is not added to your VouchWise data.</p>
+
+<h2>5. What we do not do</h2>
+<p>We do not sell or rent your data, show ads, build advertising profiles, or share your data with banks, lenders or advertisers.</p>
+
+<h2>6. Keeping and deleting your data</h2>
+<p>Your data stays until you delete it. In the app, <strong>Delete account and all data</strong> (Cloud &amp; Data Tools, Advanced, Danger Zone) permanently removes your cloud data and your sign-in account and clears the data on the device. You can also ask us to delete your data by writing to <a href="mailto:vouchwise.feedback@gmail.com">vouchwise.feedback@gmail.com</a> from the e-mail address you signed in with. We act within 30 days. Backup files you export yourself are under your control. Full steps are on the <a href="/app/delete-account">account deletion page</a>.</p>
+
+<h2>7. Security</h2>
+<p>Data travels over HTTPS only. Cloud access rules let each signed-in user read and write only their own data. Voucher codes and PINs stay hidden on screen until you reveal them, and the clipboard is cleared 45 seconds after you copy one. You can turn on screen-capture protection in Settings.</p>
+
+<h2>8. Your rights</h2>
+<p>You can view, correct, export (Export JSON or CSV) and delete your data inside the app. Under India’s Digital Personal Data Protection Act, 2023, you may also contact us about your personal data or raise a grievance at <a href="mailto:vouchwise.feedback@gmail.com">vouchwise.feedback@gmail.com</a>.</p>
+
+<h2>9. Children</h2>
+<p>The app is for adults and is not directed at children under 18.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, we will update the date at the top and, for material changes, tell you in the app.</p>
+
+<footer>VouchWise Labs · <a href="mailto:vouchwise.feedback@gmail.com">vouchwise.feedback@gmail.com</a></footer>
+</main>
+</body>
+</html>
