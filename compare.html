@@ -26,7 +26,7 @@
     font-family:'Inter',sans-serif;
     padding:32px 20px 60px;
   }
-  .wrap{max-width:960px;margin:0 auto;}
+  .wrap{max-width:1180px;margin:0 auto;}
 
   h1{
     font-family:'Space Grotesk',sans-serif;
@@ -142,10 +142,10 @@
     border-radius:6px;
     padding:18px;
     display:grid;
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:1fr 1fr 1fr;
     gap:16px;
   }
-  @media(max-width:640px){.selector-panel{grid-template-columns:1fr;}}
+  @media(max-width:900px){.selector-panel{grid-template-columns:1fr;}}
 
   select, input[type=number]{
     font-family:'IBM Plex Mono',monospace;
@@ -171,18 +171,93 @@
     border-radius:6px;
     padding:18px;
     display:grid;
-    grid-template-columns:repeat(3, 1fr);
+    grid-template-columns:repeat(4, 1fr);
     gap:14px;
   }
-  @media(max-width:640px){.spend-panel{grid-template-columns:1fr 1fr;}}
+  @media(max-width:900px){.spend-panel{grid-template-columns:1fr 1fr;}}
+
+  .options-bar{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    align-items:center;
+    margin-top:10px;
+    padding:10px 14px;
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:6px;
+    font-size:12.5px;
+  }
+  .options-bar label{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    cursor:pointer;
+    color:var(--ink);
+  }
+  .options-bar input[type=checkbox]{
+    width:15px;
+    height:15px;
+    accent-color:var(--ink);
+    cursor:pointer;
+  }
+
+  .crossover-strip{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:10px;
+    margin-bottom:14px;
+  }
+  @media(max-width:900px){.crossover-strip{grid-template-columns:1fr 1fr;}}
+  .crossover-card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-top:3px solid var(--good);
+    border-radius:6px;
+    padding:10px 12px;
+  }
+  .crossover-spend{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    color:var(--ink-soft);
+    margin-bottom:4px;
+  }
+  .crossover-winner{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:13.5px;
+    font-weight:700;
+    color:var(--ink);
+    margin-bottom:2px;
+  }
+  .crossover-val{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    color:var(--good);
+    font-weight:600;
+  }
 
   .two-col-grid{
     display:grid;
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:1fr 1fr 1fr;
     gap:16px;
     align-items:start;
   }
-  @media(max-width:640px){.two-col-grid{grid-template-columns:1fr;}}
+  @media(max-width:900px){.two-col-grid{grid-template-columns:1fr;}}
+  .col-cell.winner-cell{
+    border-color:var(--good);
+    box-shadow:0 0 0 1px rgba(30,107,62,0.18);
+  }
+  .winner-pill{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10px;
+    background:#e6f4ec;
+    color:var(--good);
+    border:1px solid #b6dfc5;
+    padding:2px 6px;
+    border-radius:3px;
+    font-weight:600;
+    white-space:nowrap;
+  }
 
   .col-cell{
     background:var(--paper-card);
@@ -419,7 +494,7 @@
 <div class="wrap">
 
   <h1>Compare Cards — The Real Rate</h1>
-  <p class="subtitle">Pick two cards, enter your spend by category, see Year 1 vs Year 2+ net value — including exclusions and category-level fees, not just the headline reward rate.</p>
+  <p class="subtitle">Pick up to three cards, enter your spend by category (including Travel), and see Year 1 vs Year 2+ net value — including GST on fees, voucher milestones, exclusions, and crossover spend tiers.</p>
 
   <div class="section-label">Quick start — by scenario</div>
   <div class="scenario-row" id="scenarioRow"></div>
@@ -459,26 +534,44 @@
         <select id="variantSelectB"></select>
       </div>
     </div>
+    <div>
+      <div class="field-group">
+        <label for="cardSelectC">Card C</label>
+        <select id="cardSelectC"></select>
+      </div>
+      <div class="field-group variant-row" id="variantRowC">
+        <label for="variantSelectC">Network variant</label>
+        <select id="variantSelectC"></select>
+      </div>
+    </div>
   </div>
   <div class="two-col-grid" id="headerRow"></div>
 
   <div class="section-label">Your annual spend, by category</div>
   <div class="spend-panel">
-    <div class="field-group"><label for="spendGeneral">General spend (₹)</label><input type="number" id="spendGeneral" value="500000" step="10000"></div>
+    <div class="field-group"><label for="spendGeneral">General / Offline spend (₹)</label><input type="number" id="spendGeneral" value="700000" step="10000"></div>
+    <div class="field-group"><label for="spendTravel">Travel — flights / hotels / portals (₹)</label><input type="number" id="spendTravel" value="300000" step="10000"></div>
     <div class="field-group"><label for="spendRent">Rent (₹)</label><input type="number" id="spendRent" value="0" step="5000"></div>
     <div class="field-group"><label for="spendFuel">Fuel (₹)</label><input type="number" id="spendFuel" value="0" step="1000"></div>
     <div class="field-group"><label for="spendUtility">Utility bills (₹)</label><input type="number" id="spendUtility" value="0" step="5000"></div>
     <div class="field-group"><label for="spendInsurance">Insurance (₹)</label><input type="number" id="spendInsurance" value="0" step="5000"></div>
     <div class="field-group"><label for="spendInternational">International spend (₹)</label><input type="number" id="spendInternational" value="0" step="5000"></div>
   </div>
+  <div class="options-bar">
+    <label><input type="checkbox" id="optIncludeGst" checked> Include 18% GST on fees (e.g. ₹10,000 → ₹11,800)</label>
+    <label><input type="checkbox" id="optIncludeVouchers" checked> Count milestone vouchers in Net Value (e.g. Regalia Gold flight/quarterly vouchers)</label>
+  </div>
+
+  <div class="section-label">Winner across spend tiers (Year 2+, preserving your Travel/Offline ratio)</div>
+  <div class="crossover-strip" id="crossoverStrip"></div>
 
   <div class="section-label">Net value ledger</div>
   <div class="two-col-grid" id="ledgerRow"></div>
 
-  <div class="section-label">Net value at preset spend levels (general spend only — click a row to load it above)</div>
+  <div class="section-label">Net value at preset spend levels (preserves Travel/Offline ratio — click a row to load it above)</div>
   <table id="presetTable">
     <thead>
-      <tr><th>Annual spend</th><th>Card A — Yr 1</th><th>Card A — Yr 2+</th><th>Card B — Yr 1</th><th>Card B — Yr 2+</th></tr>
+      <tr id="tableHeadRow"><th>Annual spend</th><th>Card A — Yr 1</th><th>Card A — Yr 2+</th><th>Card B — Yr 1</th><th>Card B — Yr 2+</th><th>Card C — Yr 1</th><th>Card C — Yr 2+</th></tr>
     </thead>
     <tbody id="tableBody"></tbody>
   </table>

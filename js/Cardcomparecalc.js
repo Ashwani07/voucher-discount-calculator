@@ -97,10 +97,17 @@ export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCate
       }
     }
 
-    const categoryValue = factor === null ? null : amount * (baseRate / 100) * pointValue * factor;
+    let categoryRate = baseRate;
+    if (category === 'travel' && cardProfile.travel_reward_multiplier !== null && cardProfile.travel_reward_multiplier !== undefined) {
+      categoryRate = cardProfile.travel_reward_multiplier;
+    } else if (category === 'international_spend' && cardProfile.international_reward_multiplier !== null && cardProfile.international_reward_multiplier !== undefined) {
+      categoryRate = cardProfile.international_reward_multiplier;
+    }
+
+    const categoryValue = factor === null ? null : amount * (categoryRate / 100) * pointValue * factor;
     if (categoryValue !== null) result.rewardValue += categoryValue;
 
-    result.categoryBreakdown.push({ category, amount, factor, value: categoryValue });
+    result.categoryBreakdown.push({ category, amount, rate: categoryRate, factor, value: categoryValue });
   }
 
   return result;
@@ -110,13 +117,14 @@ export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCate
  * Calculate fees for a given year. Year 1 includes the joining fee;
  * annual fee applies unless the spend threshold waives it.
  */
-export function calculateFees(cardProfile, annualSpend, year) {
+export function calculateFees(cardProfile, annualSpend, year, options = {}) {
   const feeWaived = cardProfile.waiver_spend_threshold
     ? annualSpend >= cardProfile.waiver_spend_threshold
     : cardProfile.annual_fee === 0; // structurally free cards (no threshold, always 0)
 
-  const joiningFee = year === 1 ? (cardProfile.joining_fee || 0) : 0;
-  const annualFee = year === 1 ? 0 : (feeWaived ? 0 : (cardProfile.annual_fee || 0));
+  const gstMultiplier = (options.includeGst && cardProfile.fees_gst_inclusive === false) ? 1.18 : 1;
+  const joiningFee = year === 1 ? Math.round((cardProfile.joining_fee || 0) * gstMultiplier) : 0;
+  const annualFee = year === 1 ? 0 : (feeWaived ? 0 : Math.round((cardProfile.annual_fee || 0) * gstMultiplier));
 
   return { joiningFee, annualFee, totalFees: joiningFee + annualFee, feeWaived };
 }
@@ -129,11 +137,11 @@ export function calculateFees(cardProfile, annualSpend, year) {
  * intentionally excluded from the rupee total; they're real value,
  * just not ones this calculator prices.
  */
-export function calculateOfferValue(offersForCard, annualSpend, year) {
+export function calculateOfferValue(offersForCard, annualSpend, year, options = {}) {
   let value = 0;
   let uncountedOfferCount = 0; // offers with no numeric value, e.g. "unlimited lounge access"
   let expiredOfferCount = 0; // vendor offers past valid_until — excluded from value, tracked separately
-  let voucherOfferCount = 0; // conditional/merchant-specific value (vouchers, discounts) — shown in "What you get" with their figure, but NOT summed into the net ledger, since face value isn't guaranteed cash-equivalent the way a points-to-statement-credit redemption is
+  let voucherOfferCount = 0; // conditional/merchant-specific value (vouchers, discounts) — shown in "What you get" with their figure, but NOT summed into the net ledger unless options.includeVouchers is enabled
   const applied = [];
 
   for (const offer of offersForCard) {
@@ -142,9 +150,9 @@ export function calculateOfferValue(offersForCard, annualSpend, year) {
       continue; // expired vendor offers contribute zero — never count stale value as if current
     }
 
-    if (offer.value_type === 'voucher') {
+    if (offer.value_type === 'voucher' && (!options.includeVouchers || offer.offer_source === 'vendor_offer')) {
       voucherOfferCount++;
-      continue; // conditional/voucher value — descriptive only, never added to the ledger total
+      continue; // conditional/voucher value — descriptive only unless voucher milestones are toggled on
     }
 
     if (offer.estimated_value_inr === null || offer.estimated_value_inr === undefined) {
@@ -182,12 +190,12 @@ export function calculateOfferValue(offersForCard, annualSpend, year) {
 /**
  * Full net-value calculation for one card, one year.
  */
-export function calculateNetValue(cardProfile, exclusionsForCard, offersForCard, spendByCategory, year, variantNetwork) {
+export function calculateNetValue(cardProfile, exclusionsForCard, offersForCard, spendByCategory, year, variantNetwork, options = {}) {
   const annualSpend = Object.values(spendByCategory).reduce((a, b) => a + (b || 0), 0);
 
   const rewards = calculateRewardValue(cardProfile, exclusionsForCard, spendByCategory, variantNetwork);
-  const fees = calculateFees(cardProfile, annualSpend, year);
-  const offerResult = calculateOfferValue(offersForCard, annualSpend, year);
+  const fees = calculateFees(cardProfile, annualSpend, year, options);
+  const offerResult = calculateOfferValue(offersForCard, annualSpend, year, options);
 
   const netValue = rewards.rewardValue + offerResult.value - fees.totalFees - rewards.extraFees;
 

@@ -12,6 +12,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const ENTRIES_DIR = './cardCompareEntries';
 const OUT_FILE = './js/cardCompareGeneratedData.js';
@@ -23,7 +24,7 @@ const exclusions = [];
 const offers = [];
 
 for (const file of files) {
-  const mod = await import(path.resolve(ENTRIES_DIR, file));
+  const mod = await import(pathToFileURL(path.resolve(ENTRIES_DIR, file)).href);
   if (!mod.cardProfile) {
     console.warn(`WARNING: ${file} has no cardProfile export \u2014 skipped.`);
     continue;

@@ -42,12 +42,13 @@ export function cardMatchesBucketFilter(card, filterValue) {
 export const scenarios = [
   {
     id: 'frequent-flyer',
-    label: 'Frequent flyer',
-    description: 'Heavy travel spend, lounge access matters most',
+    label: 'Frequent flyer (30/70)',
+    description: '30% travel + 70% offline spend on ₹10L/yr — compares Atlas, Regalia Gold & TravelOne',
     tagFilter: ['travel', 'lounge-access'],
-    spend: { general: 400000, rent: 0, fuel: 0, utility_bill_via_app: 0, insurance_premium: 0, international_spend: 200000 },
-    suggestedCardA: 'hdfc_regalia_gold',
-    suggestedCardB: 'icici_times_black'
+    spend: { general: 700000, travel: 300000, rent: 0, fuel: 0, utility_bill_via_app: 0, insurance_premium: 0, international_spend: 0 },
+    suggestedCardA: 'axis_atlas',
+    suggestedCardB: 'hdfc_regalia_gold',
+    suggestedCardC: 'hsbc_travel_one'
   },
   {
     id: 'everyday-shopper',

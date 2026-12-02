@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-09-01T05:51:08.824Z
+// Generated: 2026-12-02T10:52:18.819Z
 
 export const cardProfiles = [
   {
@@ -19,6 +19,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 0,
     "annual_fee": 0,
+    "fees_gst_inclusive": null,
     "waiver_spend_threshold": null,
     "waiver_condition": "Officially ₹999+GST joining/annual fee, currently Lifetime Free as a PROMOTIONAL waiver — unlike Scapia this is not structurally guaranteed, could revert. Flag this distinction in UI.",
     "base_reward_multiplier": 2.5,
@@ -29,6 +30,76 @@ export const cardProfiles = [
     "source_url": "https://www.ixigo.com/travel-credit-card/comparison",
     "last_verified": "2026-08-13",
     "notes": "RESOLVED — base rate gap closed. Real effective rate is 1.25% (best-case, via ixigo Money), not the \"5 points/₹200\" framing alone. ₹99+GST redemption fee applies per redemption (min 200 points) — a real friction cost worth surfacing in UI. Monthly earn cap: 10,000 points/statement cycle. Quarterly milestone: ₹75,000 spend → 5,000 bonus points (₹2,500 best-case value). Train bookings via ixigo earn at 2.5% (stated directly as a rupee-value %, not coin-count — unlike the base rate; source doesn't clarify, treat with same caution as Scapia's RuPay ambiguity). Lounge spend threshold conflicting across sources (₹20,000 vs ₹50,000/quarter) — see offers entry. NOTE re: variants — unlike Scapia, ixigo AU's Visa and RuPay variants earn the SAME base rate (5 points/₹200 both) per the official comparison page — no `variants` array needed here. The two variants differ on features instead: UPI support and ₹2L travel insurance are RuPay-only, international acceptance and Priority Pass lounge are Visa-only. Don't assume every co-branded card needs a variants split — check each one."
+  },
+  {
+    "id": "axis_atlas",
+    "slug": "axis-atlas",
+    "name": "Axis Bank ATLAS Credit Card",
+    "issuer": "Axis Bank",
+    "bucket": "high-tier",
+    "eligibility_notes": "Historically open to salaried (₹12L+ p.a.) and self-employed (₹15L+ p.a.) applicants; Axis Bank has periodically paused new applications/issuance for Atlas — verify live availability on axis.bank.in.",
+    "tags": [
+      "travel",
+      "lounge-access",
+      "airmiles",
+      "milestone"
+    ],
+    "joining_fee": 5000,
+    "annual_fee": 10000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": null,
+    "waiver_condition": "No spend-based annual fee waiver. Annual fee revised from ₹5,000 + GST to ₹10,000 + GST (₹11,800 incl. 18% GST) effective 01-07-2027 (renewals prior to 01-07-2027 remain ₹5,000 + GST). Tier renewal bonus EDGE Miles partially offset the fee for Gold (2,500 EM) and Platinum (5,000 EM) tiers.",
+    "base_reward_multiplier": 2,
+    "travel_reward_multiplier": 5,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "redemption_value_by_category_inr": {
+      "travel_edge_flights_hotels": 1,
+      "vouchers": 1,
+      "airmiles_group_b_1_to_1": 1,
+      "airmiles_group_a_2_to_1_post_jan2027": 0.5
+    },
+    "redemption_browse_url": "https://traveledge.axisbank.co.in/",
+    "fees_mitc_url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf",
+    "rewards_mitc_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf",
+    "fees_and_charges_page_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+    "last_verified": "2026-12-02",
+    "notes": "Post-devaluation profile (2027 revisions). Base earn: 2 EDGE Miles (EM) per ₹100 on eligible retail spends; 5 EM per ₹100 on eligible airline, hotel, and Travel EDGE bookings (capped at ₹2,00,000/month travel spend; base 2 EM/₹100 thereafter). Effective 01-01-2027, Miles Transfer ratios revised to: Group A = 2 EM : 1 Partner Mile/Point (capped at 30,000 EM/calendar year), Group B = 1 EM : 1 Partner Mile/Point (capped at 1,20,000 EM/calendar year). Effective 01-07-2027, annual fee doubles to ₹10,000 + GST (₹11,800). base_point_value_inr is set to ₹1.00 reflecting 1:1 voucher redemption, Travel EDGE portal redemption (1 EM = ₹1), and 1:1 Group B partner transfers (Group A drops to ₹0.50/EM at ₹1/partner mile from 01-01-2027). Forex markup: 3.5% + GST. Lounge access is NOT gated by quarterly spend requirements: Silver 8 domestic / 4 international per year; Gold (₹7.5L annual spend) 12 domestic / 4 international; Platinum (₹15L annual spend) 18 domestic / 4 international."
+  },
+  {
+    "id": "axis_horizon",
+    "slug": "axis-horizon",
+    "name": "Axis Bank Horizon Credit Card",
+    "issuer": "Axis Bank",
+    "bucket": "mid-tier",
+    "eligibility_notes": "Open-market mid-tier travel credit card from Axis Bank (available on Visa & Mastercard variants; replaced/positioned below Axis Atlas after Atlas's fee hike).",
+    "tags": [
+      "travel",
+      "lounge-access",
+      "airmiles"
+    ],
+    "joining_fee": 3000,
+    "annual_fee": 3000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": null,
+    "waiver_condition": "No spend-based annual fee waiver. Annual fee is ₹3,000 + GST (₹3,540 incl. 18% GST), partially offset by 5,000 Welcome EDGE Miles (Year 1) and 1,500 Renewal EDGE Miles (Year 2+).",
+    "base_reward_multiplier": 2,
+    "travel_reward_multiplier": 5,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "redemption_value_by_category_inr": {
+      "travel_edge_flights_hotels": 1,
+      "airmiles_standard_1_to_1": 1,
+      "airmiles_select_partners_2_to_1": 0.5
+    },
+    "redemption_browse_url": "https://traveledge.axisbank.co.in/",
+    "fees_mitc_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
+    "rewards_mitc_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
+    "fees_and_charges_page_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
+    "last_verified": "2026-12-02",
+    "notes": "Base earn: 2 EDGE Miles (EM) per ₹100 on eligible retail spends. Travel earn: 5 EM per ₹100 on Axis Travel EDGE portal and direct airline websites/counters (note: unlike Atlas, hotel-direct bookings outside Travel EDGE may earn base 2 EM/₹100 — verify MCC). Miles transfer: 1:1 to most of Axis's 27 partners (2:1 on select exceptions like British Airways, Finnair, Vietnam Airlines); annual caps of 1,00,000 EM (Group A) and 4,00,000 EM (Group B) — higher Group A cap than Atlas's 30,000 EM. No spend-based milestones (unlike Atlas's ₹3L/₹7.5L/₹15L milestones). Forex markup: 3.5% + GST. Lounge access: up to 8 domestic/quarter (Visa) or 6/quarter (Mastercard), gated on ₹50,000 spend in the preceding 3 calendar months; plus 8 international Priority Pass visits/year."
   },
   {
     "id": "federal_scapia",
@@ -45,6 +116,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 0,
     "annual_fee": 0,
+    "fees_gst_inclusive": null,
     "waiver_spend_threshold": null,
     "waiver_condition": "Lifetime free — CONFIRMED via MITC v11 (30.04.2026), no threshold needed",
     "base_reward_multiplier": 10,
@@ -87,6 +159,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 12500,
     "annual_fee": 12500,
+    "fees_gst_inclusive": null,
     "waiver_spend_threshold": 1000000,
     "waiver_condition": "Renewal fee waived on ₹10 Lakh/year spend, for cards sourced after 18 Oct 2021 (current tier). Cards sourced BEFORE that date have a lower fee/threshold: ₹10,000 fee, ₹8 Lakh waiver — a real legacy-tier split, not a typo. This profile uses the current (post-2021) tier as default since that's what new applicants get.",
     "base_reward_multiplier": 3.33,
@@ -112,6 +185,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 1000,
     "annual_fee": 1000,
+    "fees_gst_inclusive": null,
     "waiver_spend_threshold": 100000,
     "waiver_condition": "Renewal fee waived on ₹1 Lakh/year spend — CONFIRMED via master MITC fee table",
     "base_reward_multiplier": 1,
@@ -138,6 +212,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 2500,
     "annual_fee": 2500,
+    "fees_gst_inclusive": null,
     "waiver_spend_threshold": 400000,
     "waiver_condition": "Renewal fee waived on ₹4 Lakh/year spend — CONFIRMED via master MITC fee table",
     "base_reward_multiplier": 2.5,
@@ -155,8 +230,8 @@ export const cardProfiles = [
     "rewards_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/pdfs/regalia-gold-credit-card-reward-points-t-and-cs.pdf",
     "fees_and_charges_page_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card/fees-and-charges",
     "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
-    "last_verified": "2026-08-15",
-    "notes": "Base rate CONFIRMED: 5 points/₹200 (2.5%) on retail spend. BOTH prior conflicts now RESOLVED: (1) Welcome benefit — rgc2.pdf's \"Club Vistara Silver\" is dead: Vistara airline was decommissioned and no longer exists, so that document is stale on this point. Swiggy One + MMT Black Gold (from the live page) is the correct current benefit, still on the ₹1L/90-day threshold. rgc2.pdf should be treated as unreliable going forward, not just on this one field. (2) Statement-balance point value — confirmed ₹0.15/point via a properly re-rendered fees-and-charges page, matching the general MITC. The earlier ₹0.20 came from a bad/partial render of the same page, not a genuine second source — worth remembering that a failed or partial fetch can look like a legitimate conflicting source if not double-checked. PRODUCT DECISION applied here and going forward: base_point_value_inr uses the BEST confirmed redemption rate (not an average or the weakest one) plus a browse-out link, since actual best value depends on which channel the reader uses and that shifts over time — re-verify this field periodically rather than treating it as fixed. Lounge: 3 domestic visits/quarter, gated on ₹60,000 spend in the PRECEDING quarter. International: 6 complimentary Priority Pass visits/year. Forex markup: STILL UNCONFIRMED — not on this page either, the one real remaining gap on this card. Finance charge: 3.75%/month. FUP cap: 50,000 points/cycle. Redemption fees ₹99 (points)/₹50 (cashback) apply. SmartBuy portal has separate accelerated rates (up to 10X hotels/flights, 5X instant vouchers, up to 10X select brands) layered on top of the base 2.5% — not yet modeled, a further gap; see https://offers.smartbuy.hdfcbank.com/v2/accelerated-earn-rules."
+    "last_verified": "2026-09-06",
+    "notes": "Base rate CONFIRMED: 5 points/₹200 (2.5%) on retail spend. BOTH prior conflicts now RESOLVED: (1) Welcome benefit — rgc2.pdf's \"Club Vistara Silver\" is dead: Vistara airline was decommissioned and no longer exists, so that document is stale on this point. Swiggy One + MMT Black Gold (from the live page) is the correct current benefit, still on the ₹1L/90-day threshold. rgc2.pdf should be treated as unreliable going forward, not just on this one field. (2) Statement-balance point value — confirmed ₹0.15/point via a properly re-rendered fees-and-charges page, matching the general MITC. The earlier ₹0.20 came from a bad/partial render of the same page, not a genuine second source — worth remembering that a failed or partial fetch can look like a legitimate conflicting source if not double-checked. PRODUCT DECISION applied here and going forward: base_point_value_inr uses the BEST confirmed redemption rate (not an average or the weakest one) plus a browse-out link, since actual best value depends on which channel the reader uses and that shifts over time — re-verify this field periodically rather than treating it as fixed. Lounge: 3 domestic visits/quarter, gated on ₹60,000 spend in the PRECEDING quarter. International: 6 complimentary Priority Pass visits/year. Forex markup — RESOLVED, two distinct fees, don't conflate them: (1) Standard foreign-currency-transaction markup: 2%, per the card's own live product page (Additional Features tab, 'Foreign Currency Markup — 2% on all your foreign currency spends'), captured via screenshot 2026-09-06 — I confirmed the URL and page structure directly but the literal tab text is taken from that screenshot, not an independent re-fetch of the tab content itself, since the page's nav menu prevented a clean fetch of the tab body. Re-verify with a direct fetch if this field is ever disputed. (2) Dynamic Currency Conversion (DCC) markup: 1.75%, effective 15 May 2026, CONFIRMED directly by me against the master MITC (mitc-in-english.pdf, v4.8, item (o)) — applies specifically to transactions billed in INR at an international location or at India-based merchants registered overseas (i.e., the DCC trap, not a standard forex swipe). This DCC clause is a blanket MITC term, not Regalia-Gold-specific, but it does apply to this card. These are two different, stackable charges depending on how a transaction is billed — don't collapse them into one number in any downstream calculation. Finance charge: 3.75%/month. FUP cap: 50,000 points/cycle. Redemption fees ₹99 (points)/₹50 (cashback) apply. SmartBuy portal has separate accelerated rates (up to 10X hotels/flights, 5X instant vouchers, up to 10X select brands) layered on top of the base 2.5% — not yet modeled, a further gap; see https://offers.smartbuy.hdfcbank.com/v2/accelerated-earn-rules."
   },
   {
     "id": "hdfc_swiggy",
@@ -171,6 +246,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 500,
     "annual_fee": 500,
+    "fees_gst_inclusive": null,
     "waiver_spend_threshold": 200000,
     "waiver_condition": "Renewal fee waived on ₹2 Lakh/year spend — CONFIRMED via master MITC fee table. No joining-fee waiver mentioned (unlike most other variants), joining fee appears to always apply.",
     "base_reward_multiplier": null,
@@ -196,6 +272,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 14160,
     "annual_fee": 0,
+    "fees_gst_inclusive": null,
     "waiver_spend_threshold": null,
     "waiver_condition": "Always waived for HSBC Premier banking customers (eligibility itself requires the Premier relationship, so this is functionally permanent for anyone who can get the card)",
     "base_reward_multiplier": 3,
@@ -208,6 +285,41 @@ export const cardProfiles = [
     "source_url": "https://www.hsbc.co.in/credit-cards/products/premier/",
     "last_verified": "2026-08-14",
     "notes": "Eligibility-gated card — requires existing HSBC Premier relationship (₹50L+ TRB, or ₹3L/month salary, or ₹1.15cr+ mortgage as of Jan 2026). Not open-market. Flag prominently in UI, not just in this note. REAL CONFLICT: marketing page states 0.99% forex markup; the official MITC tariff sheet states 1.99%. MITC footer reads \"PREM MITC 01/2023\" — may be unupdated, or the marketing page may be wrong. Flag both to the reader, don't pick one. POINT VALUE now sourced: HSBC's own redemption FAQ states the range is ₹0.25–₹1.00 depending on redemption path — Apple sits at the ₹1 ceiling; the Accor hotel path calculates out to roughly ₹1.78/point (2,000 points = EUR40 ≈ ₹3,560 per the rewards page, using a Dec 2024 FX rate) — actually ABOVE the stated ceiling, meaning the \"up to ₹1.00\" claim is itself understated for at least one real redemption path. This is the kind of thing worth verifying with a fresh FX rate before publishing, since the source date is stale. Fuel surcharge waiver: 1% on ₹400–4,000. Rent: 1% processing fee + tax, no cap. Cash advance: 2.5% (min ₹300). Finance charge: 2.49%/month (29.88% p.a.). Redemption handling fee: reported as ₹50/redemption by a third-party source (bankbazaar) — not yet confirmed against the official T&Cs, treat cautiously."
+  },
+  {
+    "id": "hsbc_travel_one",
+    "slug": "hsbc-travel-one",
+    "name": "HSBC TravelOne Credit Card",
+    "issuer": "HSBC",
+    "bucket": "mid-tier",
+    "eligibility_notes": "Open-market Mastercard World travel credit card (unlike HSBC Premier, does not require a Premier banking relationship).",
+    "tags": [
+      "travel",
+      "lounge-access",
+      "airmiles",
+      "dining",
+      "lifestyle"
+    ],
+    "joining_fee": 4999,
+    "annual_fee": 4999,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 800000,
+    "waiver_condition": "Annual renewal fee of ₹4,999 + GST waived on ₹8,00,000+ spend in the previous anniversary year.",
+    "base_reward_multiplier": 2,
+    "travel_reward_multiplier": 4,
+    "international_reward_multiplier": 4,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "redemption_value_by_category_inr": {
+      "airmiles_1_to_1": 1
+    },
+    "redemption_browse_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+    "fees_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
+    "rewards_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+    "fees_and_charges_page_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
+    "last_verified": "2026-12-02",
+    "notes": "Base earn: 2 Reward Points (RP) per ₹100 on all eligible spends with no cap. Accelerated earn: 4 RP per ₹100 on flights, travel aggregators, and foreign currency transactions. Instant 1:1 conversion of Reward Points to Air Miles & hotel partner points in the HSBC app (base_point_value_inr set to ₹1.00 reflecting 1:1 airmile conversion at ₹1/mile). Annual milestone: 10,000 bonus RP on >₹12,00,000 annual spend. Joining & annual fee: ₹4,999 + GST, waived on ₹8,00,000 annual spend. Forex markup: 3.5% + GST. Lounge access: 6 domestic and 4 international airport lounge visits per year. Purchase protection: up to USD 20,000 per year. Includes Mastercard World Platform golf benefits (4 complimentary rounds + 12 lessons/year, max 1/month; 50% off green fees thereafter) and The Bicester Collection Villages eVIP privileges."
   },
   {
     "id": "hsbc_visa_platinum",
@@ -224,6 +336,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 0,
     "annual_fee": 0,
+    "fees_gst_inclusive": null,
     "waiver_spend_threshold": null,
     "waiver_condition": "Always ₹0 — no joining or annual fee at all, no spend threshold needed. Genuinely fee-free, not a promotional waiver like ixigo AU's.",
     "base_reward_multiplier": 1.33,
@@ -247,20 +360,53 @@ export const cardProfiles = [
       "travel",
       "lifestyle",
       "lounge-access",
-      "shopping"
+      "shopping",
+      "dining"
     ],
-    "joining_fee": 23600,
-    "annual_fee": 23600,
+    "joining_fee": 20000,
+    "annual_fee": 20000,
     "waiver_spend_threshold": 2500000,
-    "waiver_condition": "Waived if annual spend >= ₹25,00,000",
+    "waiver_condition": "Annual fee waived from the 2nd year onwards, based on minimum spend of ₹25,00,000 in the PREVIOUS card year — confirmed via direct fetch of ICICI's live page FAQ. Note: this app's calculator currently uses the same single annual-spend figure for both Year 1 and Year 2 (no separate prior-year input), so this eligibility check is an approximation, not a true prior-year lookback.",
     "base_reward_multiplier": 2,
     "base_point_value_inr": 0.4,
     "base_is_estimate": 0,
     "fees_mitc_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
     "rewards_mitc_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/times-black-icici-credit-card-terms-conditions.pdf",
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
-    "last_verified": "2026-08-13",
-    "notes": "RESOLVED — base rate gap closed. 2% on domestic spend, 2.5% on international, per ICICI's own FAQ. cardData.js is currently single-rate-per-card, so international's 2.5% isn't modeled yet — same simplification already noted for Scapia's app-travel rate. Add a category-level reward_rules table when a second card needs this (now two do)."
+    "last_verified": "2026-09-06",
+    "notes": "RESOLVED — base rate gap closed. 2% on domestic spend, 2.5% on international, per ICICI's own FAQ. cardData.js is currently single-rate-per-card, so international's 2.5% isn't modeled yet — same simplification already noted for Scapia's app-travel rate. Add a category-level reward_rules table when a second card needs this (now two do). FEE CORRECTION (2026-09-06): joining_fee/annual_fee were previously stored as 23600 — this was the GST-inclusive figure (20000 x 1.18 = 23600 exactly), never labeled as such. Corrected to 20000, the pre-GST figure printed on ICICI's own live page ('₹20,000 + GST'), per site-wide policy to record pre-GST figures as shown on the issuer's page. GST will be layered in separately once the calculator supports it — until then, real cost is understated by the GST amount, same known gap as every other card. FOREX/DCC (2026-09-06): CONFIRMED via direct fetch of the card's own reward-points-tncs.pdf — forex markup and DCC (dynamic currency conversion) markup are the SAME unified rate, 1.49%, not two separate fees. This differs from HDFC Regalia Gold, where forex (2%) and DCC (1.75%) are genuinely two different charges — don't assume that pattern carries over to every card; each issuer's structure needs checking individually. POINT VALUE (2026-09-06): base_point_value_inr of 0.4 is the CASH/statement-credit redemption rate, confirmed via direct fetch of timesblack.com/allrewards ('Cashback at a value of 1 Reward Point = INR 0.40/-'). A higher ceiling of 'up to INR 1/-' exists for non-cash redemption categories (merchandise/vouchers), not modeled here — same conservative-value convention already used for HSBC Premier's redemption range. RENT SURCHARGE (2026-09-06): per the card's own reward-points-tncs.pdf, a 1% fee applies to rent payments via third-party merchants, but only from the 2nd such transaction in a calendar month — the first is fee-free. Recorded on the rent exclusion row below as a flat 1%, which slightly overstates the true cost on a month with only one rent payment — a known, flagged approximation, not a fabricated precision."
+  },
+  {
+    "id": "kotak_air_plus",
+    "slug": "kotak-air-plus",
+    "name": "Kotak Air+ Credit Card",
+    "issuer": "Kotak Mahindra Bank",
+    "bucket": "mid-tier",
+    "eligibility_notes": "Open-market mid-tier travel credit card from Kotak Mahindra Bank (sits between Kotak Air and Kotak Air+ Prime).",
+    "tags": [
+      "travel",
+      "lounge-access",
+      "airmiles"
+    ],
+    "joining_fee": 3000,
+    "annual_fee": 3000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 400000,
+    "waiver_condition": "Annual renewal fee of ₹3,000 + GST waived on ₹4,00,000+ annual retail spend. If renewal fee is paid, 2,500 Air Miles are credited as a renewal benefit.",
+    "base_reward_multiplier": 2,
+    "travel_reward_multiplier": 5,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "redemption_value_by_category_inr": {
+      "kotak_unbox_flights_hotels": 1
+    },
+    "redemption_browse_url": "https://www.kotak.bank.in/",
+    "fees_mitc_url": "https://www.kotak.bank.in/",
+    "rewards_mitc_url": "https://www.kotak.bank.in/",
+    "fees_and_charges_page_url": "https://www.kotak.bank.in/",
+    "source_url": "https://www.kotak.bank.in/",
+    "last_verified": "2026-12-02",
+    "notes": "Base earn: 2 Air Miles per ₹100 on eligible retail spends. Accelerated travel earn: 5 Air Miles per ₹100 on flight and hotel bookings via the Kotak Unbox portal (1 Air Mile = ₹1 on Kotak Unbox flights/hotels; also transferable to select airline/hotel partners). Joining & annual fee: ₹3,000 + GST (waived at ₹4,00,000 annual spend). Welcome benefit: 2,500 Air Miles within 120 days of issuance on payment of joining fee. Lounge access: 4 domestic visits/year (up to 2/quarter) + 2 international Priority Pass visits/year. Fuel surcharge waiver on ₹400–₹7,500 transactions."
   }
 ];
 
@@ -346,6 +492,166 @@ export const exclusions = [
     "notes": "As of an April 2026 update, international spend no longer earns points, even though forex markup remains 0%.",
     "source_clause": "unresolved — needs direct MITC confirmation of this specific claim",
     "source_url": null
+  },
+  {
+    "card_id": "axis_atlas",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Excluded from earning EDGE Miles and excluded from milestone spend qualification.",
+    "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero EDGE Miles, do not count toward milestone spends, and attract a 1% + GST surcharge (subject to Axis Bank MITC cap).",
+    "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories & MITC",
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads earn zero EDGE Miles and do not count toward milestone spends.",
+    "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government institution transactions earn zero EDGE Miles and do not count toward milestone spends.",
+    "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance spends earn zero EDGE Miles and do not count toward milestone spends.",
+    "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "category": "utilities",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Utility and telecom payments earn zero EDGE Miles and do not count toward milestone spends.",
+    "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "category": "gold_jewellery",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Gold and jewellery purchases earn zero EDGE Miles and do not count toward milestone spends.",
+    "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "category": "cash_advance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Cash advances, EMI conversions, and card fees/charges earn zero EDGE Miles.",
+    "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_horizon",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Excluded from earning EDGE Miles.",
+    "source_clause": "Axis Bank Horizon Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero EDGE Miles and attract a 1% + GST surcharge.",
+    "source_clause": "Axis Bank Horizon Credit Card T&C — Excluded Categories & MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads and gift cards earn zero EDGE Miles.",
+    "source_clause": "Axis Bank Horizon Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government institution transactions earn zero EDGE Miles.",
+    "source_clause": "Axis Bank Horizon Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "category": "utilities",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Utility and telecom bill payments earn zero EDGE Miles.",
+    "source_clause": "Axis Bank Horizon Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance premiums earn zero EDGE Miles.",
+    "source_clause": "Axis Bank Horizon Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "category": "education",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Education spends earn zero EDGE Miles on Axis Horizon (unlike Axis Atlas).",
+    "source_clause": "Axis Bank Horizon Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "category": "cash_advance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Cash advances and EMI conversions earn zero EDGE Miles.",
+    "source_clause": "Axis Bank Horizon Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
   },
   {
     "card_id": "federal_scapia",
@@ -641,12 +947,102 @@ export const exclusions = [
     "source_url": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/premier_cc_tariff_mitc.pdf"
   },
   {
+    "card_id": "hsbc_travel_one",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Excluded from earning HSBC reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments are excluded from earning reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads and money/P2P transfers are excluded from earning reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government payments are excluded from earning reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "category": "education",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Education fees / school and college transactions are excluded from earning reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance premiums are excluded from earning reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "category": "utilities",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Utility and telecom bill payments are excluded from earning reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "category": "gold_jewellery",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Jewellery purchases are excluded from earning reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "category": "cash_advance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Cash withdrawals and related fees earn zero reward points.",
+    "source_clause": "HSBC TravelOne Reward Points Exclusions",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
+  },
+  {
     "card_id": "icici_times_black",
     "category": "fuel",
     "reward_factor": 0,
     "extra_fee_percent": null,
     "extra_fee_cap_inr": null,
-    "notes": "Zero reward points on fuel transactions. If mistakenly credited, ICICI explicitly reverses them.",
+    "notes": "Zero reward points on fuel transactions. If mistakenly credited, ICICI explicitly reverses them. Separately, a 1% fuel surcharge WAIVER applies (see offers array) — that's a different mechanism (a fee reduction) from this reward exclusion, don't conflate the two.",
     "source_clause": "ICICI's own FAQ, confirmed",
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
@@ -654,11 +1050,11 @@ export const exclusions = [
     "card_id": "icici_times_black",
     "category": "rent",
     "reward_factor": 0,
-    "extra_fee_percent": null,
+    "extra_fee_percent": 1,
     "extra_fee_cap_inr": null,
-    "notes": "Zero reward points on rent payments. Same reversal policy as fuel.",
-    "source_clause": "ICICI's own FAQ, confirmed",
-    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+    "notes": "Zero reward points on rent payments (same reversal policy as fuel). Additionally, per the card's own reward-points-tncs.pdf (confirmed via direct fetch, 2026-09-06): a 1% fee applies to rent paid via third-party merchants, starting from the 2ND such transaction each calendar month — the first is fee-free. This extra_fee_percent field has no 'skip first occurrence' concept, so applying 1% flatly will slightly overstate cost for a month with exactly one rent payment. Flagged as a known approximation, not a guess.",
+    "source_clause": "Times Black Rewards Points Program T&C (reward-points-tncs.pdf), confirmed directly",
+    "source_url": "https://static.timesblack.com/static/reward-points-tncs.pdf"
   },
   {
     "card_id": "icici_times_black",
@@ -699,9 +1095,9 @@ export const exclusions = [
     "cap_points_per_statement_cycle": 5000,
     "extra_fee_percent": null,
     "extra_fee_cap_inr": null,
-    "notes": "Same shared 5,000-point cap — see utility_bill_via_app row.",
-    "source_clause": "ICICI's own FAQ, confirmed",
-    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+    "notes": "Same shared 5,000-point cap — see utility_bill_via_app row. IMPORTANT CHANNEL CAVEAT, confirmed via direct fetch of reward-points-tncs.pdf (2026-09-06): education payments made through third-party apps (CRED, Cheq, MobiKwik, and similar) earn ZERO points, regardless of the cap — only payments made directly via the college/school's own website or POS machine earn normally (subject to the shared cap). This app's calculator has no payment-channel concept, so it currently assumes the direct-channel case for all education spend, which is optimistic if the reader actually pays via a third-party app. Flagged, not silently modeled.",
+    "source_clause": "Times Black Rewards Points Program T&C (reward-points-tncs.pdf), confirmed directly",
+    "source_url": "https://static.timesblack.com/static/reward-points-tncs.pdf"
   },
   {
     "card_id": "icici_times_black",
@@ -713,6 +1109,86 @@ export const exclusions = [
     "notes": "Same shared 5,000-point cap — see utility_bill_via_app row.",
     "source_clause": "ICICI's own FAQ, confirmed",
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Excluded from earning Air Miles (separate fuel surcharge waiver applies on ₹400–₹7,500).",
+    "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Rental payments earn zero Air Miles.",
+    "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads earn zero Air Miles.",
+    "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends earn zero Air Miles.",
+    "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "utilities",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Utility and telecom bills earn zero Air Miles.",
+    "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance premiums earn zero Air Miles.",
+    "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "education",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Education spends earn zero Air Miles.",
+    "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "cash_advance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Cash advances, EMI transactions, and online gaming earn zero Air Miles.",
+    "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
   }
 ];
 
@@ -738,6 +1214,138 @@ export const offers = [
     "value_description": "8 domestic railway lounge visits/year, no spend condition",
     "estimated_value_inr": null,
     "source_url": "https://www.ixigo.com/payments/cbcc"
+  },
+  {
+    "card_id": "axis_atlas",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 1,
+    "frequency": "per_booking",
+    "cap_count": 1,
+    "value_description": "Welcome benefit: 2,500 EDGE Miles on completing 1 transaction within 37 days of card issuance (for paid cards issued from 20 April 2024 onwards).",
+    "value_type": "points",
+    "estimated_value_inr": 2500,
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "offer_type": "travel",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "monthly",
+    "cap_count": null,
+    "value_description": "Accelerated travel earn: 5 EDGE Miles per ₹100 on eligible airline, hotel, and Travel EDGE bookings, capped at ₹2,00,000 cumulative travel spend per month (2 EM/₹100 above cap).",
+    "value_type": "points",
+    "estimated_value_inr": null,
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card"
+  },
+  {
+    "card_id": "axis_atlas",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 300000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual milestone tier 1: 2,500 EDGE Miles on ₹3,00,000 eligible annual spend (Silver tier).",
+    "value_type": "points",
+    "estimated_value_inr": 2500,
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 750000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual milestone tier 2: additional 2,500 EDGE Miles (5,000 cumulative) + upgrade to Gold tier on ₹7,50,000 eligible annual spend.",
+    "value_type": "points",
+    "estimated_value_inr": 2500,
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 1500000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual milestone tier 3: additional 5,000 EDGE Miles (10,000 cumulative) + upgrade to Platinum tier on ₹15,00,000 eligible annual spend.",
+    "value_type": "points",
+    "estimated_value_inr": 5000,
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 750000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual tier renewal benefit: 2,500 EDGE Miles for Gold tier (₹7.5L+ prior year spend) or 5,000 EDGE Miles for Platinum tier (₹15L+ prior year spend) upon annual fee renewal; Silver tier receives 0.",
+    "value_type": "points",
+    "estimated_value_inr": 2500,
+    "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_atlas",
+    "offer_type": "lounge",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "Complimentary airport lounge access with NO quarterly spend gating: Silver (8 domestic, 4 international/yr), Gold (12 domestic, 4 international/yr), Platinum (18 domestic, 4 international/yr).",
+    "value_type": "lounge",
+    "estimated_value_inr": null,
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": 1,
+    "value_description": "Welcome benefit: 5,000 EDGE Miles on first transaction of ₹1,000+ within 30 days of card issuance (more than offsets the ₹3,000 + GST joining fee).",
+    "value_type": "points",
+    "estimated_value_inr": 5000,
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual renewal benefit: 1,500 EDGE Miles credited every year upon paying the ₹3,000 + GST renewal fee.",
+    "value_type": "points",
+    "estimated_value_inr": 1500,
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "offer_type": "travel",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "monthly",
+    "cap_count": null,
+    "value_description": "Accelerated travel earn: 5 EDGE Miles per ₹100 on Travel EDGE portal and direct airline websites/counters.",
+    "value_type": "points",
+    "estimated_value_inr": null,
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
+  },
+  {
+    "card_id": "axis_horizon",
+    "offer_type": "lounge",
+    "condition_type": "with_spend",
+    "spend_threshold": 50000,
+    "frequency": "quarterly",
+    "cap_count": null,
+    "value_description": "Complimentary lounge access: up to 8 domestic/quarter (Visa) or 6 domestic/quarter (Mastercard), gated on ₹50,000 spend in the preceding 3 calendar months; plus 8 international Priority Pass visits/year.",
+    "value_type": "lounge",
+    "estimated_value_inr": null,
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card"
   },
   {
     "card_id": "federal_scapia",
@@ -1058,6 +1666,119 @@ export const offers = [
     "source_url": "https://www.hsbc.co.in/credit-cards/products/premier/"
   },
   {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "travel",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "monthly",
+    "cap_count": null,
+    "value_description": "Accelerated earn: 4 Reward Points per ₹100 spent on flights, travel aggregators, and in foreign currency.",
+    "value_type": "points",
+    "estimated_value_inr": null,
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-travelone-accelerated-points"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 1200000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual milestone: 10,000 bonus Reward Points when annual spend exceeds ₹12,00,000.",
+    "value_type": "points",
+    "estimated_value_inr": 10000,
+    "source_url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/milestone-benefits-2-tnc.pdf"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "lounge",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "Complimentary airport lounge access: 6 domestic and 4 international lounge visits every year.",
+    "value_type": "lounge",
+    "estimated_value_inr": null,
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-lounge-list-travelone"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "travel",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": null,
+    "offer_source": "vendor_offer",
+    "value_description": "15% off domestic & international flights and hotels on Yatra (code: HSBCTRAVEL1), EaseMyTrip flights & hotels (code: EMTHSBCT1), Paytm flights (code: HSBCTRAVEL), Cleartrip flights (code: CTHSBCTRAVELONE), and up to 15% off on Goibibo flights, hotels & homestays (code: GOHSBCTRAVEL1).",
+    "value_type": "discount",
+    "estimated_value_inr": null,
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "travel",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": null,
+    "offer_source": "vendor_offer",
+    "value_description": "10% off international and domestic flights and hotels on ixigo (codes: IXHSBCD for domestic, IXHSBCN for international).",
+    "value_type": "discount",
+    "estimated_value_inr": null,
+    "source_url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/ixigo-t1-tnc.pdf"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "travel",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": 2,
+    "offer_source": "vendor_offer",
+    "value_description": "11% off hotel bookings with StayVista (code: HSBCTRAVEL), max 2 bookings per card per year, up to ₹3,000 saving per booking.",
+    "value_type": "discount",
+    "estimated_value_inr": 6000,
+    "source_url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/travelone/stayvista-tnc.pdf"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "shopping",
+    "condition_type": "with_spend",
+    "spend_threshold": 8000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "offer_source": "vendor_offer",
+    "value_description": "Up to 20% off (max ₹3,000) on AdaniOne duty-free when spending ₹8,000+, once per card per year (code: HSBCTRAVELONE).",
+    "value_type": "discount",
+    "estimated_value_inr": 3000,
+    "source_url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/travelone/adani-one-tnc.pdf"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "dining",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": null,
+    "offer_source": "vendor_offer",
+    "value_description": "10% off dining bills up to ₹1,000 with EazyDiner; plus District by Zomato offers (10% off events via HSBCTOEVENTS, dining via HSBCTODINING, and BOGO movie tickets twice/month via HSBCTOMOV).",
+    "value_type": "discount",
+    "estimated_value_inr": null,
+    "source_url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/eazydiner-tnc.pdf"
+  },
+  {
+    "card_id": "hsbc_travel_one",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": 4,
+    "value_description": "Mastercard World Golf Program: 4 complimentary rounds of golf + 12 complimentary lessons per calendar year (max 1/month) and 50% off green fees on additional rounds; plus USD 20,000/year purchase protection and The Bicester Collection Villages eVIP pass.",
+    "value_type": "lifestyle",
+    "estimated_value_inr": null,
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/"
+  },
+  {
     "card_id": "hsbc_visa_platinum",
     "offer_type": "other",
     "condition_type": "with_spend",
@@ -1141,9 +1862,20 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Unlimited lounge access, 1,300+ lounges across 600+ cities, primary + add-on cardholders",
+    "value_description": "Unlimited DOMESTIC lounge access, 1,300+ lounges across 600+ cities, primary + add-on cardholders",
     "estimated_value_inr": null,
     "source_url": "https://www.timesblack.com/"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "lounge",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "Unlimited INTERNATIONAL lounge access via complimentary Priority Pass Membership (primary + Plus/add-on cardholders) — 1,900+ lounges in 145+ countries. NEW (2026-09-06), confirmed directly via ICICI's own FAQ — previously not distinguished from the domestic lounge entry above.",
+    "estimated_value_inr": null,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
   {
     "card_id": "icici_times_black",
@@ -1152,10 +1884,65 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "per_booking",
     "cap_count": 1,
-    "value_description": "Welcome benefit: choice of ₹12,000 Lohono voucher OR ₹10,000 EaseMyTrip voucher, plus Atlys visa fee waiver, 6 CribLife concierge requests, ₹3,000 Tony&Guy voucher, and Zomato Gold membership",
+    "value_description": "Welcome/joining benefit (ONE-TIME ONLY): choice of ₹12,000 Lohono voucher OR ₹10,000 EaseMyTrip voucher. CORRECTED (2026-09-06): previously this single entry also bundled CribLife, Zomato Gold, the Atlys/OneVasco visa perk, and Toni&Guy/Interflora vouchers as if all one-time — those are recurring annual benefits per ICICI's own page (listed under its ongoing 'Save Money' benefits, not as a joining-only perk) and have been moved to their own entries below. ICICI's FAQ confirms a genuine one-time joining benefit exists: delivered by email within 45 business days of paying the joining fee.",
     "value_type": "voucher",
     "estimated_value_inr": 12000,
     "source_url": "https://www.timesblack.com/"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "Elite Club: membership offers and access to events at The Quorum Club, plus dining discounts at select restaurants. NEW (2026-09-06), confirmed directly via ICICI's live page.",
+    "estimated_value_inr": null,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": 6,
+    "value_description": "Curated Luxury Services: lifestyle management services via CribLife, 6 exclusive offerings per year. MOVED here (2026-09-06) from the welcome-benefit entry — this is a recurring annual entitlement, not a one-time joining perk, per ICICI's own page structure.",
+    "estimated_value_inr": null,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "dining",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "Gourmet Indulgence: annual Zomato Gold membership for dining privileges. MOVED here (2026-09-06) from the welcome-benefit entry — ICICI's page explicitly labels this an 'annual membership,' so it recurs each card year, not a one-time signup gift.",
+    "estimated_value_inr": null,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "Travel visa benefits with Atlys and OneVasco, worth ₹10,000. EXPANDED (2026-09-06): previously only 'Atlys visa fee waiver' was noted, bundled in the welcome entry, with no rupee figure and no mention of OneVasco. Now sourced with both providers and the stated value, and reclassified as a recurring annual perk (no spend gate stated on ICICI's page), not one-time.",
+    "estimated_value_inr": 10000,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "Lifestyle Gift Cards: Toni & Guy (₹3,000) and Interflora (₹1,000), ₹4,000 combined. EXPANDED (2026-09-06): previously only ₹3,000 Toni&Guy was noted (Interflora was missing entirely), bundled into the welcome entry. Reclassified as a recurring annual perk, no spend gate stated.",
+    "estimated_value_inr": 4000,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
   {
     "card_id": "icici_times_black",
@@ -1175,18 +1962,66 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "2.5% reward points on forex/international spend (higher than the 2% domestic base rate) — see cardProfile notes for the international-rate detail",
+    "value_description": "INTERNATIONAL SPEND, full picture: 2.5% reward points (vs. 2% domestic base rate), PLUS a 1.49% forex/DCC markup fee applies on the spend itself. UPDATED (2026-09-06): forex markup and DCC (dynamic currency conversion) markup are CONFIRMED to be the same unified 1.49% rate on this card, per direct fetch of the card's own reward-points-tncs.pdf — not two separate fees the way HDFC Regalia Gold has (2% forex vs 1.75% DCC there). Net effect isn't modeled as a single number yet — the higher reward rate and the markup fee both need to be applied to international spend, and this app's calculator doesn't yet compute that combined net effect automatically.",
     "estimated_value_inr": null,
-    "source_url": "https://www.timesblack.com/"
+    "source_url": "https://static.timesblack.com/static/reward-points-tncs.pdf"
   },
   {
     "card_id": "icici_times_black",
     "offer_type": "other",
     "condition_type": "with_spend",
+    "spend_threshold": 2000000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Milestone: one night luxury stay at Ayatana or Lohono, on ₹20,00,000 net spend in a card year.",
+    "value_type": "voucher",
+    "estimated_value_inr": 20000,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 1000000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Milestone: Tata CLiQ Luxury Gift Card, on ₹10,00,000 net spend in a card year.",
+    "value_type": "voucher",
+    "estimated_value_inr": 10000,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 500000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Milestone: choice of WeWork day passes (India) or an airport transfer (Thumby Aviation, Avis, or Indian Travel House), on ₹5,00,000 net spend in a card year.",
+    "value_type": "voucher",
+    "estimated_value_inr": 10000,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 200000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Milestone: Klook international experiences/activities credit, on ₹2,00,000 net spend in a card year.",
+    "value_type": "voucher",
+    "estimated_value_inr": 10000,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "flat",
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Tiered milestone benefits at spend thresholds — gift cards, mobility perks, luxury hotel stays. Exact thresholds and values not sourced in detail yet, flagged as a real gap rather than guessed.",
+    "value_description": "Travel insurance: trip cancellation cover, lost baggage cover, travel document protection. NOT re-verified on 2026-09-06 — this entry predates today's review and wasn't confirmed against ICICI's live page today (which instead surfaced a differently-described 'Air Accident Insurance cover,' added as its own entry below rather than assumed to be the same benefit). Left standing rather than deleted, since I have no evidence it's wrong — just unconfirmed today.",
     "estimated_value_inr": null,
     "source_url": "https://www.timesblack.com/"
   },
@@ -1197,9 +2032,31 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Travel insurance: trip cancellation cover, lost baggage cover, travel document protection",
+    "value_description": "Premium Protection: Air Accident Insurance cover. NEW (2026-09-06), confirmed directly via ICICI's live page. Coverage amount not disclosed on that page — see the linked T&C PDF for details; not yet independently verified by fetching that PDF.",
     "estimated_value_inr": null,
-    "source_url": "https://www.timesblack.com/"
+    "source_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/Comprehensive-Insurance-Cover-and-t-and-c.pdf"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "No cancellation charges on domestic flight and hotel bookings, refunded up to ₹12,000. NEW (2026-09-06), confirmed directly via ICICI's live page. Treated as a contingent/conditional benefit (like the voucher-type offers elsewhere in this file) rather than a guaranteed value, since it only pays out if a cancellation actually happens — estimated_value_inr left null on that basis rather than assumed as guaranteed ₹12,000/year.",
+    "estimated_value_inr": null,
+    "source_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/cancellation-cfar-claim-process.pdf"
+  },
+  {
+    "card_id": "icici_times_black",
+    "offer_type": "fuel",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "1% fuel surcharge waiver at all fuel stations. NEW (2026-09-06), confirmed directly via ICICI's live page — distinct from the fuel reward-points EXCLUSION already recorded above (zero points on fuel spend). Both are true simultaneously: no reward points on fuel, but the usual 1% fuel surcharge is waived. Don't conflate the two when reading this card's fuel treatment.",
+    "estimated_value_inr": null,
+    "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
   {
     "card_id": "icici_times_black",
@@ -1220,8 +2077,44 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "24x7 domestic and international concierge service for bookings and assistance",
+    "value_description": "24x7 domestic and international concierge service for bookings and assistance. Toll-free: 1800-267-0731 (number added 2026-09-06, confirmed via ICICI's live page).",
     "estimated_value_inr": null,
     "source_url": "https://www.timesblack.com/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": 1,
+    "value_description": "Welcome benefit: 2,500 Air Miles credited within 120 days of issuance upon payment of the ₹3,000 + GST joining fee.",
+    "value_type": "points",
+    "estimated_value_inr": 2500,
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "offer_type": "travel",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "monthly",
+    "cap_count": null,
+    "value_description": "Accelerated travel earn: 5 Air Miles per ₹100 on flights and hotels booked via the Kotak Unbox portal.",
+    "value_type": "points",
+    "estimated_value_inr": null,
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "offer_type": "lounge",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "yearly",
+    "cap_count": null,
+    "value_description": "Complimentary airport lounge access: 4 domestic visits per calendar year (up to 2/quarter) + 2 international Priority Pass visits per calendar year.",
+    "value_type": "lounge",
+    "estimated_value_inr": null,
+    "source_url": "https://www.kotak.bank.in/"
   }
 ];
