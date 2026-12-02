@@ -42,19 +42,19 @@
 <header>
   <div class="brand">Vouch<span>Wise</span></div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 29 November 2026</p>
+  <p class="meta">Last updated: 2 December 2026</p>
   <nav><a href="/app/delete-account">How to delete your account and data</a></nav>
 </header>
 
 <p class="lead">VouchWise is a personal finance ledger for gift vouchers, split payments and credit card bills. This page explains what the app stores, where it goes and how you can delete it.</p>
-<p>VouchWise (“the app”) is published by Ashwani Jindal, India (“we”). Contact: <a href="mailto:vouchwise.feedback@gmail.com">vouchwise.feedback@gmail.com</a>.</p>
+<p>VouchWise (“the app”) is published by VouchWise Labs (Ashwani Jindal), India (“we”). Contact: <a href="mailto:vouchwise.feedback@gmail.com">vouchwise.feedback@gmail.com</a>.</p>
 
 <h2>1. What the app stores</h2>
 <p>Only what you enter or import yourself: transactions, notes, categories and budgets, payment method names (banks, cards, wallets, cash), the last digits of a card or account if you choose to add them, gift voucher details including voucher codes and PINs you type in, and account names such as Personal or Spouse.</p>
 <p>The app never asks for full card numbers, bank passwords, UPI PINs or OTPs.</p>
 
 <h2>2. Permissions</h2>
-<p>The app asks for no sensitive permissions. It does not read your SMS, contacts, location, camera, microphone, photos or files. It uses internet access and network-state access only. A bank message is processed only when you paste or share its text into the app yourself.</p>
+<p>The app asks for no sensitive permissions. It does not read your SMS, contacts, location, camera, microphone, photos or files. It uses internet access and network-state access only. A bank message is read only when you paste its text into the app yourself.</p>
 
 <h2>3. Where your data lives</h2>
 <ul>
@@ -63,9 +63,8 @@
   <li><strong>Sign-in.</strong> Google Sign-In (we receive your Google account identifier and e-mail address), or an anonymous account if you choose Start fresh without signing in.</li>
 </ul>
 
-<h2>4. Optional smart text parsing</h2>
-<p>Most bank messages are read on your phone and never leave it. When a pasted message cannot be read confidently on the phone, the app may send a cleaned-up copy of the text to our server, which asks the Google Gemini API to pick out the amount, merchant, category, date, whether it was a debit or a credit, and the last 3 or 4 digits of the card or account. Google’s terms for the Gemini API apply to this step.</p>
-<p>Before anything is sent, the phone removes full card and account numbers (9 or more digits), phone numbers, e-mail addresses, UPI ids, OTPs and PINs. Your payment method names, saved last digits and SMS names are never sent. Matching the result to your payment method happens only on your phone. The text is used to produce the result and is not added to your VouchWise data.</p>
+<h2>4. Reading bank messages</h2>
+<p>When you paste a bank message, the app reads it on your phone to pick out the amount, merchant, date, and whether it was a debit or a credit. The text is not sent to any server and is not saved. Only the entry you confirm is stored.</p>
 
 <h2>5. What we do not do</h2>
 <p>We do not sell or rent your data, show ads, build advertising profiles, or share your data with banks, lenders or advertisers.</p>
