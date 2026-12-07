@@ -8,49 +8,120 @@
   @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
 
   :root{
-    --paper:#eef0f3;
-    --ink:#161a22;
-    --ink-soft:#4b5262;
-    --line:#c9cdd6;
-    --good:#1e6b3e;
-    --bad:#a3271e;
+    --paper:#f8fafc;
+    --ink:#0f172a;
+    --ink-soft:#475569;
+    --muted:#64748b;
+    --line:#e2e8f0;
+    --good:#059669;
+    --good-bg:#ecfdf5;
+    --good-border:#a7f3d0;
+    --bad:#dc2626;
     --paper-card:#ffffff;
-    --warn-bg:#fff8e6;
-    --warn-border:#e6cf8a;
+    --warn-bg:#fffbeb;
+    --warn-border:#fde68a;
+    --slot-a:#059669;
+    --slot-b:#4f46e5;
+    --slot-c:#d97706;
   }
   *{box-sizing:border-box;}
   body{
     margin:0;
     background:var(--paper);
     color:var(--ink);
-    font-family:'Inter',sans-serif;
-    padding:32px 20px 60px;
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    padding:0 0 64px;
   }
-  .wrap{max-width:1180px;margin:0 auto;}
 
+  .site-nav{
+    background:var(--paper-card);
+    border-bottom:1px solid var(--line);
+    padding:0 20px;
+    position:sticky;
+    top:0;
+    z-index:30;
+  }
+  .site-nav-inner{
+    max-width:1180px;
+    margin:0 auto;
+    height:56px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+  }
+  .nav-brand{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:18px;
+    color:var(--ink);
+    text-decoration:none;
+    letter-spacing:-0.02em;
+  }
+  .nav-brand span{color:var(--good);}
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    flex-wrap:wrap;
+  }
+  .nav-link{
+    font-size:13px;
+    font-weight:500;
+    color:var(--ink-soft);
+    text-decoration:none;
+    padding:6px 12px;
+    border-radius:999px;
+    transition:background 0.15s,color 0.15s;
+  }
+  .nav-link:hover{background:#f1f5f9;color:var(--ink);}
+  .nav-link.active{background:var(--good-bg);color:var(--good);font-weight:600;}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 20px 0;}
+
+  .hero-head{
+    margin-bottom:24px;
+  }
+  .hero-eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:var(--good);
+    background:var(--good-bg);
+    border:1px solid var(--good-border);
+    padding:3px 10px;
+    border-radius:999px;
+    margin-bottom:10px;
+  }
   h1{
     font-family:'Space Grotesk',sans-serif;
-    font-size:28px;
+    font-size:30px;
     font-weight:700;
-    margin:0 0 4px;
-    letter-spacing:-0.01em;
+    margin:0 0 6px;
+    letter-spacing:-0.02em;
   }
   .subtitle{
     color:var(--ink-soft);
-    font-size:14px;
-    margin:0 0 24px;
-    line-height:1.5;
+    font-size:14.5px;
+    margin:0;
+    line-height:1.55;
+    max-width:780px;
   }
   .section-label{
     font-family:'IBM Plex Mono',monospace;
     font-size:11px;
     letter-spacing:0.08em;
     text-transform:uppercase;
-    color:var(--ink-soft);
+    color:var(--muted);
     margin:28px 0 10px;
     display:flex;
     align-items:center;
-    gap:8px;
+    gap:10px;
   }
   .section-label::after{
     content:"";
@@ -62,35 +133,43 @@
   .scenario-row{
     display:grid;
     grid-template-columns:repeat(4, 1fr);
-    gap:10px;
-    margin-bottom:6px;
+    gap:12px;
+    margin-bottom:8px;
   }
-  @media(max-width:640px){.scenario-row{grid-template-columns:1fr 1fr;}}
+  @media(max-width:768px){.scenario-row{grid-template-columns:1fr 1fr;}}
+  @media(max-width:480px){.scenario-row{grid-template-columns:1fr;}}
 
   .scenario-card{
     background:var(--paper-card);
     border:1px solid var(--line);
-    border-radius:6px;
-    padding:10px 12px;
+    border-radius:10px;
+    padding:12px 14px;
     cursor:pointer;
     text-align:left;
     font-family:'Inter',sans-serif;
+    box-shadow:0 1px 2px rgba(15,23,42,0.03);
+    transition:border-color 0.15s,transform 0.15s,box-shadow 0.15s;
   }
-  .scenario-card:hover{ border-color:var(--ink); }
+  .scenario-card:hover{
+    border-color:var(--good);
+    transform:translateY(-1px);
+    box-shadow:0 6px 14px rgba(15,23,42,0.06);
+  }
   .scenario-card-label{
     font-family:'Space Grotesk',sans-serif;
-    font-size:13px;
+    font-size:13.5px;
     font-weight:600;
-    margin-bottom:3px;
+    margin-bottom:4px;
+    color:var(--ink);
   }
   .scenario-card-desc{
-    font-size:11px;
+    font-size:11.5px;
     color:var(--ink-soft);
-    line-height:1.4;
+    line-height:1.45;
   }
   .scenario-note{
-    font-size:11px;
-    color:var(--ink-soft);
+    font-size:11.5px;
+    color:var(--muted);
     font-style:italic;
     margin:0 0 20px;
     line-height:1.5;
@@ -99,9 +178,10 @@
   .filter-panel{
     background:var(--paper-card);
     border:1px solid var(--line);
-    border-radius:6px;
+    border-radius:10px;
     padding:14px 16px;
     margin-bottom:8px;
+    box-shadow:0 1px 2px rgba(15,23,42,0.03);
   }
   .filter-group{ margin-bottom:10px; }
   .filter-group:last-child{ margin-bottom:0; }
@@ -111,7 +191,7 @@
     font-size:10.5px;
     letter-spacing:0.06em;
     text-transform:uppercase;
-    color:var(--ink-soft);
+    color:var(--muted);
     margin-bottom:6px;
   }
   .filter-row{
@@ -122,14 +202,15 @@
   .filter-chip{
     font-family:'IBM Plex Mono',monospace;
     font-size:11.5px;
-    padding:4px 10px;
-    border-radius:14px;
+    padding:5px 11px;
+    border-radius:999px;
     border:1px solid var(--line);
-    background:#fafafa;
+    background:#f8fafc;
     cursor:pointer;
     color:var(--ink-soft);
+    transition:all 0.15s;
   }
-  .filter-chip:hover{ border-color:var(--ink); }
+  .filter-chip:hover{ border-color:var(--ink); color:var(--ink); }
   .filter-chip.active{
     background:var(--ink);
     color:#fff;
@@ -139,42 +220,141 @@
   .selector-panel{
     background:var(--paper-card);
     border:1px solid var(--line);
-    border-radius:6px;
+    border-radius:12px;
     padding:18px;
     display:grid;
     grid-template-columns:1fr 1fr 1fr;
     gap:16px;
+    box-shadow:0 1px 2px rgba(15,23,42,0.04);
+    margin-bottom:12px;
   }
   @media(max-width:900px){.selector-panel{grid-template-columns:1fr;}}
+
+  .slot-label{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    font-size:11.5px;
+    font-weight:600;
+    color:var(--ink-soft);
+    margin-bottom:6px;
+  }
+  .slot-dot{
+    width:9px;
+    height:9px;
+    border-radius:50%;
+    display:inline-block;
+    flex-shrink:0;
+  }
+  .slot-dot.a{background:var(--slot-a);}
+  .slot-dot.b{background:var(--slot-b);}
+  .slot-dot.c{background:var(--slot-c);}
 
   select, input[type=number]{
     font-family:'IBM Plex Mono',monospace;
     font-size:13px;
     border:1px solid var(--line);
-    border-radius:4px;
-    padding:8px 10px;
-    background:#fafafa;
+    border-radius:8px;
+    padding:9px 11px;
+    background:#f8fafc;
+    color:var(--ink);
     width:100%;
+    transition:border-color 0.15s,background 0.15s;
+  }
+  select:focus, input[type=number]:focus{
+    outline:none;
+    border-color:var(--good);
+    background:#fff;
   }
   .field-group{ margin-bottom: 10px; }
+  .field-group:last-child{ margin-bottom: 0; }
   .field-group label{
     display:block;
-    font-size:11px;
+    font-size:11.5px;
+    font-weight:500;
     color:var(--ink-soft);
-    margin-bottom:4px;
+    margin-bottom:5px;
   }
-  .variant-row{ display:none; }
+  .variant-row{ display:none; margin-top:8px; }
+
+  .spend-header-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:28px 0 10px;
+  }
+  .spend-header-row .section-label{
+    margin:0;
+    flex:1;
+  }
+  .quick-spend-pills{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    flex-wrap:wrap;
+  }
+  .quick-spend-label{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10.5px;
+    color:var(--muted);
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+  }
+  .quick-pill{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    font-weight:500;
+    padding:4px 9px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:var(--paper-card);
+    color:var(--ink-soft);
+    cursor:pointer;
+    transition:all 0.15s;
+  }
+  .quick-pill:hover{
+    border-color:var(--good);
+    color:var(--good);
+    background:var(--good-bg);
+  }
 
   .spend-panel{
     background:var(--paper-card);
     border:1px solid var(--line);
-    border-radius:6px;
-    padding:18px;
+    border-radius:12px;
+    padding:16px;
     display:grid;
     grid-template-columns:repeat(4, 1fr);
-    gap:14px;
+    gap:12px;
+    box-shadow:0 1px 2px rgba(15,23,42,0.03);
   }
   @media(max-width:900px){.spend-panel{grid-template-columns:1fr 1fr;}}
+  @media(max-width:520px){.spend-panel{grid-template-columns:1fr;}}
+
+  .spend-tile{
+    background:#f8fafc;
+    border:1px solid var(--line);
+    border-radius:9px;
+    padding:10px 11px;
+  }
+  .spend-tile-head{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    margin-bottom:6px;
+  }
+  .spend-icon{
+    font-size:14px;
+    line-height:1;
+  }
+  .spend-tile label{
+    margin:0;
+    font-size:11.5px;
+    font-weight:600;
+    color:var(--ink);
+  }
 
   .options-bar{
     display:flex;
@@ -182,56 +362,62 @@
     gap:18px;
     align-items:center;
     margin-top:10px;
-    padding:10px 14px;
+    padding:11px 16px;
     background:var(--paper-card);
     border:1px solid var(--line);
-    border-radius:6px;
+    border-radius:10px;
     font-size:12.5px;
   }
   .options-bar label{
     display:inline-flex;
     align-items:center;
-    gap:7px;
+    gap:8px;
     cursor:pointer;
     color:var(--ink);
   }
   .options-bar input[type=checkbox]{
-    width:15px;
-    height:15px;
-    accent-color:var(--ink);
+    width:16px;
+    height:16px;
+    accent-color:var(--good);
     cursor:pointer;
   }
 
   .crossover-strip{
     display:grid;
     grid-template-columns:repeat(4, 1fr);
-    gap:10px;
+    gap:12px;
     margin-bottom:14px;
   }
   @media(max-width:900px){.crossover-strip{grid-template-columns:1fr 1fr;}}
+  @media(max-width:480px){.crossover-strip{grid-template-columns:1fr;}}
+
   .crossover-card{
     background:var(--paper-card);
     border:1px solid var(--line);
     border-top:3px solid var(--good);
-    border-radius:6px;
-    padding:10px 12px;
+    border-radius:10px;
+    padding:12px 14px;
+    box-shadow:0 1px 2px rgba(15,23,42,0.03);
   }
+  .crossover-card.slot-a{border-top-color:var(--slot-a);}
+  .crossover-card.slot-b{border-top-color:var(--slot-b);}
+  .crossover-card.slot-c{border-top-color:var(--slot-c);}
   .crossover-spend{
     font-family:'IBM Plex Mono',monospace;
     font-size:11px;
-    color:var(--ink-soft);
+    color:var(--muted);
     margin-bottom:4px;
   }
   .crossover-winner{
     font-family:'Space Grotesk',sans-serif;
-    font-size:13.5px;
+    font-size:14px;
     font-weight:700;
     color:var(--ink);
     margin-bottom:2px;
   }
   .crossover-val{
     font-family:'IBM Plex Mono',monospace;
-    font-size:12px;
+    font-size:12.5px;
     color:var(--good);
     font-weight:600;
   }
@@ -243,42 +429,81 @@
     align-items:start;
   }
   @media(max-width:900px){.two-col-grid{grid-template-columns:1fr;}}
-  .col-cell.winner-cell{
-    border-color:var(--good);
-    box-shadow:0 0 0 1px rgba(30,107,62,0.18);
-  }
-  .winner-pill{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:10px;
-    background:#e6f4ec;
-    color:var(--good);
-    border:1px solid #b6dfc5;
-    padding:2px 6px;
-    border-radius:3px;
-    font-weight:600;
-    white-space:nowrap;
-  }
 
   .col-cell{
     background:var(--paper-card);
     border:1px solid var(--line);
-    border-radius:6px;
-    padding:14px 16px;
+    border-radius:12px;
+    padding:16px 18px;
+    box-shadow:0 1px 2px rgba(15,23,42,0.04);
   }
+  .col-cell.winner-cell{
+    border-color:var(--good);
+    box-shadow:0 0 0 1px rgba(5,150,105,0.2), 0 6px 16px rgba(5,150,105,0.06);
+  }
+  .winner-pill{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10px;
+    background:var(--good-bg);
+    color:var(--good);
+    border:1px solid var(--good-border);
+    padding:2px 8px;
+    border-radius:999px;
+    font-weight:600;
+    white-space:nowrap;
+  }
+
+  .card-badges-row{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-bottom:8px;
+  }
+  .bank-pill{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:0.04em;
+    padding:2px 8px;
+    border-radius:5px;
+    color:#fff;
+    background:#334155;
+  }
+  .bank-pill.hdfc{background:#004c8f;}
+  .bank-pill.axis{background:#97144d;}
+  .bank-pill.icici{background:#b02a30;}
+  .bank-pill.sbi{background:#1d4ed8;}
+  .bank-pill.amex{background:#006fcf;}
+  .bank-pill.hsbc{background:#db0011;}
+  .bank-pill.federal{background:#0f766e;}
+  .bank-pill.indusind{background:#7c2d12;}
+
+  .rate-pill{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10px;
+    font-weight:500;
+    padding:2px 8px;
+    border-radius:999px;
+    background:#f1f5f9;
+    color:var(--ink-soft);
+    border:1px solid var(--line);
+  }
+
   .result-title{
     font-family:'Space Grotesk',sans-serif;
-    font-size:15px;
-    font-weight:600;
+    font-size:15.5px;
+    font-weight:700;
     margin-bottom:10px;
     display:flex;
     justify-content:space-between;
-    align-items:baseline;
+    align-items:center;
     gap:8px;
   }
   .variant-tag{
     font-family:'IBM Plex Mono',monospace;
     font-size:11px;
-    color:var(--ink-soft);
+    color:var(--muted);
     font-weight:400;
   }
   .badge{
@@ -286,28 +511,28 @@
     font-size:10px;
     background:var(--ink);
     color:#fff;
-    padding:2px 6px;
-    border-radius:3px;
+    padding:2px 7px;
+    border-radius:999px;
     letter-spacing:0.04em;
     white-space:nowrap;
   }
   .warning{
     background:var(--warn-bg);
     border:1px solid var(--warn-border);
-    border-left:3px solid #b8862b;
+    border-left:3px solid #d97706;
     padding:8px 10px;
     font-size:12px;
     line-height:1.5;
     margin-bottom:12px;
-    border-radius:2px;
-    color:#5c4813;
+    border-radius:6px;
+    color:#78350f;
   }
   .mini-label{
     font-family:'IBM Plex Mono',monospace;
     font-size:10.5px;
     letter-spacing:0.06em;
     text-transform:uppercase;
-    color:var(--ink-soft);
+    color:var(--muted);
     margin:14px 0 6px;
   }
   .mini-label:first-of-type{ margin-top: 0; }
@@ -315,19 +540,20 @@
   .eligibility-note{
     font-size:12px;
     color:var(--ink-soft);
-    background:#f4f5f7;
-    border-radius:3px;
-    padding:6px 8px;
+    background:#f8fafc;
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:7px 10px;
     margin-bottom:10px;
-    line-height:1.4;
+    line-height:1.45;
   }
 
-  .benefit-group{ margin-bottom:8px; }
+  .benefit-group{ margin-bottom:10px; }
   .benefit-group-label{
-    font-size:11px;
+    font-size:11.5px;
     font-weight:600;
     color:var(--ink);
-    margin-bottom:3px;
+    margin-bottom:4px;
   }
   .benefit-item{
     display:flex;
@@ -335,8 +561,8 @@
     gap:10px;
     font-size:12.5px;
     line-height:1.5;
-    padding:3px 0;
-    border-bottom:1px dotted #eceef1;
+    padding:4px 0;
+    border-bottom:1px dotted var(--line);
   }
   .benefit-item:last-child{ border-bottom:none; }
   .benefit-text{ color:var(--ink); }
@@ -344,15 +570,17 @@
     font-family:'IBM Plex Mono',monospace;
     font-size:11.5px;
     color:var(--good);
+    font-weight:600;
     white-space:nowrap;
     flex-shrink:0;
   }
 
   .formula-box{
-    background:#f7f8fa;
-    border-left:2px solid var(--line);
-    padding:4px 8px;
-    margin:2px 0 6px;
+    background:#f8fafc;
+    border-left:2px solid #cbd5e1;
+    border-radius:0 6px 6px 0;
+    padding:5px 9px;
+    margin:4px 0 8px;
   }
   .formula-line{
     font-family:'IBM Plex Mono',monospace;
@@ -362,12 +590,12 @@
   }
 
   .vendor-badge.voucher-tag{
-    background:#f3f0fa;
-    color:#5a3d8f;
-    border-color:#d8caf0;
+    background:#f5f3ff;
+    color:#5b21b6;
+    border-color:#ddd6fe;
   }
   .benefit-value.voucher-value{
-    color:var(--ink-soft);
+    color:var(--muted);
     text-decoration:underline dotted;
   }
 
@@ -377,22 +605,22 @@
     font-size:9.5px;
     letter-spacing:0.02em;
     background:#eef2ff;
-    color:#3a4ba0;
-    border:1px solid #c7d0f0;
-    border-radius:3px;
-    padding:1px 5px;
+    color:#3730a3;
+    border:1px solid #c7d2fe;
+    border-radius:4px;
+    padding:1px 6px;
     margin-right:6px;
     white-space:nowrap;
   }
   .vendor-badge.expiring{
-    background:#fff3cd;
-    color:#7a5a10;
-    border-color:#e6cf8a;
+    background:#fef3c7;
+    color:#92400e;
+    border-color:#fde68a;
   }
   .vendor-badge.expired{
-    background:#fbeaea;
+    background:#fee2e2;
     color:var(--bad);
-    border-color:#e6b3b0;
+    border-color:#fecaca;
   }
   .benefit-item.expired-item{
     opacity:0.55;
@@ -412,7 +640,7 @@
 
   .empty-note{
     font-size:12px;
-    color:var(--ink-soft);
+    color:var(--muted);
     font-style:italic;
     margin:0 0 8px;
   }
@@ -421,16 +649,16 @@
     display:flex;
     justify-content:space-between;
     font-family:'IBM Plex Mono',monospace;
-    font-size:13px;
-    padding:4px 0;
+    font-size:12.5px;
+    padding:5px 0;
     border-bottom:1px dotted var(--line);
   }
   .ledger-line.total{
-    border-top:1px solid var(--ink);
+    border-top:1.5px solid var(--ink);
     border-bottom:none;
-    margin-top:4px;
-    padding-top:8px;
-    font-weight:600;
+    margin-top:6px;
+    padding-top:9px;
+    font-weight:700;
     font-size:14px;
   }
   .neg{color:var(--bad);}
@@ -447,54 +675,101 @@
   .uncounted-note{
     margin-top:10px;
     font-size:11.5px;
-    color:var(--ink-soft);
+    color:var(--muted);
     font-style:italic;
   }
 
-  table{
-    width:100%;
-    border-collapse:collapse;
+  .chart-card{
     background:var(--paper-card);
     border:1px solid var(--line);
-    border-radius:6px;
-    overflow:hidden;
+    border-radius:12px;
+    padding:16px 18px;
+    margin-bottom:14px;
+    box-shadow:0 1px 2px rgba(15,23,42,0.03);
+  }
+  .chart-legend{
+    display:flex;
+    flex-wrap:wrap;
+    gap:16px;
+    margin-bottom:10px;
+    font-size:12px;
+    font-weight:500;
+    color:var(--ink);
+  }
+  .legend-item{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+  }
+  .chart-svg{
+    width:100%;
+    height:180px;
+    display:block;
+    overflow:visible;
+  }
+
+  .table-scroll{
+    overflow-x:auto;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:var(--paper-card);
+    box-shadow:0 1px 2px rgba(15,23,42,0.03);
+  }
+  table{
+    width:100%;
+    min-width:680px;
+    border-collapse:collapse;
+    background:var(--paper-card);
     font-size:13px;
   }
   th,td{
-    padding:9px 10px;
+    padding:10px 12px;
     text-align:right;
     font-family:'IBM Plex Mono',monospace;
   }
-  th:first-child,td:first-child{text-align:left;font-family:'Inter',sans-serif;}
+  th:first-child,td:first-child{text-align:left;font-family:'Inter',sans-serif;font-weight:500;}
   thead th{
-    background:#f4f5f7;
+    background:#f8fafc;
     font-family:'Inter',sans-serif;
     font-size:11px;
     text-transform:uppercase;
     letter-spacing:0.04em;
-    color:var(--ink-soft);
+    color:var(--muted);
     border-bottom:1px solid var(--line);
   }
-  tbody tr{border-bottom:1px solid #eceef1;}
+  tbody tr{border-bottom:1px solid #f1f5f9;}
   tbody tr:last-child{border-bottom:none;}
-  tbody tr.clickable-row{ cursor:pointer; }
-  tbody tr.clickable-row:hover{ background:#f4f5f7; }
-  .better{font-weight:600;}
+  tbody tr.clickable-row{ cursor:pointer; transition:background 0.12s; }
+  tbody tr.clickable-row:hover{ background:#f8fafc; }
+  .better{font-weight:600;color:var(--good);}
   .better::before{content:"● ";font-size:9px;color:var(--good);}
 
   .foot-note{
     font-size:11.5px;
-    color:var(--ink-soft);
-    margin-top:14px;
-    line-height:1.5;
+    color:var(--muted);
+    margin-top:16px;
+    line-height:1.55;
   }
 </style>
 </head>
 <body>
-<div class="wrap">
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <a class="nav-brand" href="/">Vouch<span>Wise</span></a>
+    <div class="nav-links">
+      <a class="nav-link" href="/">Voucher Calculator</a>
+      <a class="nav-link active" href="/compare.html">Compare Cards</a>
+      <a class="nav-link" href="/cardCompareDiscover.html">Best by Category</a>
+    </div>
+  </div>
+</nav>
 
-  <h1>Compare Cards — The Real Rate</h1>
-  <p class="subtitle">Pick up to three cards, enter your spend by category (including Travel), and see Year 1 vs Year 2+ net value — including GST on fees, voucher milestones, exclusions, and crossover spend tiers.</p>
+<div class="wrap">
+  <div class="hero-head">
+    <span class="hero-eyebrow">Live Net Value Engine</span>
+    <h1>Compare Cards — The Real Rate</h1>
+    <p class="subtitle">Pick up to three cards, enter your spend by category (including Travel), and see Year 1 vs Year 2+ net value — including GST on fees, voucher milestones, exclusions, and crossover spend tiers.</p>
+  </div>
 
   <div class="section-label">Quick start — by scenario</div>
   <div class="scenario-row" id="scenarioRow"></div>
@@ -516,7 +791,7 @@
   <div class="selector-panel">
     <div>
       <div class="field-group">
-        <label for="cardSelectA">Card A</label>
+        <label for="cardSelectA" class="slot-label"><span class="slot-dot a"></span> Card A</label>
         <select id="cardSelectA"></select>
       </div>
       <div class="field-group variant-row" id="variantRowA">
@@ -526,7 +801,7 @@
     </div>
     <div>
       <div class="field-group">
-        <label for="cardSelectB">Card B</label>
+        <label for="cardSelectB" class="slot-label"><span class="slot-dot b"></span> Card B</label>
         <select id="cardSelectB"></select>
       </div>
       <div class="field-group variant-row" id="variantRowB">
@@ -536,7 +811,7 @@
     </div>
     <div>
       <div class="field-group">
-        <label for="cardSelectC">Card C</label>
+        <label for="cardSelectC" class="slot-label"><span class="slot-dot c"></span> Card C</label>
         <select id="cardSelectC"></select>
       </div>
       <div class="field-group variant-row" id="variantRowC">
@@ -547,34 +822,66 @@
   </div>
   <div class="two-col-grid" id="headerRow"></div>
 
-  <div class="section-label">Your annual spend, by category</div>
+  <div class="spend-header-row">
+    <div class="section-label">Your annual spend, by category</div>
+    <div class="quick-spend-pills">
+      <span class="quick-spend-label">Quick fill:</span>
+      <button type="button" class="quick-pill" data-quick-spend="400000">₹4L</button>
+      <button type="button" class="quick-pill" data-quick-spend="600000">₹6L</button>
+      <button type="button" class="quick-pill" data-quick-spend="800000">₹8L</button>
+      <button type="button" class="quick-pill" data-quick-spend="1000000">₹10L</button>
+      <button type="button" class="quick-pill" data-quick-spend="1500000">₹15L</button>
+    </div>
+  </div>
   <div class="spend-panel">
-    <div class="field-group"><label for="spendGeneral">General / Offline spend (₹)</label><input type="number" id="spendGeneral" value="700000" step="10000"></div>
-    <div class="field-group"><label for="spendTravel">Travel — flights / hotels / portals (₹)</label><input type="number" id="spendTravel" value="300000" step="10000"></div>
-    <div class="field-group"><label for="spendRent">Rent (₹)</label><input type="number" id="spendRent" value="0" step="5000"></div>
-    <div class="field-group"><label for="spendFuel">Fuel (₹)</label><input type="number" id="spendFuel" value="0" step="1000"></div>
-    <div class="field-group"><label for="spendUtility">Utility bills (₹)</label><input type="number" id="spendUtility" value="0" step="5000"></div>
-    <div class="field-group"><label for="spendInsurance">Insurance (₹)</label><input type="number" id="spendInsurance" value="0" step="5000"></div>
-    <div class="field-group"><label for="spendInternational">International spend (₹)</label><input type="number" id="spendInternational" value="0" step="5000"></div>
+    <div class="spend-tile">
+      <div class="spend-tile-head"><span class="spend-icon">🛍️</span><label for="spendGeneral">General / Offline (₹)</label></div>
+      <input type="number" id="spendGeneral" value="700000" step="10000">
+    </div>
+    <div class="spend-tile">
+      <div class="spend-tile-head"><span class="spend-icon">✈️</span><label for="spendTravel">Travel & Portals (₹)</label></div>
+      <input type="number" id="spendTravel" value="300000" step="10000">
+    </div>
+    <div class="spend-tile">
+      <div class="spend-tile-head"><span class="spend-icon">🏠</span><label for="spendRent">Rent (₹)</label></div>
+      <input type="number" id="spendRent" value="0" step="5000">
+    </div>
+    <div class="spend-tile">
+      <div class="spend-tile-head"><span class="spend-icon">⛽</span><label for="spendFuel">Fuel (₹)</label></div>
+      <input type="number" id="spendFuel" value="0" step="1000">
+    </div>
+    <div class="spend-tile">
+      <div class="spend-tile-head"><span class="spend-icon">⚡</span><label for="spendUtility">Utility Bills (₹)</label></div>
+      <input type="number" id="spendUtility" value="0" step="5000">
+    </div>
+    <div class="spend-tile">
+      <div class="spend-tile-head"><span class="spend-icon">🛡️</span><label for="spendInsurance">Insurance (₹)</label></div>
+      <input type="number" id="spendInsurance" value="0" step="5000">
+    </div>
+    <div class="spend-tile">
+      <div class="spend-tile-head"><span class="spend-icon">🌍</span><label for="spendInternational">International (₹)</label></div>
+      <input type="number" id="spendInternational" value="0" step="5000">
+    </div>
   </div>
   <div class="options-bar">
     <label><input type="checkbox" id="optIncludeGst" checked> Include 18% GST on fees (e.g. ₹10,000 → ₹11,800)</label>
     <label><input type="checkbox" id="optIncludeVouchers" checked> Count milestone vouchers in Net Value (e.g. Regalia Gold flight/quarterly vouchers)</label>
   </div>
 
-  <div class="section-label">Winner across spend tiers (Year 2+, preserving your Travel/Offline ratio)</div>
-  <div class="crossover-strip" id="crossoverStrip"></div>
-
   <div class="section-label">Net value ledger</div>
   <div class="two-col-grid" id="ledgerRow"></div>
 
-  <div class="section-label">Net value at preset spend levels (preserves Travel/Offline ratio — click a row to load it above)</div>
-  <table id="presetTable">
-    <thead>
-      <tr id="tableHeadRow"><th>Annual spend</th><th>Card A — Yr 1</th><th>Card A — Yr 2+</th><th>Card B — Yr 1</th><th>Card B — Yr 2+</th><th>Card C — Yr 1</th><th>Card C — Yr 2+</th></tr>
-    </thead>
-    <tbody id="tableBody"></tbody>
-  </table>
+  <div class="section-label">Net value across spend levels (Year 2+, preserving your Travel/Offline ratio — click any row to load)</div>
+  <div class="crossover-strip" id="crossoverStrip"></div>
+  <div class="chart-card" id="spendChart"></div>
+  <div class="table-scroll">
+    <table id="presetTable">
+      <thead>
+        <tr id="tableHeadRow"><th>Annual spend</th><th>Card A — Yr 1</th><th>Card A — Yr 2+</th><th>Card B — Yr 1</th><th>Card B — Yr 2+</th><th>Card C — Yr 1</th><th>Card C — Yr 2+</th></tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
 
   <div class="section-label">What you get</div>
   <div class="two-col-grid" id="benefitsRow"></div>

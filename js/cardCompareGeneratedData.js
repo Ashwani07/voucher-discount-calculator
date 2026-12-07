@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-02T10:52:18.819Z
+// Generated: 2026-12-07T11:54:32.583Z
 
 export const cardProfiles = [
   {
@@ -1522,7 +1522,7 @@ export const offers = [
     "spend_threshold": 100000,
     "frequency": "per_booking",
     "cap_count": null,
-    "value_description": "Welcome benefit: complimentary Swiggy One + MMT Black Gold membership, unlocked on ₹1 Lakh net retail spend within first 90 days. RESOLVED: rgc2.pdf's \"Club Vistara Silver\" claim is stale — Vistara airline was decommissioned and no longer exists, so that document's welcome-benefit info predates the current program and should not be trusted on this or likely other fields.",
+    "value_description": "Welcome benefit: complimentary Swiggy One + MMT Black Gold membership, unlocked on ₹1 Lakh net retail spend within first 90 days.",
     "estimated_value_inr": null,
     "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card"
   },
@@ -1602,7 +1602,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "quarterly",
     "cap_count": null,
-    "value_description": "RESOLVED — 3 domestic lounge visits/calendar quarter, gated on ₹60,000 spend in the PRECEDING quarter (previously this MITC-sourced entry only said \"meeting quarterly spends criteria\" with no number). International: 6 complimentary Priority Pass visits/year (also newly confirmed — was previously just \"on request, minimum 4 transactions\"). Overage beyond complimentary visits charged at $27+taxes/visit. Support: DreamFolks 24x7 (1800-1234-109 / helpdesk@dreamfolks.com).",
+    "value_description": "3 domestic lounge visits/calendar quarter (requires ₹60,000 spend in the preceding quarter). International: 6 complimentary Priority Pass visits/year. Extra visits charged at $27+taxes/visit. Support: DreamFolks 24x7 (1800-1234-109 / helpdesk@dreamfolks.com).",
     "estimated_value_inr": null,
     "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card"
   },

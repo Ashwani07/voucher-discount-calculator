@@ -147,15 +147,41 @@ function renderExclusionsSummary(cardId) {
   return html;
 }
 
+function getIssuerMeta(card) {
+  const src = `${card.issuer || ''} ${card.name || ''}`.toLowerCase();
+  if (src.includes('hdfc')) return { label: 'HDFC', cls: 'hdfc' };
+  if (src.includes('axis')) return { label: 'AXIS', cls: 'axis' };
+  if (src.includes('icici')) return { label: 'ICICI', cls: 'icici' };
+  if (src.includes('sbi')) return { label: 'SBI', cls: 'sbi' };
+  if (src.includes('amex') || src.includes('american express')) return { label: 'AMEX', cls: 'amex' };
+  if (src.includes('hsbc')) return { label: 'HSBC', cls: 'hsbc' };
+  if (src.includes('federal')) return { label: 'FEDERAL', cls: 'federal' };
+  if (src.includes('indusind')) return { label: 'INDUSIND', cls: 'indusind' };
+  return { label: (card.issuer || 'CARD').toUpperCase().slice(0, 10), cls: '' };
+}
+
 function renderHeaderCell(cardId, variant, y1) {
   const card = getCard(cardId);
+  const issuer = getIssuerMeta(card);
   const warnings = [];
   if (y1.dataInsufficient) warnings.push('Base reward rate or point value not yet sourced for this card — reward figures below are incomplete, not zero-value.');
   if (y1.hasUnknownCategoryFactor) warnings.push('At least one spend category has an unconfirmed reward status for this card.');
   if (y1.isEstimate && !y1.dataInsufficient) warnings.push('Uses an estimated point value — verify against the card\'s current redemption rates before relying on this.');
 
+  const baseRatePill = (!y1.dataInsufficient && card.base_reward_multiplier && card.base_point_value_inr)
+    ? `<span class="rate-pill">Base ${(card.base_reward_multiplier * card.base_point_value_inr).toFixed(2)}%</span>`
+    : '';
+  const rewardTypePill = card.reward_type
+    ? `<span class="rate-pill">${card.reward_type}</span>`
+    : '';
+
   return `
     <div class="col-cell">
+      <div class="card-badges-row">
+        <span class="bank-pill ${issuer.cls}">${issuer.label}</span>
+        ${rewardTypePill}
+        ${baseRatePill}
+      </div>
       <div class="result-title">
         <span>${card.name}${variant ? ' <span class="variant-tag">(' + variant.toUpperCase() + ')</span>' : ''}</span>
         ${y1.isEstimate ? '<span class="badge">ESTIMATE</span>' : ''}
@@ -254,11 +280,15 @@ function getSlots() {
 function renderCrossoverStrip() {
   const tiers = [400000, 600000, 800000, 1000000];
   const slots = getSlots();
+  const slotClasses = ['slot-a', 'slot-b', 'slot-c'];
+  const slotColors = ['#059669', '#4f46e5', '#d97706'];
 
   dom.crossoverStrip.innerHTML = tiers.map(spend => {
     const split = buildSplitSpend(spend);
-    const results = slots.map(s => ({
+    const results = slots.map((s, idx) => ({
       name: s.card.name,
+      slotCls: slotClasses[idx],
+      slotColor: slotColors[idx],
       res: calculateNetValue(s.card, s.ex, s.off, split, 2, s.variant, state.options)
     })).filter(r => !r.res.dataInsufficient);
 
@@ -270,10 +300,10 @@ function renderCrossoverStrip() {
     const best = results[0];
     const pct = ((best.res.netValue / spend) * 100).toFixed(2);
     return `
-      <div class="crossover-card">
+      <div class="crossover-card ${best.slotCls}">
         <div class="crossover-spend">₹${spend.toLocaleString('en-IN')}/yr (${Math.round(getTravelShare() * 100)}% Travel)</div>
         <div class="crossover-winner">${best.name}</div>
-        <div class="crossover-val">${fmt(best.res.netValue)} (${pct}%)</div>
+        <div class="crossover-val" style="color:${best.slotColor}">${fmt(best.res.netValue)} (${pct}%)</div>
       </div>
     `;
   }).join('');
@@ -330,6 +360,79 @@ function updateVariantVisibility(slot) {
   }
 }
 
+function renderSpendChart() {
+  const chartEl = document.getElementById('spendChart');
+  if (!chartEl) return;
+
+  const spendLevels = [400000, 600000, 800000, 1000000, 1500000];
+  const slots = getSlots();
+  const colors = ['#059669', '#4f46e5', '#d97706'];
+
+  const series = slots.map((s, idx) => ({
+    name: s.card.name,
+    color: colors[idx],
+    points: spendLevels.map(spend => {
+      const res = calculateNetValue(s.card, s.ex, s.off, buildSplitSpend(spend), 2, s.variant, state.options);
+      return res.dataInsufficient ? null : res.netValue;
+    })
+  }));
+
+  const allVals = series.flatMap(s => s.points).filter(v => v !== null);
+  if (!allVals.length) {
+    chartEl.innerHTML = '<p class="empty-note">Chart unavailable — insufficient reward data for selected cards.</p>';
+    return;
+  }
+
+  const minVal = Math.min(0, ...allVals);
+  const maxVal = Math.max(1000, ...allVals);
+  const range = (maxVal - minVal) || 1;
+  const W = 720;
+  const H = 170;
+  const padL = 56;
+  const padR = 24;
+  const padT = 16;
+  const padB = 28;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+
+  const xPos = i => padL + (i / (spendLevels.length - 1)) * plotW;
+  const yPos = v => padT + ((maxVal - v) / range) * plotH;
+
+  const gridLines = [0, 0.5, 1].map(t => {
+    const val = minVal + t * range;
+    const y = yPos(val);
+    return `
+      <line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="#e2e8f0" stroke-dasharray="3 3" />
+      <text x="${padL - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="10" fill="#64748b">${fmt(Math.round(val))}</text>
+    `;
+  }).join('');
+
+  const xLabels = spendLevels.map((sp, i) => `
+    <text x="${xPos(i).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#475569">₹${sp / 100000}L</text>
+  `).join('');
+
+  const linesSvg = series.map(s => {
+    const valid = s.points.map((v, i) => (v === null ? null : { x: xPos(i), y: yPos(v), v })).filter(Boolean);
+    if (!valid.length) return '';
+    const d = valid.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' ');
+    const dots = valid.map(p => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4" fill="${s.color}" stroke="#ffffff" stroke-width="1.5"><title>${s.name}: ${fmt(p.v)}</title></circle>`).join('');
+    return `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />${dots}`;
+  }).join('');
+
+  const legendHtml = series.map(s => `
+    <span class="legend-item"><span class="slot-dot" style="background:${s.color}"></span>${s.name}</span>
+  `).join('');
+
+  chartEl.innerHTML = `
+    <div class="chart-legend">${legendHtml}</div>
+    <svg class="chart-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Year 2+ Net Value by Annual Spend">
+      ${gridLines}
+      ${xLabels}
+      ${linesSvg}
+    </svg>
+  `;
+}
+
 export function render() {
   const slots = getSlots();
   const y1s = slots.map(s => calculateNetValue(s.card, s.ex, s.off, state.spend, 1, s.variant, state.options));
@@ -342,6 +445,7 @@ export function render() {
   dom.ledgerRow.innerHTML = slots.map((s, i) => renderLedgerCell(s.card.id, s.variant, !y2s[i].dataInsufficient && y2s[i].netValue === maxY2)).join('');
 
   renderCrossoverStrip();
+  renderSpendChart();
   renderSpendTable();
   updateUrlFromState();
 }
@@ -477,10 +581,8 @@ export function attachEvents() {
     render();
   });
 
-  dom.presetTable.addEventListener('click', e => {
-    const row = e.target.closest('[data-spend]');
-    if (!row) return;
-    const split = buildSplitSpend(Number(row.dataset.spend));
+  const applySplitSpend = totalSpend => {
+    const split = buildSplitSpend(totalSpend);
     setSpend('general', split.general);
     setSpend('travel', split.travel);
     setSpend('rent', 0);
@@ -490,5 +592,14 @@ export function attachEvents() {
     setSpend('international_spend', 0);
     syncSpendInputsFromState();
     render();
+  };
+
+  dom.presetTable.addEventListener('click', e => {
+    const row = e.target.closest('[data-spend]');
+    if (row) applySplitSpend(Number(row.dataset.spend));
+  });
+
+  document.querySelectorAll('[data-quick-spend]').forEach(btn => {
+    btn.addEventListener('click', () => applySplitSpend(Number(btn.dataset.quickSpend)));
   });
 }
