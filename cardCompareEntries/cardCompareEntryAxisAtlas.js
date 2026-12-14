@@ -19,6 +19,7 @@ export const cardProfile = {
   ],
   "joining_fee": 5000,
   "annual_fee": 10000,
+  "current_annual_fee": 5000,
   "fees_gst_inclusive": false,
   "waiver_spend_threshold": null,
   "waiver_condition": "No spend-based annual fee waiver. Annual fee revised from ₹5,000 + GST to ₹10,000 + GST (₹11,800 incl. 18% GST) effective 01-07-2027 (renewals prior to 01-07-2027 remain ₹5,000 + GST). Tier renewal bonus EDGE Miles partially offset the fee for Gold (2,500 EM) and Platinum (5,000 EM) tiers.",
@@ -26,6 +27,7 @@ export const cardProfile = {
   "travel_reward_multiplier": 5,
   "base_point_value_inr": 1,
   "base_is_estimate": 0,
+  "forex_markup_percent": 3.5,
   "redemption_value_by_category_inr": {
     "travel_edge_flights_hotels": 1.0,
     "vouchers": 1.0,

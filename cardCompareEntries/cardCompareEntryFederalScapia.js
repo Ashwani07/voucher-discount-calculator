@@ -42,6 +42,17 @@ export const cardProfile = {
   "fees_mitc_url": "https://www.federal.bank.in/documents/d/guest/mitc_v11-30_04_26",
   "rewards_mitc_url": "https://www.federal.bank.in/documents/d/guest/cardholder-agreement-v13-20_06_26",
   "kfs_url": "https://www.federal.bank.in/documents/d/guest/kfs_v11-30_04_26",
+  "card_type": "credit",
+  "network": "Visa",
+  "network_tier": "visa_signature",
+  "forex_markup_percent": 0,
+  "lounge": {
+    "domestic": { "visits": 99, "period": "year", "spend_gate_inr": 20000, "gate_period": "month", "note": "Unlimited domestic lounge on ₹20,000/mo spend (Visa variant)" }
+  },
+  "category_rates": [
+    { "category": "international_forex", "rate_percent": 0, "label": "International / Forex (0%)", "cap_note": "0% forex markup (earns 0% base coins on forex)" },
+    { "category": "flights_hotels", "rate_percent": 4.0, "label": "Scapia App Travel", "cap_note": "20% Scapia Coins (4% value) on app travel bookings" }
+  ],
   "source_url": "https://www.federal.bank.in/scapia",
   "last_verified": "2026-08-14",
   "notes": "Base rate CONFIRMED via official Federal Bank Cardholder Agreement: 10% Scapia Coins on Visa (min ₹20/txn), 5% on RuPay/UPI (min ₹500/txn), 20% on app travel bookings (variant-agnostic) — all under the same 5-coins=₹1 conversion, so real values are 2%, 1%, and 4% respectively. RuPay's \"5%\" ambiguity from earlier is now resolved: it IS coin-count, same as Visa. Coin value can change with 1 month notice per the Agreement — not permanently fixed. Per the Cardholder Agreement, spend on each variant tracks separately toward the ₹20,000 lounge threshold too — a cardholder with both variants can't combine Visa + RuPay spend to unlock lounge access faster; see the lounge offer entry."

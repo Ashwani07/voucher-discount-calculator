@@ -3,8 +3,13 @@
 // — do not hand-edit here. To change a card, edit its file in
 // cardCompareEntries/ and run: node cardCompareBuildData.js
 
-import { cardProfiles, exclusions, offers } from './cardCompareGeneratedData.js';
-export { cardProfiles, exclusions, offers };
+import { cardProfiles as allCardProfiles, exclusions, offers } from './cardCompareGeneratedData.js';
+
+// Credit-card-only export for compare.html and cardCompareDiscover.html so
+// debit cards never leak into credit-card comparison or discovery rankings.
+export const cardProfiles = allCardProfiles.filter(c => c.card_type !== 'debit');
+export const debitCardProfiles = allCardProfiles.filter(c => c.card_type === 'debit');
+export { allCardProfiles, exclusions, offers };
 
 export function getExclusionsForCard(cardId) {
   return exclusions.filter(e => e.card_id === cardId);

@@ -27,6 +27,15 @@ export const cardProfile = {
   "base_point_value_inr": null,
   "base_is_estimate": 1,
   "accelerated_category_rate": null,
+  "forex_markup_percent": 2.0,
+  "category_rates": [
+    {
+      "category": "international_forex",
+      "rate_percent": 2.0,
+      "label": "International / Forex",
+      "cap_note": "2% forex markup (lowest markup tier among HDFC cards)"
+    }
+  ],
   "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
   "rewards_mitc_url": null,
   "source_url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",

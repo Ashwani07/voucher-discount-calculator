@@ -1,7 +1,14 @@
 {
   "name": "vouchwise",
   "version": "1.0.0",
+  "type": "module",
   "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/style.css --minify",
+    "build:cards": "node js/cardCompareBuildData.js",
+    "pretest": "npm run build:cards",
+    "test": "node tests/walletCheatSheet.test.mjs"
+  },
   "dependencies": {
     "tailwindcss": "^3.4.4"
   }

@@ -26,6 +26,18 @@ export const cardProfile = {
   "base_is_estimate": 0,
   "fees_mitc_url": "https://www.au.bank.in/content/dam/aubank/in/en/pdf/credit-card/MITC(with-Schedule-of-Charges).pdf",
   "rewards_mitc_url": "https://www.au.bank.in/pdf/credit-card/revision-of-ixigo-au-credit-card-usage-tnc.pdf",
+  "card_type": "credit",
+  "network": "Visa",
+  "network_tier": "visa_platinum",
+  "forex_markup_percent": 0,
+  "lounge": {
+    "domestic": { "visits": 8, "period": "year", "spend_gate_inr": 20000, "gate_period": "quarter", "note": "Spend-gated domestic airport lounge" },
+    "railway": { "visits": 8, "period": "year", "spend_gate_inr": 20000, "gate_period": "quarter", "note": "Spend-gated railway lounge access" }
+  },
+  "category_rates": [
+    { "category": "train_ixigo", "rate_percent": 2.5, "label": "Train / ixigo Bookings", "cap_note": "Zero PG fee on ixigo trains + 10% off flights/hotels/buses" },
+    { "category": "international_forex", "rate_percent": 0, "label": "International / Forex (0%)", "cap_note": "0% forex markup" }
+  ],
   "source_url": "https://www.ixigo.com/travel-credit-card/comparison",
   "last_verified": "2026-08-13",
   "notes": "RESOLVED — base rate gap closed. Real effective rate is 1.25% (best-case, via ixigo Money), not the \"5 points/₹200\" framing alone. ₹99+GST redemption fee applies per redemption (min 200 points) — a real friction cost worth surfacing in UI. Monthly earn cap: 10,000 points/statement cycle. Quarterly milestone: ₹75,000 spend → 5,000 bonus points (₹2,500 best-case value). Train bookings via ixigo earn at 2.5% (stated directly as a rupee-value %, not coin-count — unlike the base rate; source doesn't clarify, treat with same caution as Scapia's RuPay ambiguity). Lounge spend threshold conflicting across sources (₹20,000 vs ₹50,000/quarter) — see offers entry. NOTE re: variants — unlike Scapia, ixigo AU's Visa and RuPay variants earn the SAME base rate (5 points/₹200 both) per the official comparison page — no `variants` array needed here. The two variants differ on features instead: UPI support and ₹2L travel insurance are RuPay-only, international acceptance and Priority Pass lounge are Visa-only. Don't assume every co-branded card needs a variants split — check each one."

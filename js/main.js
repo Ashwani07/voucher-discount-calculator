@@ -56,6 +56,19 @@ window.addEventListener("hashchange", () => {
   applyBrandPreselectFromHash();
 });
 
+// Keep Voucher Calculator wallet UI in sync if walletCardIds changes in another tab (e.g. wallet.html)
+window.addEventListener('storage', event => {
+  if (event.key !== 'walletCardIds') return;
+  renderWalletUI();
+  if (state.currentBrandId && dom.resultsSection && !dom.resultsSection.classList.contains('hidden')) {
+    if (getActiveWalletIds().length) {
+      refreshPortalResults({ scroll: false, force: true });
+    } else {
+      dom.resultsSection.classList.add('hidden');
+    }
+  }
+});
+
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', bootstrap, { once: true });
 } else {

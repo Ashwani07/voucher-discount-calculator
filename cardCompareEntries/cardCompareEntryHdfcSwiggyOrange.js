@@ -25,6 +25,14 @@ export const cardProfile = {
   "base_is_estimate": 1,
   "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
   "rewards_mitc_url": null,
+  "card_type": "credit",
+  "network": "Mastercard",
+  "network_tier": "mastercard_world",
+  "lounge": null,
+  "category_rates": [
+    { "category": "swiggy", "rate_percent": 10.0, "label": "Swiggy / Instamart / Dineout", "cap_note": "10% cashback up to ₹1,500/mo" },
+    { "category": "online_shopping", "rate_percent": 5.0, "label": "Online Shopping (Select MCCs)", "cap_note": "5% cashback on select online merchants up to ₹1,500/mo" }
+  ],
   "source_url": null,
   "last_verified": "2026-08-14",
   "notes": "Weakest of the three HDFC cards added today. Cashback rate not disclosed anywhere in this MITC (same \"defined in product feature T&C\" gap as every other card). Forex markup and fuel surcharge waiver status: UNCONFIRMED — this card's row in the fee table did not show clear values for either column in the extracted text, genuinely ambiguous, not a confident inference. CONFIRMED and notable: cashback is credited DIRECTLY against statement balance (not points-based) for statements generated after 21 June 2024 — older \"Swiggy Money\" model (redeemable only on Swiggy app) applied before that cutoff. FUP cap: ₹3,500 cashback/statement cycle — a direct rupee cap, unlike the points-based caps on other cards (CONFIRMED). Cashback redemption fee: ₹0 — Swiggy card is EXPLICITLY EXCLUDED from the general ₹50 cashback redemption fee (confirmed, effective 1 Aug 2024) — a real, positive differentiator worth surfacing. No lounge access — Swiggy card is absent from the MITC's lounge-eligible variant list, which reads as an exhaustive list, so treating this as a confirmed \"no\" rather than an unknown."

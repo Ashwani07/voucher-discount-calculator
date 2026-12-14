@@ -28,6 +28,13 @@ export const cardProfile = {
   "accelerated_category_rate": null,
   "fees_mitc_url": null,
   "rewards_mitc_url": null,
+  "card_type": "credit",
+  "network": "Visa",
+  "network_tier": "visa_signature",
+  "lounge": null,
+  "category_rates": [
+    { "category": "online_bank_offers", "rate_percent": 1.33, "label": "Online Instant Bank Offers", "cap_note": "Eligible for HSBC instant bank discounts & Accor/Marriott transfers" }
+  ],
   "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/",
   "last_verified": "2026-08-15",
   "notes": "Open-market card, unlike HSBC Premier — but NOT unrestricted: eligibility requires being an Indian resident specifically in one of 20 named cities (Chennai, Gurgaon, Delhi NCR, Pune, Noida, Hyderabad, Mumbai, Bengaluru, Kochi, Coimbatore, Jaipur, Chandigarh, Ahmedabad, Kolkata, Amritsar, Baroda, Indore, Lucknow, Nagpur, Surat, Trivandrum) — most cards in this dataset have no such geographic restriction, worth its own taxonomy consideration (income/relationship gating vs geographic gating are different kinds of \"can I even get this card\"). Income requirement: ₹6L/year salaried (age 18-65) or ₹12L/year self-employed (age 25-65) — much lower bar than HSBC Premier or Times Black. Forex markup: NOT stated on this page, genuine gap — HSBC Premier's own page had this conflict issue (0.99% vs 1.99%), so don't assume Platinum shares either number without checking its own MITC once found. Air miles conversion: direct partnerships with Air India, Etihad Airways, British Airways, and Singapore Airlines specifically named — narrower airline list than a typical points marketplace, worth noting as a real constraint on travel redemption value."
@@ -111,6 +118,17 @@ export const offers = [
     "cap_count": null,
     "value_description": "Visa Signature perks: complimentary 12-month Times Prime subscription (bundles Spotify Premium, Uber One, Discovery+, Moneycontrol Pro, Lenskart Gold); 2x/year complimentary flight seat selection on domestic MakeMyTrip bookings; 15% cashback to MakeMyTrip Wallet for India hotel stays booked with promo code VISASIGNATURE",
     "estimated_value_inr": null,
+    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+  },
+  {
+    "card_id": "hsbc_visa_platinum",
+    "offer_type": "movies",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "monthly",
+    "cap_count": 2,
+    "value_description": "BookMyShow Saturday App offer: Buy 1 Get 1 free up to ₹250 on Saturdays via BMS mobile app",
+    "estimated_value_inr": 250,
     "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
   }
 ];

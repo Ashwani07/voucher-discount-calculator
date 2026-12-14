@@ -72,10 +72,7 @@ export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCate
     categoryBreakdown: []
   };
 
-  if (result.hasUnknownRate || result.hasUnknownPointValue) {
-    // Can't compute a real number — say so, don't fabricate one.
-    return result;
-  }
+  const canComputeRewards = !(result.hasUnknownRate || result.hasUnknownPointValue);
 
   for (const [category, amount] of Object.entries(spendByCategory)) {
     if (!amount) continue;
@@ -95,6 +92,20 @@ export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCate
           : amount * (exclusion.extra_fee_percent / 100);
         result.extraFees += feeBase;
       }
+    }
+
+    if (
+      category === 'international_spend' &&
+      !(exclusion && exclusion.extra_fee_percent) &&
+      typeof cardProfile.forex_markup_percent === 'number' &&
+      cardProfile.forex_markup_percent > 0
+    ) {
+      result.extraFees += Math.round(amount * (cardProfile.forex_markup_percent / 100) * 100) / 100;
+    }
+
+    if (!canComputeRewards) {
+      result.categoryBreakdown.push({ category, amount, rate: null, factor, value: null });
+      continue;
     }
 
     let categoryRate = baseRate;
@@ -118,13 +129,14 @@ export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCate
  * annual fee applies unless the spend threshold waives it.
  */
 export function calculateFees(cardProfile, annualSpend, year, options = {}) {
+  const effectiveAnnualFee = cardProfile.current_annual_fee ?? cardProfile.annual_fee ?? 0;
   const feeWaived = cardProfile.waiver_spend_threshold
     ? annualSpend >= cardProfile.waiver_spend_threshold
-    : cardProfile.annual_fee === 0; // structurally free cards (no threshold, always 0)
+    : effectiveAnnualFee === 0; // structurally free cards (no threshold, always 0)
 
   const gstMultiplier = (options.includeGst && cardProfile.fees_gst_inclusive === false) ? 1.18 : 1;
   const joiningFee = year === 1 ? Math.round((cardProfile.joining_fee || 0) * gstMultiplier) : 0;
-  const annualFee = year === 1 ? 0 : (feeWaived ? 0 : Math.round((cardProfile.annual_fee || 0) * gstMultiplier));
+  const annualFee = year === 1 ? 0 : (feeWaived ? 0 : Math.round(effectiveAnnualFee * gstMultiplier));
 
   return { joiningFee, annualFee, totalFees: joiningFee + annualFee, feeWaived };
 }
