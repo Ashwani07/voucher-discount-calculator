@@ -67,7 +67,8 @@ function updateUrlFromState() {
   const cardA = getCard(state.cardAId);
   const cardB = getCard(state.cardBId);
   const cardC = getCard(state.cardCId);
-  const path = `/compare/${cardA.slug}-vs-${cardB.slug}`;
+  const isSubpathStatic = window.location.pathname.startsWith('/vouchwise/');
+  const path = isSubpathStatic ? window.location.pathname : `/compare/${cardA.slug}-vs-${cardB.slug}`;
 
   const params = new URLSearchParams();
   if (cardC) params.set('c', cardC.slug);
@@ -259,13 +260,13 @@ function renderLedgerCell(cardId, variant, isWinnerY2) {
         <span>${card.name}</span>
         ${isWinnerY2 ? '<span class="winner-pill">BEST YR 2+</span>' : ''}
       </div>
-      <div class="ledger-line"><span>Reward value</span><span>${fmt(y1.rewardValue)}</span></div>
+      <div class="ledger-line"><span>Reward value</span><span>${y1.dataInsufficient ? 'n/a' : fmt(y1.rewardValue)}</span></div>
       ${renderRewardFormula(card, y1)}
       <div class="ledger-line"><span>Welcome / milestone offers (Yr 1)</span><span>${fmt(y1.offerValue)}</span></div>
       <div class="ledger-line"><span>Annual fee${gstNote} (Yr 1 / Yr 2+)</span><span class="neg">-${fmt(y1.fees.totalFees).slice(1)} / -${fmt(y2.fees.totalFees).slice(1)}</span></div>
       ${y1.extraCategoryFees > 0 ? `<div class="ledger-line"><span>Category convenience fees</span><span class="neg">-${fmt(y1.extraCategoryFees).slice(1)}</span></div>` : ''}
-      <div class="ledger-line total"><span>Net, Year 1</span><span class="${y1.netValue >= 0 ? 'pos' : 'neg'}">${fmt(y1.netValue)}</span></div>
-      <div class="ledger-line total"><span>Net, Year 2+</span><span class="${y2.netValue >= 0 ? 'pos' : 'neg'}">${fmt(y2.netValue)}${returnPctY2}</span></div>
+      <div class="ledger-line total"><span>Net, Year 1</span><span class="${y1.dataInsufficient ? '' : (y1.netValue >= 0 ? 'pos' : 'neg')}">${y1.dataInsufficient ? 'n/a (unverified base)' : fmt(y1.netValue)}</span></div>
+      <div class="ledger-line total"><span>Net, Year 2+</span><span class="${y2.dataInsufficient ? '' : (y2.netValue >= 0 ? 'pos' : 'neg')}">${y2.dataInsufficient ? 'n/a (unverified base)' : `${fmt(y2.netValue)}${returnPctY2}`}</span></div>
       ${appliedOffersList}
       ${y1.voucherOfferCount > 0 ? `<div class="uncounted-note">+ ${y1.voucherOfferCount} voucher/conditional benefit${y1.voucherOfferCount > 1 ? 's' : ''} shown in "What you get" below, NOT counted here.</div>` : ''}
       ${y1.expiredOfferCount > 0 ? `<div class="uncounted-note">${y1.expiredOfferCount} vendor offer${y1.expiredOfferCount > 1 ? 's' : ''} marked EXPIRED and excluded.</div>` : ''}

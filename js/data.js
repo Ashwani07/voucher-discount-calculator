@@ -36771,7 +36771,7 @@ export const masterCards = [
     "id": "hdfc_regalia_gold",
     "name": "HDFC Regalia Gold",
     "rewardType": "points",
-    "pointValue": "0.5",
+    "pointValue": "0.65",
     "spendBlock": "200",
     "pointsPerBlock": "5.0",
     "reward_nature": "portal_points",
@@ -36796,7 +36796,7 @@ export const masterCards = [
     },
     "applyURL": "https://vouchwise.in/out/apply-hdfc-regalia-gold",
     "applyStatus": "direct",
-    "assumption_note": "Assuming 1 Reward Point = ₹0.50 via SmartBuy travel redemption.",
+    "assumption_note": "Assuming 1 Reward Point = ₹0.65 via Exclusive Gold Catalogue (₹0.50 via SmartBuy flights/hotels).",
     "direct_reward_note": "5x on SmartBuy capped at ₹30,000/month voucher spend (3,000 RP)"
   },
   {
@@ -37312,8 +37312,8 @@ export const masterCards = [
     "direct_reward_note": ""
   },
   {
-    "id": "kotak_solitare",
-    "name": "Kotak Solitare",
+    "id": "kotak_solitaire",
+    "name": "Kotak Solitaire",
     "rewardType": "points",
     "pointValue": "1.0",
     "spendBlock": "100",

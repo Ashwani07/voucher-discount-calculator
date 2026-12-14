@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-14T10:01:22.122Z
+// Generated: 2026-12-14T11:44:51.814Z
 
 export const cardProfiles = [
   {
@@ -128,16 +128,16 @@ export const cardProfiles = [
       "domestic": {
         "visits": 8,
         "period": "year",
-        "spend_gate_inr": 20000,
+        "spend_gate_inr": null,
         "gate_period": "quarter",
-        "note": "Spend-gated domestic airport lounge"
+        "note": "Domestic airport lounge (spend threshold conflicting across sources: ₹20k vs ₹50k/quarter — verify on MITC)"
       },
       "railway": {
         "visits": 8,
         "period": "year",
-        "spend_gate_inr": 20000,
+        "spend_gate_inr": null,
         "gate_period": "quarter",
-        "note": "Spend-gated railway lounge access"
+        "note": "Railway lounge access (spend threshold conflicting across sources: ₹20k vs ₹50k/quarter — verify on MITC)"
       }
     },
     "category_rates": [

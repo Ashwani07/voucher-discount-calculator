@@ -31,8 +31,8 @@ export const cardProfile = {
   "network_tier": "visa_platinum",
   "forex_markup_percent": 0,
   "lounge": {
-    "domestic": { "visits": 8, "period": "year", "spend_gate_inr": 20000, "gate_period": "quarter", "note": "Spend-gated domestic airport lounge" },
-    "railway": { "visits": 8, "period": "year", "spend_gate_inr": 20000, "gate_period": "quarter", "note": "Spend-gated railway lounge access" }
+    "domestic": { "visits": 8, "period": "year", "spend_gate_inr": null, "gate_period": "quarter", "note": "Domestic airport lounge (spend threshold conflicting across sources: ₹20k vs ₹50k/quarter — verify on MITC)" },
+    "railway": { "visits": 8, "period": "year", "spend_gate_inr": null, "gate_period": "quarter", "note": "Railway lounge access (spend threshold conflicting across sources: ₹20k vs ₹50k/quarter — verify on MITC)" }
   },
   "category_rates": [
     { "category": "train_ixigo", "rate_percent": 2.5, "label": "Train / ixigo Bookings", "cap_note": "Zero PG fee on ixigo trains + 10% off flights/hotels/buses" },

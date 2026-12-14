@@ -24,6 +24,7 @@ const exclusions = [];
 const offers = [];
 
 const seenIds = new Set();
+const seenSlugs = new Set();
 for (const file of files) {
   const mod = await import(pathToFileURL(path.resolve(ENTRIES_DIR, file)).href);
   if (!mod.cardProfile) {
@@ -36,6 +37,12 @@ for (const file of files) {
   if (seenIds.has(mod.cardProfile.id)) {
     throw new Error(`Duplicate cardProfile id "${mod.cardProfile.id}" in ${file}.`);
   }
+  if (mod.cardProfile.slug) {
+    if (seenSlugs.has(mod.cardProfile.slug)) {
+      throw new Error(`Duplicate cardProfile slug "${mod.cardProfile.slug}" in ${file}.`);
+    }
+    seenSlugs.add(mod.cardProfile.slug);
+  }
   if (mod.cardProfile.card_type != null && !['credit', 'debit'].includes(mod.cardProfile.card_type)) {
     throw new Error(`Invalid card_type "${mod.cardProfile.card_type}" in ${file}.`);
   }
@@ -47,8 +54,22 @@ for (const file of files) {
   }
   seenIds.add(mod.cardProfile.id);
   cardProfiles.push(mod.cardProfile);
-  if (mod.exclusions) exclusions.push(...mod.exclusions);
-  if (mod.offers) offers.push(...mod.offers);
+  if (mod.exclusions) {
+    for (const ex of mod.exclusions) {
+      if (ex.card_id !== mod.cardProfile.id) {
+        throw new Error(`Exclusion card_id "${ex.card_id}" does not match "${mod.cardProfile.id}" in ${file}.`);
+      }
+    }
+    exclusions.push(...mod.exclusions);
+  }
+  if (mod.offers) {
+    for (const off of mod.offers) {
+      if (off.card_id !== mod.cardProfile.id) {
+        throw new Error(`Offer card_id "${off.card_id}" does not match "${mod.cardProfile.id}" in ${file}.`);
+      }
+    }
+    offers.push(...mod.offers);
+  }
 }
 
 const banner = `// js/cardCompareGeneratedData.js

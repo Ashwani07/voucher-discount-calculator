@@ -4,7 +4,7 @@
 
 import assert from 'node:assert/strict';
 import { cardProfiles, debitCardProfiles, getExclusionsForCard } from '../js/cardCompareData.js';
-import { calculateFees, calculateRewardValue } from '../js/cardCompareCalc.js';
+import { calculateFees, calculateOfferValue, calculateRewardValue } from '../js/cardCompareCalc.js';
 import { buildWalletCheatSheet, formatCheatSheetText, resolveProfileId } from '../js/walletCheatSheetCalc.js';
 
 // 1. Debit cards must never leak into credit cardProfiles
@@ -79,5 +79,22 @@ const regaliaSheet = buildWalletCheatSheet(['hdfc_regalia_gold'], []);
 const offline = regaliaSheet.categories.find(c => c.id === 'offline_general');
 assert.equal(offline.items[0].ratePercent, 1.625);
 assert.equal(offline.items[0].badge, '1.625%');
+
+// 9. calculateOfferValue: voucher/discount/vendor/expired/cap_count rules
+const sampleOffers = [
+  { offer_type: 'other', condition_type: 'with_spend', spend_threshold: 100000, frequency: 'quarterly', cap_count: 1, value_type: 'voucher', offer_source: 'card_benefit', estimated_value_inr: 1500, value_description: 'Quarterly milestone voucher' },
+  { offer_type: 'dining', condition_type: 'flat', spend_threshold: null, frequency: 'yearly', cap_count: 1, value_type: 'discount', offer_source: 'vendor_offer', valid_until: '2099-12-31', estimated_value_inr: 3000, value_description: 'Live vendor discount' },
+  { offer_type: 'dining', condition_type: 'flat', spend_threshold: null, frequency: 'yearly', cap_count: 1, value_type: 'voucher', offer_source: 'vendor_offer', valid_until: '2020-01-01', estimated_value_inr: 2000, value_description: 'Expired vendor voucher' },
+  { offer_type: 'other', condition_type: 'flat', spend_threshold: null, frequency: 'per_booking', cap_count: 1, offer_source: 'card_benefit', estimated_value_inr: 2500, value_description: 'Welcome points' }
+];
+const withoutVouchers = calculateOfferValue(sampleOffers, 500000, 1, { includeVouchers: false });
+assert.equal(withoutVouchers.value, 2500);
+assert.equal(withoutVouchers.voucherOfferCount, 2);
+assert.equal(withoutVouchers.expiredOfferCount, 1);
+
+const withVouchers = calculateOfferValue(sampleOffers, 500000, 1, { includeVouchers: true });
+assert.equal(withVouchers.value, 2500 + 6000); // 4 * 1500 quarterly card_benefit voucher included; vendor_offer discount still excluded
+assert.equal(withVouchers.voucherOfferCount, 1);
+assert.equal(withVouchers.expiredOfferCount, 1);
 
 console.log('All wallet & cardCompare regression tests passed!');
