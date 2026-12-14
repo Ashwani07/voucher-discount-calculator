@@ -44,9 +44,9 @@ export const cardProfile = {
     "international": { "visits": 6, "period": "year", "note": "6 complimentary Priority Pass visits/year" }
   },
   "category_rates": [
-    { "category": "flights_hotels", "rate_percent": 5.0, "label": "Flights / Hotels / SmartBuy", "cap_note": "Up to 5X–10X via SmartBuy (4,000 pts/mo cap)" },
-    { "category": "dining_pos", "rate_percent": 2.5, "label": "Dining Out (Offline POS)", "cap_note": "Base 2.5% + SmartBuy Dineout offers" },
-    { "category": "offline_general", "rate_percent": 2.5, "label": "Offline Shopping / General", "cap_note": "5 pts / ₹200 (up to ₹0.65/pt on Gold Catalogue)" }
+    { "category": "flights_hotels", "rate_percent": 6.25, "label": "Flights / Hotels / SmartBuy", "cap_note": "Up to 5X flights (6.25%) – 10X hotels (12.5%) via SmartBuy at ₹0.50/pt (4,000 pts/mo cap)" },
+    { "category": "dining_pos", "rate_percent": 1.625, "label": "Dining Out (Offline POS)", "cap_note": "1.625% effective (5 pts/₹200 at ₹0.65/pt Gold Catalogue) + SmartBuy Dineout offers" },
+    { "category": "offline_general", "rate_percent": 1.625, "label": "Offline Shopping / General", "cap_note": "1.625% effective (5 pts/₹200 at ₹0.65/pt Gold Catalogue; ₹0.50/pt travel)" }
   ],
   "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
   "last_verified": "2026-09-06",

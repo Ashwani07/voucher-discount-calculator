@@ -33,7 +33,7 @@ export const cardProfile = {
   "network_tier": "visa_signature",
   "lounge": null,
   "category_rates": [
-    { "category": "online_bank_offers", "rate_percent": 1.33, "label": "Online Instant Bank Offers", "cap_note": "Eligible for HSBC instant bank discounts & Accor/Marriott transfers" }
+    { "category": "online_bank_offers", "rate_percent": 0, "label": "Online Instant Bank Offers", "cap_note": "Eligible for HSBC instant bank discounts & Accor/Marriott transfers (1.33 pts/₹100 base; pt value unverified)" }
   ],
   "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/",
   "last_verified": "2026-08-15",

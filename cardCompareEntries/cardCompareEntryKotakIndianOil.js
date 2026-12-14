@@ -1,0 +1,36 @@
+// cardCompareEntryKotakIndianOil.js
+// One card, one file. Edit this file to update Kotak IndianOil Credit Card.
+// After editing, regenerate js/cardCompareGeneratedData.js by running:
+//   node js/cardCompareBuildData.js
+
+export const cardProfile = {
+  "id": "kotak_indianoil",
+  "slug": "kotak-indianoil",
+  "name": "Kotak IndianOil Credit Card",
+  "issuer": "Kotak Mahindra Bank",
+  "bucket": "entry",
+  "card_type": "credit",
+  "network": "RuPay",
+  "network_tier": "rupay_select",
+  "eligibility_notes": "Standard entry-level Kotak eligibility.",
+  "tags": ["fuel"],
+  "joining_fee": 449,
+  "annual_fee": 449,
+  "fees_gst_inclusive": false,
+  "waiver_spend_threshold": 50000,
+  "waiver_condition": "Annual fee ₹449 + GST waived on ₹50,000 annual spend.",
+  "base_reward_multiplier": 1.33,
+  "base_point_value_inr": 0.25,
+  "base_is_estimate": 1,
+  "forex_markup_percent": 3.5,
+  "lounge": null,
+  "category_rates": [
+    { "category": "fuel", "rate_percent": 4.0, "label": "Fuel (IndianOil Pumps)", "cap_note": "Up to ~4% value back on IndianOil fuel + 1% surcharge waiver (monthly cap)" }
+  ],
+  "source_url": "https://www.kotak.bank.in/",
+  "last_verified": "2026-12-14",
+  "notes": "Co-branded RuPay fuel card for IndianOil fuel spends + UPI-linkable."
+};
+
+export const exclusions = [];
+export const offers = [];

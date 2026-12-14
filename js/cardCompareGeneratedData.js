@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-14T08:22:30.758Z
+// Generated: 2026-12-14T08:57:30.904Z
 
 export const cardProfiles = [
   {
@@ -46,6 +46,57 @@ export const cardProfiles = [
     "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
     "last_verified": "2026-12-14",
     "notes": "Key milestone card: 1,000 bonus MR points per calendar month on 4 transactions of ₹1,500+ each (utilities, insurance, NPS, Amazon Pay vouchers). Additional 1,000 bonus MR points on ₹20,000 monthly spend (enrollment required)."
+  },
+  {
+    "id": "amex_platinum_travel",
+    "slug": "amex-platinum-travel",
+    "name": "Amex Platinum Travel Credit Card",
+    "issuer": "American Express",
+    "bucket": "mid-tier",
+    "card_type": "credit",
+    "network": "Amex",
+    "network_tier": "amex",
+    "eligibility_notes": "Salaried/self-employed ≥₹6L/year; serviceable cities only.",
+    "tags": [
+      "travel",
+      "lounge-access",
+      "milestone"
+    ],
+    "joining_fee": 5000,
+    "annual_fee": 5000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": null,
+    "waiver_condition": "No spend-based fee waiver; milestone MR points & ₹10,000 Taj Stay voucher at ₹4L annual spend offset the fee.",
+    "base_reward_multiplier": 2,
+    "base_point_value_inr": 0.4,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 8,
+        "period": "year",
+        "spend_gate_inr": 0,
+        "gate_period": null,
+        "note": "8 complimentary domestic airport lounge visits/year (2/quarter)"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "utilities_nps",
+        "rate_percent": 4.8,
+        "label": "₹4L Annual Milestone Spends (Incl. Tax/Insurance/NPS)",
+        "cap_note": "48,000 total MR pts + ₹10,000 Taj voucher on ₹4L/year spend"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 0.8,
+        "label": "Offline Shopping / General",
+        "cap_note": "1 MR pt / ₹50 (~₹0.40/pt on Taj or ₹0.70+ on Marriott)"
+      }
+    ],
+    "source_url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+    "last_verified": "2026-12-14",
+    "notes": "Milestone powerhouse at ₹4L/year: 15,000 bonus MR at ₹1.9L + 25,000 bonus MR + ₹10,000 Taj Stay voucher at ₹4L (48,000 total MR pts)."
   },
   {
     "id": "au_ixigo",
@@ -144,6 +195,48 @@ export const cardProfiles = [
     "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
     "last_verified": "2026-12-02",
     "notes": "Post-devaluation profile (2027 revisions). Base earn: 2 EDGE Miles (EM) per ₹100 on eligible retail spends; 5 EM per ₹100 on eligible airline, hotel, and Travel EDGE bookings (capped at ₹2,00,000/month travel spend; base 2 EM/₹100 thereafter). Effective 01-01-2027, Miles Transfer ratios revised to: Group A = 2 EM : 1 Partner Mile/Point (capped at 30,000 EM/calendar year), Group B = 1 EM : 1 Partner Mile/Point (capped at 1,20,000 EM/calendar year). Effective 01-07-2027, annual fee doubles to ₹10,000 + GST (₹11,800). base_point_value_inr is set to ₹1.00 reflecting 1:1 voucher redemption, Travel EDGE portal redemption (1 EM = ₹1), and 1:1 Group B partner transfers (Group A drops to ₹0.50/EM at ₹1/partner mile from 01-01-2027). Forex markup: 3.5% + GST. Lounge access is NOT gated by quarterly spend requirements: Silver 8 domestic / 4 international per year; Gold (₹7.5L annual spend) 12 domestic / 4 international; Platinum (₹15L annual spend) 18 domestic / 4 international."
+  },
+  {
+    "id": "axis_flipkart",
+    "slug": "axis-flipkart",
+    "name": "Flipkart Axis Bank Credit Card",
+    "issuer": "Axis Bank (co-brand: Flipkart)",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "Mastercard",
+    "network_tier": "mastercard_world",
+    "eligibility_notes": "Standard Axis entry-level salaried/self-employed eligibility.",
+    "tags": [
+      "cashback",
+      "shopping"
+    ],
+    "joining_fee": 500,
+    "annual_fee": 500,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 350000,
+    "waiver_condition": "Annual fee ₹500 + GST waived on ₹3.5 Lakh annual spend.",
+    "base_reward_multiplier": 1,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": null,
+    "category_rates": [
+      {
+        "category": "online_shopping",
+        "rate_percent": 5,
+        "label": "Flipkart & Cleartrip",
+        "cap_note": "5% cashback on Flipkart & Cleartrip (4% on preferred partners like Swiggy/PVR/Uber)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1,
+        "label": "Offline Shopping / General",
+        "cap_note": "1% unlimited statement cashback on other eligible spends"
+      }
+    ],
+    "source_url": "https://www.axisbank.com/retail/cards/credit-card/flipkart-axisbank-credit-card",
+    "last_verified": "2026-12-14",
+    "notes": "5% cashback on Flipkart & Cleartrip, 4% on select preferred merchants, 1% elsewhere."
   },
   {
     "id": "axis_horizon",
@@ -459,6 +552,69 @@ export const cardProfiles = [
     "notes": "Base rate CONFIRMED via official Federal Bank Cardholder Agreement: 10% Scapia Coins on Visa (min ₹20/txn), 5% on RuPay/UPI (min ₹500/txn), 20% on app travel bookings (variant-agnostic) — all under the same 5-coins=₹1 conversion, so real values are 2%, 1%, and 4% respectively. RuPay's \"5%\" ambiguity from earlier is now resolved: it IS coin-count, same as Visa. Coin value can change with 1 month notice per the Agreement — not permanently fixed. Per the Cardholder Agreement, spend on each variant tracks separately toward the ₹20,000 lounge threshold too — a cardholder with both variants can't combine Visa + RuPay spend to unlock lounge access faster; see the lounge offer entry."
   },
   {
+    "id": "hdfc_dbm",
+    "slug": "hdfc-diners-black-metal",
+    "name": "HDFC Diners Club Black Metal Edition",
+    "issuer": "HDFC Bank",
+    "bucket": "high-tier",
+    "card_type": "credit",
+    "network": "Diners",
+    "network_tier": null,
+    "eligibility_notes": "Salaried ≥₹2.5L/month or self-employed ≥₹30L ITR.",
+    "tags": [
+      "travel",
+      "lounge-access",
+      "dining",
+      "lifestyle"
+    ],
+    "joining_fee": 10000,
+    "annual_fee": 10000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 800000,
+    "waiver_condition": "Annual fee ₹10,000 + GST waived on ₹8 Lakh annual spend.",
+    "base_reward_multiplier": 3.33,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 2,
+    "lounge": {
+      "domestic": {
+        "visits": 99,
+        "period": "year",
+        "spend_gate_inr": 0,
+        "gate_period": null,
+        "note": "Unlimited domestic airport lounge access (primary + add-on)"
+      },
+      "international": {
+        "visits": 99,
+        "period": "year",
+        "note": "Unlimited international airport lounge access"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "flights_hotels",
+        "rate_percent": 16.65,
+        "label": "Flights / Hotels / SmartBuy",
+        "cap_note": "5X flights (16.65%) to 10X hotels (33.3%) via SmartBuy (10,000 pts/month cap)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 3.33,
+        "label": "Offline Shopping / General",
+        "cap_note": "5 RP / ₹150 (3.33% at ₹1/RP on SmartBuy travel/airmiles)"
+      },
+      {
+        "category": "international_forex",
+        "rate_percent": 3.33,
+        "label": "International / Forex",
+        "cap_note": "2% forex markup vs 3.33% base earn"
+      }
+    ],
+    "source_url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition",
+    "last_verified": "2026-12-14",
+    "notes": "Flagship Diners Club card: 3.33% base rate, unlimited domestic/international lounges, 2% forex markup, and 10,000 bonus RP on ₹4L quarterly spend."
+  },
+  {
     "id": "hdfc_infinia_metal",
     "slug": "hdfc-infinia",
     "name": "HDFC Infinia Credit Card (Metal Edition)",
@@ -574,21 +730,21 @@ export const cardProfiles = [
     "category_rates": [
       {
         "category": "flights_hotels",
-        "rate_percent": 5,
+        "rate_percent": 6.25,
         "label": "Flights / Hotels / SmartBuy",
-        "cap_note": "Up to 5X–10X via SmartBuy (4,000 pts/mo cap)"
+        "cap_note": "Up to 5X flights (6.25%) – 10X hotels (12.5%) via SmartBuy at ₹0.50/pt (4,000 pts/mo cap)"
       },
       {
         "category": "dining_pos",
-        "rate_percent": 2.5,
+        "rate_percent": 1.625,
         "label": "Dining Out (Offline POS)",
-        "cap_note": "Base 2.5% + SmartBuy Dineout offers"
+        "cap_note": "1.625% effective (5 pts/₹200 at ₹0.65/pt Gold Catalogue) + SmartBuy Dineout offers"
       },
       {
         "category": "offline_general",
-        "rate_percent": 2.5,
+        "rate_percent": 1.625,
         "label": "Offline Shopping / General",
-        "cap_note": "5 pts / ₹200 (up to ₹0.65/pt on Gold Catalogue)"
+        "cap_note": "1.625% effective (5 pts/₹200 at ₹0.65/pt Gold Catalogue; ₹0.50/pt travel)"
       }
     ],
     "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
@@ -637,6 +793,119 @@ export const cardProfiles = [
     "source_url": null,
     "last_verified": "2026-08-14",
     "notes": "Weakest of the three HDFC cards added today. Cashback rate not disclosed anywhere in this MITC (same \"defined in product feature T&C\" gap as every other card). Forex markup and fuel surcharge waiver status: UNCONFIRMED — this card's row in the fee table did not show clear values for either column in the extracted text, genuinely ambiguous, not a confident inference. CONFIRMED and notable: cashback is credited DIRECTLY against statement balance (not points-based) for statements generated after 21 June 2024 — older \"Swiggy Money\" model (redeemable only on Swiggy app) applied before that cutoff. FUP cap: ₹3,500 cashback/statement cycle — a direct rupee cap, unlike the points-based caps on other cards (CONFIRMED). Cashback redemption fee: ₹0 — Swiggy card is EXPLICITLY EXCLUDED from the general ₹50 cashback redemption fee (confirmed, effective 1 Aug 2024) — a real, positive differentiator worth surfacing. No lounge access — Swiggy card is absent from the MITC's lounge-eligible variant list, which reads as an exhaustive list, so treating this as a confirmed \"no\" rather than an unknown."
+  },
+  {
+    "id": "hdfc_tata_neu_infinity",
+    "slug": "hdfc-tata-neu-infinity",
+    "name": "Tata Neu Infinity HDFC Bank Credit Card",
+    "issuer": "HDFC Bank (co-brand: Tata Neu)",
+    "bucket": "mid-tier",
+    "card_type": "credit",
+    "network": "RuPay",
+    "network_tier": "rupay_select",
+    "eligibility_notes": "Salaried ≥₹1L/month or self-employed ≥₹12L ITR.",
+    "tags": [
+      "cashback",
+      "shopping",
+      "lounge-access"
+    ],
+    "joining_fee": 1499,
+    "annual_fee": 1499,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 300000,
+    "waiver_condition": "Annual fee ₹1,499 + GST waived on ₹3 Lakh annual spend.",
+    "base_reward_multiplier": 1.5,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 2,
+    "lounge": {
+      "domestic": {
+        "visits": 8,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "8 domestic airport lounge visits/year (2/quarter; check latest HDFC spend gate)"
+      },
+      "international": {
+        "visits": 4,
+        "period": "year",
+        "note": "4 international Priority Pass visits/year (Visa variant)"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "online_shopping",
+        "rate_percent": 5,
+        "label": "Tata Neu Partner Brands",
+        "cap_note": "5% NeuCoins on Tata Neu app/brands (up to 10% with NeuPass)"
+      },
+      {
+        "category": "utilities_nps",
+        "rate_percent": 5,
+        "label": "Utilities / Insurance (via Tata Neu)",
+        "cap_note": "5% NeuCoins on Tata Pay utility/bill payments (monthly caps apply)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1.5,
+        "label": "Offline & UPI (Tata Neu App)",
+        "cap_note": "1.5% NeuCoins (500 NeuCoins/mo cap on UPI)"
+      }
+    ],
+    "source_url": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+    "last_verified": "2026-12-14",
+    "notes": "1 NeuCoin = ₹1 on Tata Neu ecosystem (BigBasket, 1mg, Croma, Air India, Taj). Strong RuPay UPI & utility card."
+  },
+  {
+    "id": "hsbc_liveplus",
+    "slug": "hsbc-live-plus",
+    "name": "HSBC Live+ Credit Card",
+    "issuer": "HSBC",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "visa_platinum",
+    "eligibility_notes": "Salaried ≥₹4L/year; serviceable HSBC cities only.",
+    "tags": [
+      "cashback",
+      "dining",
+      "lounge-access"
+    ],
+    "joining_fee": 999,
+    "annual_fee": 999,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 200000,
+    "waiver_condition": "Annual fee ₹999 + GST waived on ₹2 Lakh annual spend.",
+    "base_reward_multiplier": 1.5,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 4,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "4 complimentary domestic airport lounge visits/year (1/quarter)"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "dining_pos",
+        "rate_percent": 10,
+        "label": "Dining, Food Delivery & Groceries",
+        "cap_note": "10% cashback across dining, food delivery & groceries capped at ₹1,000/month"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1.5,
+        "label": "Offline Shopping / General",
+        "cap_note": "1.5% unlimited cashback on other eligible spends"
+      }
+    ],
+    "source_url": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+    "last_verified": "2026-12-14",
+    "notes": "10% cashback on dining, food delivery, and groceries (capped at ₹1,000/billing cycle); 1.5% unlimited cashback elsewhere."
   },
   {
     "id": "hsbc_premier",
@@ -694,6 +963,38 @@ export const cardProfiles = [
       "airmiles_1_to_1": 1
     },
     "redemption_browse_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+    "card_type": "credit",
+    "network": "Mastercard",
+    "network_tier": "mastercard_world",
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 6,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "6 complimentary domestic airport lounge visits/year"
+      },
+      "international": {
+        "visits": 4,
+        "period": "year",
+        "note": "4 complimentary international airport lounge visits/year"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "flights_hotels",
+        "rate_percent": 4,
+        "label": "Flights / Travel Aggregators",
+        "cap_note": "4 RP / ₹100 (4% at 1:1 airmiles/hotel conversion)"
+      },
+      {
+        "category": "international_forex",
+        "rate_percent": 4,
+        "label": "International / Forex",
+        "cap_note": "4 RP / ₹100 (4% earn vs 3.5% + GST forex markup)"
+      }
+    ],
     "fees_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
     "rewards_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
     "fees_and_charges_page_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
@@ -732,14 +1033,56 @@ export const cardProfiles = [
     "category_rates": [
       {
         "category": "online_bank_offers",
-        "rate_percent": 1.33,
+        "rate_percent": 0,
         "label": "Online Instant Bank Offers",
-        "cap_note": "Eligible for HSBC instant bank discounts & Accor/Marriott transfers"
+        "cap_note": "Eligible for HSBC instant bank discounts & Accor/Marriott transfers (1.33 pts/₹100 base; pt value unverified)"
       }
     ],
     "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/",
     "last_verified": "2026-08-15",
     "notes": "Open-market card, unlike HSBC Premier — but NOT unrestricted: eligibility requires being an Indian resident specifically in one of 20 named cities (Chennai, Gurgaon, Delhi NCR, Pune, Noida, Hyderabad, Mumbai, Bengaluru, Kochi, Coimbatore, Jaipur, Chandigarh, Ahmedabad, Kolkata, Amritsar, Baroda, Indore, Lucknow, Nagpur, Surat, Trivandrum) — most cards in this dataset have no such geographic restriction, worth its own taxonomy consideration (income/relationship gating vs geographic gating are different kinds of \"can I even get this card\"). Income requirement: ₹6L/year salaried (age 18-65) or ₹12L/year self-employed (age 25-65) — much lower bar than HSBC Premier or Times Black. Forex markup: NOT stated on this page, genuine gap — HSBC Premier's own page had this conflict issue (0.99% vs 1.99%), so don't assume Platinum shares either number without checking its own MITC once found. Air miles conversion: direct partnerships with Air India, Etihad Airways, British Airways, and Singapore Airlines specifically named — narrower airline list than a typical points marketplace, worth noting as a real constraint on travel redemption value."
+  },
+  {
+    "id": "icici_amazon",
+    "slug": "icici-amazon-pay",
+    "name": "Amazon Pay ICICI Bank Credit Card",
+    "issuer": "ICICI Bank (co-brand: Amazon)",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "visa_platinum",
+    "eligibility_notes": "Open-market co-branded card; instant digital approval for eligible Amazon accounts.",
+    "tags": [
+      "cashback",
+      "shopping"
+    ],
+    "joining_fee": 0,
+    "annual_fee": 0,
+    "fees_gst_inclusive": true,
+    "waiver_spend_threshold": null,
+    "waiver_condition": "Lifetime free — ₹0 joining and ₹0 annual fee.",
+    "base_reward_multiplier": 1,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": null,
+    "category_rates": [
+      {
+        "category": "online_shopping",
+        "rate_percent": 5,
+        "label": "Amazon.in (Prime)",
+        "cap_note": "5% unlimited Amazon Pay cashback for Prime members (3% non-Prime; 2% on Amazon Pay bills/gift cards)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1,
+        "label": "Offline Shopping / General",
+        "cap_note": "1% unlimited Amazon Pay cashback"
+      }
+    ],
+    "source_url": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card",
+    "last_verified": "2026-12-14",
+    "notes": "Lifetime free cashback card: 5% on Amazon.in for Prime (3% non-Prime), 2% on Amazon Pay partner/bill spends, 1% elsewhere. Usually excluded from ICICI instant bank sale discounts."
   },
   {
     "id": "icici_sapphiro",
@@ -819,6 +1162,52 @@ export const cardProfiles = [
     "notes": "RESOLVED — base rate gap closed. 2% on domestic spend, 2.5% on international, per ICICI's own FAQ. cardData.js is currently single-rate-per-card, so international's 2.5% isn't modeled yet — same simplification already noted for Scapia's app-travel rate. Add a category-level reward_rules table when a second card needs this (now two do). FEE CORRECTION (2026-09-06): joining_fee/annual_fee were previously stored as 23600 — this was the GST-inclusive figure (20000 x 1.18 = 23600 exactly), never labeled as such. Corrected to 20000, the pre-GST figure printed on ICICI's own live page ('₹20,000 + GST'), per site-wide policy to record pre-GST figures as shown on the issuer's page. GST will be layered in separately once the calculator supports it — until then, real cost is understated by the GST amount, same known gap as every other card. FOREX/DCC (2026-09-06): CONFIRMED via direct fetch of the card's own reward-points-tncs.pdf — forex markup and DCC (dynamic currency conversion) markup are the SAME unified rate, 1.49%, not two separate fees. This differs from HDFC Regalia Gold, where forex (2%) and DCC (1.75%) are genuinely two different charges — don't assume that pattern carries over to every card; each issuer's structure needs checking individually. POINT VALUE (2026-09-06): base_point_value_inr of 0.4 is the CASH/statement-credit redemption rate, confirmed via direct fetch of timesblack.com/allrewards ('Cashback at a value of 1 Reward Point = INR 0.40/-'). A higher ceiling of 'up to INR 1/-' exists for non-cash redemption categories (merchandise/vouchers), not modeled here — same conservative-value convention already used for HSBC Premier's redemption range. RENT SURCHARGE (2026-09-06): per the card's own reward-points-tncs.pdf, a 1% fee applies to rent payments via third-party merchants, but only from the 2nd such transaction in a calendar month — the first is fee-free. Recorded on the rent exclusion row below as a flat 1%, which slightly overstates the true cost on a month with only one rent payment — a known, flagged approximation, not a fabricated precision."
   },
   {
+    "id": "kotak_air",
+    "slug": "kotak-air",
+    "name": "Kotak Air Credit Card",
+    "issuer": "Kotak Mahindra Bank",
+    "bucket": "entry",
+    "card_type": "credit",
+    "eligibility_notes": "Open-market entry travel credit card from Kotak Mahindra Bank.",
+    "tags": [
+      "travel",
+      "lounge-access",
+      "airmiles"
+    ],
+    "joining_fee": 0,
+    "annual_fee": 999,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": null,
+    "waiver_condition": "₹999 + GST annual fee (1,000 bonus Air Miles welcome/renewal benefit; verify exact spend-waiver threshold on kotak.bank.in).",
+    "base_reward_multiplier": 1,
+    "travel_reward_multiplier": 3,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "redemption_value_by_category_inr": {
+      "kotak_unbox_flights_hotels": 1
+    },
+    "lounge": {
+      "domestic": {
+        "visits": 4,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "4 domestic airport lounge visits/year (up to 2/quarter)"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "flights_hotels",
+        "rate_percent": 3,
+        "label": "Flights / Hotels (Kotak Unbox)",
+        "cap_note": "3 Air Miles / ₹100 on Kotak Unbox flights & hotels (capped at 5,000 Air Miles/cycle)"
+      }
+    ],
+    "source_url": "https://www.kotak.bank.in/",
+    "last_verified": "2026-12-14",
+    "notes": "Base earn: 1 Air Mile per ₹100 on eligible retail spends. Accelerated travel earn: 3 Air Miles per ₹100 on Kotak Unbox flights & hotels (1 Air Mile = ₹1 on Kotak Unbox). 4 domestic lounge visits/year (up to 2/quarter)."
+  },
+  {
     "id": "kotak_air_plus",
     "slug": "kotak-air-plus",
     "name": "Kotak Air+ Credit Card",
@@ -843,12 +1232,268 @@ export const cardProfiles = [
       "kotak_unbox_flights_hotels": 1
     },
     "redemption_browse_url": "https://www.kotak.bank.in/",
+    "card_type": "credit",
+    "lounge": {
+      "domestic": {
+        "visits": 4,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "4 domestic airport lounge visits/year (up to 2/quarter)"
+      },
+      "international": {
+        "visits": 2,
+        "period": "year",
+        "note": "2 complimentary Priority Pass international lounge visits/year"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "flights_hotels",
+        "rate_percent": 5,
+        "label": "Flights / Hotels (Kotak Unbox)",
+        "cap_note": "5 Air Miles / ₹100 on Kotak Unbox flights & hotels (1 Air Mile = ₹1)"
+      }
+    ],
     "fees_mitc_url": "https://www.kotak.bank.in/",
     "rewards_mitc_url": "https://www.kotak.bank.in/",
     "fees_and_charges_page_url": "https://www.kotak.bank.in/",
     "source_url": "https://www.kotak.bank.in/",
     "last_verified": "2026-12-02",
     "notes": "Base earn: 2 Air Miles per ₹100 on eligible retail spends. Accelerated travel earn: 5 Air Miles per ₹100 on flight and hotel bookings via the Kotak Unbox portal (1 Air Mile = ₹1 on Kotak Unbox flights/hotels; also transferable to select airline/hotel partners). Joining & annual fee: ₹3,000 + GST (waived at ₹4,00,000 annual spend). Welcome benefit: 2,500 Air Miles within 120 days of issuance on payment of joining fee. Lounge access: 4 domestic visits/year (up to 2/quarter) + 2 international Priority Pass visits/year. Fuel surcharge waiver on ₹400–₹7,500 transactions."
+  },
+  {
+    "id": "kotak_indianoil",
+    "slug": "kotak-indianoil",
+    "name": "Kotak IndianOil Credit Card",
+    "issuer": "Kotak Mahindra Bank",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "RuPay",
+    "network_tier": "rupay_select",
+    "eligibility_notes": "Standard entry-level Kotak eligibility.",
+    "tags": [
+      "fuel"
+    ],
+    "joining_fee": 449,
+    "annual_fee": 449,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 50000,
+    "waiver_condition": "Annual fee ₹449 + GST waived on ₹50,000 annual spend.",
+    "base_reward_multiplier": 1.33,
+    "base_point_value_inr": 0.25,
+    "base_is_estimate": 1,
+    "forex_markup_percent": 3.5,
+    "lounge": null,
+    "category_rates": [
+      {
+        "category": "fuel",
+        "rate_percent": 4,
+        "label": "Fuel (IndianOil Pumps)",
+        "cap_note": "Up to ~4% value back on IndianOil fuel + 1% surcharge waiver (monthly cap)"
+      }
+    ],
+    "source_url": "https://www.kotak.bank.in/",
+    "last_verified": "2026-12-14",
+    "notes": "Co-branded RuPay fuel card for IndianOil fuel spends + UPI-linkable."
+  },
+  {
+    "id": "kotak_solitaire",
+    "slug": "kotak-solitaire",
+    "name": "Kotak Solitaire Credit Card",
+    "issuer": "Kotak Mahindra Bank",
+    "bucket": "premier-gated",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "visa_signature",
+    "eligibility_notes": "Invite-only / Kotak Solitaire wealth banking relationship.",
+    "tags": [
+      "travel",
+      "forex",
+      "lounge-access",
+      "airmiles"
+    ],
+    "joining_fee": 25000,
+    "annual_fee": 25000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": null,
+    "waiver_condition": "Relationship / Solitaire program fee terms apply (₹25,000 + GST standard tier).",
+    "base_reward_multiplier": 3,
+    "travel_reward_multiplier": 10,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 0,
+    "lounge": {
+      "domestic": {
+        "visits": 99,
+        "period": "year",
+        "spend_gate_inr": 0,
+        "gate_period": null,
+        "note": "Unlimited domestic airport lounge access"
+      },
+      "international": {
+        "visits": 99,
+        "period": "year",
+        "note": "Unlimited international airport lounge access"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "international_forex",
+        "rate_percent": 3,
+        "label": "International / Forex (0%)",
+        "cap_note": "0% forex markup + 3% base Air Miles"
+      },
+      {
+        "category": "flights_hotels",
+        "rate_percent": 10,
+        "label": "Flights / Hotels (Kotak Unbox)",
+        "cap_note": "Up to 10 Air Miles / ₹100 on Kotak Unbox travel"
+      }
+    ],
+    "source_url": "https://www.kotak.bank.in/",
+    "last_verified": "2026-12-14",
+    "notes": "Flagship relationship card with 0% forex markup, unlimited domestic/international lounges, and 3% base Air Miles (10% on Kotak Unbox travel)."
+  },
+  {
+    "id": "kotak_white",
+    "slug": "kotak-white",
+    "name": "Kotak White Credit Card",
+    "issuer": "Kotak Mahindra Bank",
+    "bucket": "mid-tier",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "visa_signature",
+    "eligibility_notes": "Higher-income salaried/self-employed or Privy League customers.",
+    "tags": [
+      "lifestyle",
+      "lounge-access"
+    ],
+    "joining_fee": 3000,
+    "annual_fee": 3000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 500000,
+    "waiver_condition": "Annual fee ₹3,000 + GST waived on ₹5 Lakh annual spend.",
+    "base_reward_multiplier": 0,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 1,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 8,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "Complimentary domestic airport lounge visits (2/quarter)"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "offline_general",
+        "rate_percent": 1.5,
+        "label": "Milestone White Pass Value",
+        "cap_note": "No base points; ~1.5%–2% effective via annual milestone White Pass vouchers"
+      }
+    ],
+    "source_url": "https://www.kotak.bank.in/",
+    "last_verified": "2026-12-14",
+    "notes": "Milestone-driven card: earns White Pass luxury/travel vouchers at ₹2L, ₹4L, ₹6L, ₹9L, ₹12L annual spend instead of per-transaction base points."
+  },
+  {
+    "id": "kotak_zen",
+    "slug": "kotak-zen-signature",
+    "name": "Kotak Zen Signature Credit Card",
+    "issuer": "Kotak Mahindra Bank",
+    "bucket": "mid-tier",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "visa_signature",
+    "eligibility_notes": "Standard salaried/self-employed eligibility.",
+    "tags": [
+      "shopping",
+      "lifestyle",
+      "lounge-access"
+    ],
+    "joining_fee": 1500,
+    "annual_fee": 1500,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 150000,
+    "waiver_condition": "Annual fee ₹1,500 + GST waived on ₹1.5 Lakh annual spend.",
+    "base_reward_multiplier": 3.33,
+    "base_point_value_inr": 0.25,
+    "base_is_estimate": 1,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 8,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "8 domestic airport lounge visits/year (2/quarter)"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "online_shopping",
+        "rate_percent": 1.67,
+        "label": "Shopping & Lifestyle",
+        "cap_note": "10 Zen Points / ₹150 (~1.67% at ₹0.25/pt)"
+      }
+    ],
+    "source_url": "https://www.kotak.bank.in/",
+    "last_verified": "2026-12-14",
+    "notes": "Mid-tier Visa Signature card: 5 Zen Points/₹150 base (~0.83%), 10 Zen Points/₹150 on shopping/lifestyle (~1.67%), and 2 domestic lounges/quarter."
+  },
+  {
+    "id": "sbi_bpcl_octane",
+    "slug": "sbi-bpcl-octane",
+    "name": "BPCL SBI Card Octane",
+    "issuer": "SBI Card",
+    "bucket": "mid-tier",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "visa_platinum",
+    "eligibility_notes": "Standard SBI Card salaried/self-employed eligibility.",
+    "tags": [
+      "fuel",
+      "lounge-access",
+      "dining"
+    ],
+    "joining_fee": 1499,
+    "annual_fee": 1499,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 200000,
+    "waiver_condition": "Annual fee ₹1,499 + GST waived on ₹2 Lakh annual spend (6,000 bonus RP welcome benefit on fee payment).",
+    "base_reward_multiplier": 1,
+    "base_point_value_inr": 0.25,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 4,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "4 complimentary domestic airport lounge visits/year (max 1/quarter)"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "fuel",
+        "rate_percent": 6.25,
+        "label": "Fuel (BPCL Pumps)",
+        "cap_note": "25 RP/₹100 (6.25% value) + 1% surcharge waiver on BPCL fuel up to ₹4,000/txn (2,500 RP/cycle cap)"
+      },
+      {
+        "category": "dining_pos",
+        "rate_percent": 2.5,
+        "label": "Dining / Movies / Groceries",
+        "cap_note": "10 RP/₹100 (2.5% value, capped at 7,500 RP/month across these categories)"
+      }
+    ],
+    "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page",
+    "last_verified": "2026-12-14",
+    "notes": "Top co-branded fuel card: 6.25% reward rate (25 RP/₹100 at ₹0.25/RP) + 1% surcharge waiver on BPCL fuel (monthly cap 2,500 RP), plus 2.5% on dining, movies, and groceries."
   },
   {
     "id": "sbi_cashback",
@@ -904,6 +1549,16 @@ export const exclusions = [
     "notes": "Fuel transactions do not earn base MR points.",
     "source_clause": "Amex MRCC T&C",
     "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
+  },
+  {
+    "card_id": "amex_platinum_travel",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends do not earn base MR points.",
+    "source_clause": "Amex Platinum Travel T&C",
+    "source_url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/"
   },
   {
     "card_id": "au_ixigo",
@@ -1066,6 +1721,16 @@ export const exclusions = [
     "notes": "Cash advances, EMI conversions, and card fees/charges earn zero EDGE Miles.",
     "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
     "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_flipkart",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends excluded from cashback.",
+    "source_clause": "Flipkart Axis T&C",
+    "source_url": "https://www.axisbank.com/retail/cards/credit-card/flipkart-axisbank-credit-card"
   },
   {
     "card_id": "axis_horizon",
@@ -1270,6 +1935,26 @@ export const exclusions = [
     "source_url": "https://www.federal.bank.in/documents/d/guest/cardholder-agreement-v13-20_06_26"
   },
   {
+    "card_id": "hdfc_dbm",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends do not earn reward points.",
+    "source_clause": "HDFC MITC",
+    "source_url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition"
+  },
+  {
+    "card_id": "hdfc_dbm",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero reward points.",
+    "source_clause": "HDFC MITC",
+    "source_url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition"
+  },
+  {
     "card_id": "hdfc_infinia_metal",
     "category": "fuel",
     "reward_factor": 0,
@@ -1441,6 +2126,36 @@ export const exclusions = [
     "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
   },
   {
+    "card_id": "hdfc_tata_neu_infinity",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends earn zero NeuCoins.",
+    "source_clause": "HDFC MITC",
+    "source_url": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
+  },
+  {
+    "card_id": "hdfc_tata_neu_infinity",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero NeuCoins.",
+    "source_clause": "HDFC MITC",
+    "source_url": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
+  },
+  {
+    "card_id": "hsbc_liveplus",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends excluded from cashback.",
+    "source_clause": "HSBC Live+ T&C",
+    "source_url": "https://www.hsbc.co.in/credit-cards/products/live-plus/"
+  },
+  {
     "card_id": "hsbc_premier",
     "category": "rent",
     "reward_factor": null,
@@ -1551,6 +2266,16 @@ export const exclusions = [
     "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
   },
   {
+    "card_id": "icici_amazon",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "No cashback on fuel spends (1% fuel surcharge waiver applies).",
+    "source_clause": "Amazon Pay ICICI T&C",
+    "source_url": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card"
+  },
+  {
     "card_id": "icici_sapphiro",
     "category": "fuel",
     "reward_factor": 0,
@@ -1635,6 +2360,16 @@ export const exclusions = [
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
   {
+    "card_id": "kotak_air",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends do not earn Air Miles (1% fuel surcharge waiver applies).",
+    "source_clause": "Kotak Air T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
     "card_id": "kotak_air_plus",
     "category": "fuel",
     "reward_factor": 0,
@@ -1712,6 +2447,26 @@ export const exclusions = [
     "extra_fee_cap_inr": null,
     "notes": "Cash advances, EMI transactions, and online gaming earn zero Air Miles.",
     "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_solitaire",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends do not earn Air Miles.",
+    "source_clause": "Kotak Solitaire T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_zen",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends do not earn Zen Points.",
+    "source_clause": "Kotak Zen T&C",
     "source_url": "https://www.kotak.bank.in/"
   },
   {

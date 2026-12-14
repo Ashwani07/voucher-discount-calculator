@@ -74,4 +74,10 @@ assert.equal(forex.items[1].badge, '2% Markup');
 const txt = formatCheatSheetText(sheet);
 assert.ok(txt.includes('[Verify spend gate]'));
 
+// 8. Regalia Gold must reflect 1.625% effective rate (2.5 * 0.65), not 2.5%
+const regaliaSheet = buildWalletCheatSheet(['hdfc_regalia_gold'], []);
+const offline = regaliaSheet.categories.find(c => c.id === 'offline_general');
+assert.equal(offline.items[0].ratePercent, 1.625);
+assert.equal(offline.items[0].badge, '1.625%');
+
 console.log('All wallet & cardCompare regression tests passed!');

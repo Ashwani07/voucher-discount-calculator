@@ -51,6 +51,7 @@ export function groupCardsByBank(cards) {
     else if (card.id.startsWith('hsbc_')) bank = 'HSBC Bank';
     else if (card.id.startsWith('indusind_')) bank = 'IndusInd Bank';
     else if (card.id.startsWith('kotak_')) bank = 'Kotak Bank';
+    else if (card.id.startsWith('au_')) bank = 'AU Small Finance Bank';
     else if (card.id.startsWith('custom_')) bank = 'Custom Cards';
     if (!groups[bank]) groups[bank] = [];
     groups[bank].push(card);

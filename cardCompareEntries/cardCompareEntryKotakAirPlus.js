@@ -29,6 +29,14 @@ export const cardProfile = {
     "kotak_unbox_flights_hotels": 1.0
   },
   "redemption_browse_url": "https://www.kotak.bank.in/",
+  "card_type": "credit",
+  "lounge": {
+    "domestic": { "visits": 4, "period": "year", "spend_gate_inr": null, "gate_period": null, "note": "4 domestic airport lounge visits/year (up to 2/quarter)" },
+    "international": { "visits": 2, "period": "year", "note": "2 complimentary Priority Pass international lounge visits/year" }
+  },
+  "category_rates": [
+    { "category": "flights_hotels", "rate_percent": 5.0, "label": "Flights / Hotels (Kotak Unbox)", "cap_note": "5 Air Miles / ₹100 on Kotak Unbox flights & hotels (1 Air Mile = ₹1)" }
+  ],
   "fees_mitc_url": "https://www.kotak.bank.in/",
   "rewards_mitc_url": "https://www.kotak.bank.in/",
   "fees_and_charges_page_url": "https://www.kotak.bank.in/",

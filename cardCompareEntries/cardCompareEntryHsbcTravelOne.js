@@ -32,6 +32,18 @@ export const cardProfile = {
     "airmiles_1_to_1": 1.0
   },
   "redemption_browse_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+  "card_type": "credit",
+  "network": "Mastercard",
+  "network_tier": "mastercard_world",
+  "forex_markup_percent": 3.5,
+  "lounge": {
+    "domestic": { "visits": 6, "period": "year", "spend_gate_inr": null, "gate_period": null, "note": "6 complimentary domestic airport lounge visits/year" },
+    "international": { "visits": 4, "period": "year", "note": "4 complimentary international airport lounge visits/year" }
+  },
+  "category_rates": [
+    { "category": "flights_hotels", "rate_percent": 4.0, "label": "Flights / Travel Aggregators", "cap_note": "4 RP / ₹100 (4% at 1:1 airmiles/hotel conversion)" },
+    { "category": "international_forex", "rate_percent": 4.0, "label": "International / Forex", "cap_note": "4 RP / ₹100 (4% earn vs 3.5% + GST forex markup)" }
+  ],
   "fees_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
   "rewards_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
   "fees_and_charges_page_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",

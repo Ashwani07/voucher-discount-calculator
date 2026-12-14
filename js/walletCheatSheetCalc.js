@@ -12,6 +12,7 @@ export const CARD_ID_ALIASES = {
   hdfc_infinia: 'hdfc_infinia_metal',
   icici_times: 'icici_times_black',
   kotak_airplus: 'kotak_air_plus',
+  kotak_solitare: 'kotak_solitaire',
   scapia: 'federal_scapia',
   hsbc_visaplatinum: 'hsbc_visa_platinum',
   hsbc_travelone: 'hsbc_travel_one'
@@ -61,7 +62,7 @@ export function getCreditCardProfiles() {
 
 function getBaseEffectivePercent(card) {
   if (card.base_reward_multiplier == null || card.base_point_value_inr == null) return 0;
-  return Number((card.base_reward_multiplier * card.base_point_value_inr).toFixed(2));
+  return Number((card.base_reward_multiplier * card.base_point_value_inr).toFixed(3));
 }
 
 function isExcluded(cardId, category) {
