@@ -6,7 +6,7 @@
 export const cardProfile = {
   "id": "hdfc_tata_neu_infinity",
   "slug": "hdfc-tata-neu-infinity",
-  "name": "Tata Neu Infinity HDFC Bank Credit Card",
+  "name": "HDFC Tata Neu Infinity Credit Card",
   "issuer": "HDFC Bank (co-brand: Tata Neu)",
   "bucket": "mid-tier",
   "card_type": "credit",

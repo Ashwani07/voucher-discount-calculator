@@ -10,7 +10,7 @@ export const cardProfile = {
   "name": "HDFC Infinia Credit Card (Metal Edition)",
   "issuer": "HDFC Bank",
   "bucket": "premier-gated",
-  "eligibility_notes": "\"By Invite Only\" — no published income or spend threshold at all, unlike HSBC Premier which at least states a criterion. In practice, relationship managers can sometimes facilitate an invite for high-value existing HDFC customers, but there's no public path to apply for or work toward — state this plainly rather than implying it's reachable through a stated number.",
+  "eligibility_notes": "By Invite Only — no published income or spend threshold; typically extended to high-value existing HDFC Bank customers.",
   "tags": [
     "travel",
     "lounge-access",

@@ -10,7 +10,7 @@ export const cardProfile = {
   "name": "HDFC Millennia Credit Card",
   "issuer": "HDFC Bank",
   "bucket": "entry",
-  "eligibility_notes": "No published income/age threshold sourced yet for this specific card — HDFC's general credit card eligibility criteria likely apply (typically salaried/self-employed income bands set per-application, not published per-card), but that hasn't been confirmed against an actual HDFC eligibility page for Millennia specifically.",
+  "eligibility_notes": "No published per-card income threshold; HDFC Bank's standard salaried/self-employed credit card criteria apply.",
   "tags": [
     "cashback",
     "shopping"

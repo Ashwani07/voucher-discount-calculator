@@ -10,7 +10,7 @@ export const cardProfile = {
   "name": "HSBC Visa Platinum Credit Card",
   "issuer": "HSBC",
   "bucket": "entry",
-  "eligibility_notes": "Age 18-65 (salaried) or 25-65 (self-employed). Income: ₹6L/year salaried or ₹12L/year self-employed. Must be an Indian resident in one of 20 named cities. The city check is address-on-file, not necessarily where someone actually lives day-to-day — worth noting factually rather than as encouragement, since that's the kind of detail readers already know to work with via office addresses etc.",
+  "eligibility_notes": "Age 18–65 (salaried) or 25–65 (self-employed). Income: ₹6L/year salaried or ₹12L/year self-employed. Available to residents in 20 serviceable Indian cities.",
   "tags": [
     "travel",
     "fuel",

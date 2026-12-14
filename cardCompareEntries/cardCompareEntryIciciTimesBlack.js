@@ -7,10 +7,10 @@
 export const cardProfile = {
   "id": "icici_times_black",
   "slug": "icici-times-black",
-  "name": "Times Black ICICI Bank Credit Card",
+  "name": "ICICI Bank Times Black Credit Card",
   "issuer": "ICICI Bank",
   "bucket": "high-tier",
-  "eligibility_notes": "Salaried: ₹2,00,000/month income. Self-employed: ₹24,00,000/year. Genuinely high bar, not a soft one — this isn't the kind of card an RM typically bends much on, since it's tied to underwriting income bands rather than a relationship/balance threshold.",
+  "eligibility_notes": "Salaried: ₹2,00,000/month income. Self-employed: ₹24,00,000/year ITR.",
   "tags": [
     "travel",
     "lifestyle",

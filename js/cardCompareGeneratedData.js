@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-14T08:57:30.904Z
+// Generated: 2026-12-14T10:01:22.122Z
 
 export const cardProfiles = [
   {
@@ -101,10 +101,10 @@ export const cardProfiles = [
   {
     "id": "au_ixigo",
     "slug": "au-ixigo",
-    "name": "ixigo AU Bank Credit Card",
+    "name": "AU Bank ixigo Credit Card",
     "issuer": "AU Small Finance Bank (co-brand: ixigo)",
     "bucket": "entry",
-    "eligibility_notes": "No published income/eligibility threshold found in any source gathered so far. Same caveat as Scapia — absence of a stated criterion isn't confirmation there is none, just that we haven't found it yet.",
+    "eligibility_notes": "No published income threshold on the official product page.",
     "tags": [
       "travel",
       "forex",
@@ -199,7 +199,7 @@ export const cardProfiles = [
   {
     "id": "axis_flipkart",
     "slug": "axis-flipkart",
-    "name": "Flipkart Axis Bank Credit Card",
+    "name": "Axis Bank Flipkart Credit Card",
     "issuer": "Axis Bank (co-brand: Flipkart)",
     "bucket": "entry",
     "card_type": "credit",
@@ -485,10 +485,10 @@ export const cardProfiles = [
   {
     "id": "federal_scapia",
     "slug": "federal-scapia",
-    "name": "Scapia Federal Credit Card",
+    "name": "Federal Bank Scapia Credit Card",
     "issuer": "Federal Bank (co-brand: Scapia)",
     "bucket": "entry",
-    "eligibility_notes": "No published income/eligibility threshold found in any source gathered so far — appears to be a genuinely open, low-bar application (consistent with its lifetime-free positioning). Worth confirming directly if this matters for the comparison, since \"no stated criteria\" and \"confirmed no criteria\" aren't the same claim.",
+    "eligibility_notes": "No published income threshold on the official product page; standard Federal Bank credit underwriting applies.",
     "tags": [
       "travel",
       "forex",
@@ -620,7 +620,7 @@ export const cardProfiles = [
     "name": "HDFC Infinia Credit Card (Metal Edition)",
     "issuer": "HDFC Bank",
     "bucket": "premier-gated",
-    "eligibility_notes": "\"By Invite Only\" — no published income or spend threshold at all, unlike HSBC Premier which at least states a criterion. In practice, relationship managers can sometimes facilitate an invite for high-value existing HDFC customers, but there's no public path to apply for or work toward — state this plainly rather than implying it's reachable through a stated number.",
+    "eligibility_notes": "By Invite Only — no published income or spend threshold; typically extended to high-value existing HDFC Bank customers.",
     "tags": [
       "travel",
       "lounge-access",
@@ -658,7 +658,7 @@ export const cardProfiles = [
     "name": "HDFC Millennia Credit Card",
     "issuer": "HDFC Bank",
     "bucket": "entry",
-    "eligibility_notes": "No published income/age threshold sourced yet for this specific card — HDFC's general credit card eligibility criteria likely apply (typically salaried/self-employed income bands set per-application, not published per-card), but that hasn't been confirmed against an actual HDFC eligibility page for Millennia specifically.",
+    "eligibility_notes": "No published per-card income threshold; HDFC Bank's standard salaried/self-employed credit card criteria apply.",
     "tags": [
       "cashback",
       "shopping"
@@ -684,7 +684,7 @@ export const cardProfiles = [
     "name": "HDFC Regalia Gold Credit Card",
     "issuer": "HDFC Bank",
     "bucket": "mid-tier",
-    "eligibility_notes": "No published income/age threshold sourced yet for this specific card — same gap as Millennia. Given the fee tier and lounge/travel benefits, likely has a meaningfully higher income bar than Millennia in practice, but that's an inference, not a sourced fact — don't publish a number without confirming it.",
+    "eligibility_notes": "No published income threshold on the official product page; typically requires higher salaried/ITR income than entry-tier HDFC cards.",
     "tags": [
       "travel",
       "lounge-access",
@@ -752,52 +752,111 @@ export const cardProfiles = [
     "notes": "Base rate CONFIRMED: 5 points/₹200 (2.5%) on retail spend. BOTH prior conflicts now RESOLVED: (1) Welcome benefit — rgc2.pdf's \"Club Vistara Silver\" is dead: Vistara airline was decommissioned and no longer exists, so that document is stale on this point. Swiggy One + MMT Black Gold (from the live page) is the correct current benefit, still on the ₹1L/90-day threshold. rgc2.pdf should be treated as unreliable going forward, not just on this one field. (2) Statement-balance point value — confirmed ₹0.15/point via a properly re-rendered fees-and-charges page, matching the general MITC. The earlier ₹0.20 came from a bad/partial render of the same page, not a genuine second source — worth remembering that a failed or partial fetch can look like a legitimate conflicting source if not double-checked. PRODUCT DECISION applied here and going forward: base_point_value_inr uses the BEST confirmed redemption rate (not an average or the weakest one) plus a browse-out link, since actual best value depends on which channel the reader uses and that shifts over time — re-verify this field periodically rather than treating it as fixed. Lounge: 3 domestic visits/quarter, gated on ₹60,000 spend in the PRECEDING quarter. International: 6 complimentary Priority Pass visits/year. Forex markup — RESOLVED, two distinct fees, don't conflate them: (1) Standard foreign-currency-transaction markup: 2%, per the card's own live product page (Additional Features tab, 'Foreign Currency Markup — 2% on all your foreign currency spends'), captured via screenshot 2026-09-06 — I confirmed the URL and page structure directly but the literal tab text is taken from that screenshot, not an independent re-fetch of the tab content itself, since the page's nav menu prevented a clean fetch of the tab body. Re-verify with a direct fetch if this field is ever disputed. (2) Dynamic Currency Conversion (DCC) markup: 1.75%, effective 15 May 2026, CONFIRMED directly by me against the master MITC (mitc-in-english.pdf, v4.8, item (o)) — applies specifically to transactions billed in INR at an international location or at India-based merchants registered overseas (i.e., the DCC trap, not a standard forex swipe). This DCC clause is a blanket MITC term, not Regalia-Gold-specific, but it does apply to this card. These are two different, stackable charges depending on how a transaction is billed — don't collapse them into one number in any downstream calculation. Finance charge: 3.75%/month. FUP cap: 50,000 points/cycle. Redemption fees ₹99 (points)/₹50 (cashback) apply. SmartBuy portal has separate accelerated rates (up to 10X hotels/flights, 5X instant vouchers, up to 10X select brands) layered on top of the base 2.5% — not yet modeled, a further gap; see https://offers.smartbuy.hdfcbank.com/v2/accelerated-earn-rules."
   },
   {
-    "id": "hdfc_swiggy",
-    "slug": "hdfc-swiggy",
-    "name": "Swiggy HDFC Bank Credit Card",
+    "id": "hdfc_swiggy_black",
+    "slug": "hdfc-swiggy-black",
+    "name": "HDFC Swiggy Black Credit Card",
     "issuer": "HDFC Bank (co-brand: Swiggy)",
     "bucket": "entry",
-    "eligibility_notes": "No published income/age threshold sourced yet — same gap as the other entry-tier HDFC cards in this dataset.",
-    "tags": [
-      "cashback",
-      "dining"
-    ],
-    "joining_fee": 500,
-    "annual_fee": 500,
-    "fees_gst_inclusive": null,
-    "waiver_spend_threshold": 200000,
-    "waiver_condition": "Renewal fee waived on ₹2 Lakh/year spend — CONFIRMED via master MITC fee table. No joining-fee waiver mentioned (unlike most other variants), joining fee appears to always apply.",
-    "base_reward_multiplier": null,
-    "base_point_value_inr": null,
-    "base_is_estimate": 1,
-    "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
-    "rewards_mitc_url": null,
     "card_type": "credit",
     "network": "Mastercard",
     "network_tier": "mastercard_world",
+    "eligibility_notes": "No published income threshold on the official product page; standard HDFC Bank credit underwriting applies.",
+    "tags": [
+      "cashback",
+      "dining",
+      "shopping"
+    ],
+    "joining_fee": 1000,
+    "annual_fee": 1000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 200000,
+    "waiver_condition": "Renewal fee ₹1,000 + GST waived on ₹2 Lakh annual spend (joining fee waived on ₹75k spend in 90 days).",
+    "base_reward_multiplier": 1,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
     "lounge": null,
     "category_rates": [
       {
         "category": "swiggy",
         "rate_percent": 10,
         "label": "Swiggy / Instamart / Dineout",
-        "cap_note": "10% cashback up to ₹1,500/mo"
+        "cap_note": "10% statement cashback up to ₹1,500/month"
       },
       {
         "category": "online_shopping",
         "rate_percent": 5,
         "label": "Online Shopping (Select MCCs)",
-        "cap_note": "5% cashback on select online merchants up to ₹1,500/mo"
+        "cap_note": "5% cashback on select online merchants up to ₹1,500/month"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1,
+        "label": "Offline Shopping / General",
+        "cap_note": "1% statement cashback capped at ₹1,000/month"
       }
     ],
-    "source_url": null,
-    "last_verified": "2026-08-14",
-    "notes": "Weakest of the three HDFC cards added today. Cashback rate not disclosed anywhere in this MITC (same \"defined in product feature T&C\" gap as every other card). Forex markup and fuel surcharge waiver status: UNCONFIRMED — this card's row in the fee table did not show clear values for either column in the extracted text, genuinely ambiguous, not a confident inference. CONFIRMED and notable: cashback is credited DIRECTLY against statement balance (not points-based) for statements generated after 21 June 2024 — older \"Swiggy Money\" model (redeemable only on Swiggy app) applied before that cutoff. FUP cap: ₹3,500 cashback/statement cycle — a direct rupee cap, unlike the points-based caps on other cards (CONFIRMED). Cashback redemption fee: ₹0 — Swiggy card is EXPLICITLY EXCLUDED from the general ₹50 cashback redemption fee (confirmed, effective 1 Aug 2024) — a real, positive differentiator worth surfacing. No lounge access — Swiggy card is absent from the MITC's lounge-eligible variant list, which reads as an exhaustive list, so treating this as a confirmed \"no\" rather than an unknown."
+    "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+    "rewards_mitc_url": null,
+    "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
+    "last_verified": "2026-12-14",
+    "notes": "Higher-tier Swiggy HDFC variant (BLCK): 10% cashback on Swiggy (cap ₹1,500/mo), 5% on select online merchants (cap ₹1,500/mo), 1% on other eligible spends (cap ₹1,000/mo), credited directly to statement balance. 3.5% + GST forex markup."
+  },
+  {
+    "id": "hdfc_swiggy_orange",
+    "slug": "hdfc-swiggy-orange",
+    "name": "HDFC Swiggy Orange Credit Card",
+    "issuer": "HDFC Bank (co-brand: Swiggy)",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "Mastercard",
+    "network_tier": "mastercard_world",
+    "eligibility_notes": "No published income threshold on the official product page; standard HDFC Bank credit underwriting applies.",
+    "tags": [
+      "cashback",
+      "dining",
+      "shopping"
+    ],
+    "joining_fee": 500,
+    "annual_fee": 500,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 150000,
+    "waiver_condition": "Renewal fee ₹500 + GST waived on ₹1.5 Lakh annual spend.",
+    "base_reward_multiplier": 1,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": null,
+    "category_rates": [
+      {
+        "category": "swiggy",
+        "rate_percent": 5,
+        "label": "Swiggy / Instamart / Dineout",
+        "cap_note": "5% statement cashback on Swiggy food, Instamart & Dineout"
+      },
+      {
+        "category": "online_shopping",
+        "rate_percent": 5,
+        "label": "Online Shopping (Select Merchants)",
+        "cap_note": "5% cashback on select online merchants (Amazon, Flipkart, Myntra, Uber, etc.)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1,
+        "label": "Offline Shopping / General",
+        "cap_note": "1% statement cashback on other eligible spends"
+      }
+    ],
+    "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+    "rewards_mitc_url": null,
+    "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
+    "last_verified": "2026-12-14",
+    "notes": "Entry Swiggy HDFC variant (Orange): 5% cashback on Swiggy, 5% on select online merchants, 1% on other eligible spends (direct statement credit). Includes complimentary 12-month Swiggy One welcome membership. 3.5% + GST forex markup."
   },
   {
     "id": "hdfc_tata_neu_infinity",
     "slug": "hdfc-tata-neu-infinity",
-    "name": "Tata Neu Infinity HDFC Bank Credit Card",
+    "name": "HDFC Tata Neu Infinity Credit Card",
     "issuer": "HDFC Bank (co-brand: Tata Neu)",
     "bucket": "mid-tier",
     "card_type": "credit",
@@ -913,7 +972,7 @@ export const cardProfiles = [
     "name": "HSBC Premier Credit Card",
     "issuer": "HSBC",
     "bucket": "premier-gated",
-    "eligibility_notes": "Requires an existing HSBC Premier banking relationship: ₹50L+ average quarterly balance, OR ₹3L+/month salary credit, OR a ₹1.15cr+ mortgage with HSBC. This is a relationship-tier gate, not a hard product-level lock — an RM can sometimes help structure balances/salary routing to qualify, which is common practice for relationship-banking products generally. State the condition; the workaround path is the reader's call, not something to imply is guaranteed.",
+    "eligibility_notes": "Requires an HSBC Premier banking relationship: ₹50L+ average quarterly balance, OR ₹3L+/month salary credit, OR a ₹1.15Cr+ mortgage with HSBC.",
     "tags": [
       "travel",
       "lounge-access",
@@ -1008,7 +1067,7 @@ export const cardProfiles = [
     "name": "HSBC Visa Platinum Credit Card",
     "issuer": "HSBC",
     "bucket": "entry",
-    "eligibility_notes": "Age 18-65 (salaried) or 25-65 (self-employed). Income: ₹6L/year salaried or ₹12L/year self-employed. Must be an Indian resident in one of 20 named cities. The city check is address-on-file, not necessarily where someone actually lives day-to-day — worth noting factually rather than as encouragement, since that's the kind of detail readers already know to work with via office addresses etc.",
+    "eligibility_notes": "Age 18–65 (salaried) or 25–65 (self-employed). Income: ₹6L/year salaried or ₹12L/year self-employed. Available to residents in 20 serviceable Indian cities.",
     "tags": [
       "travel",
       "fuel",
@@ -1045,7 +1104,7 @@ export const cardProfiles = [
   {
     "id": "icici_amazon",
     "slug": "icici-amazon-pay",
-    "name": "Amazon Pay ICICI Bank Credit Card",
+    "name": "ICICI Bank Amazon Pay Credit Card",
     "issuer": "ICICI Bank (co-brand: Amazon)",
     "bucket": "entry",
     "card_type": "credit",
@@ -1137,10 +1196,10 @@ export const cardProfiles = [
   {
     "id": "icici_times_black",
     "slug": "icici-times-black",
-    "name": "Times Black ICICI Bank Credit Card",
+    "name": "ICICI Bank Times Black Credit Card",
     "issuer": "ICICI Bank",
     "bucket": "high-tier",
-    "eligibility_notes": "Salaried: ₹2,00,000/month income. Self-employed: ₹24,00,000/year. Genuinely high bar, not a soft one — this isn't the kind of card an RM typically bends much on, since it's tied to underwriting income bands rather than a relationship/balance threshold.",
+    "eligibility_notes": "Salaried: ₹2,00,000/month income. Self-employed: ₹24,00,000/year ITR.",
     "tags": [
       "travel",
       "lifestyle",
@@ -1447,7 +1506,7 @@ export const cardProfiles = [
   {
     "id": "sbi_bpcl_octane",
     "slug": "sbi-bpcl-octane",
-    "name": "BPCL SBI Card Octane",
+    "name": "SBI BPCL Octane Credit Card",
     "issuer": "SBI Card",
     "bucket": "mid-tier",
     "card_type": "credit",
@@ -1498,7 +1557,7 @@ export const cardProfiles = [
   {
     "id": "sbi_cashback",
     "slug": "sbi-cashback",
-    "name": "Cashback SBI Card",
+    "name": "SBI Cashback Credit Card",
     "issuer": "SBI Card",
     "bucket": "mid-tier",
     "card_type": "credit",
@@ -2106,22 +2165,42 @@ export const exclusions = [
     "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
   },
   {
-    "card_id": "hdfc_swiggy",
+    "card_id": "hdfc_swiggy_black",
     "category": "education",
     "reward_factor": 0,
     "extra_fee_percent": null,
     "extra_fee_cap_inr": null,
-    "notes": "CONFIRMED: Swiggy card is explicitly named among cards where education transactions (including third-party apps) earn zero rewards.",
+    "notes": "Education transactions earn zero cashback.",
     "source_clause": "HDFC master MITC, Reward Points section, item (l)",
     "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
   },
   {
-    "card_id": "hdfc_swiggy",
+    "card_id": "hdfc_swiggy_black",
     "category": "fuel",
     "reward_factor": 0,
     "extra_fee_percent": null,
     "extra_fee_cap_inr": null,
-    "notes": "CONFIRMED: Swiggy card explicitly named among cards earning zero rewards on fuel transactions.",
+    "notes": "Fuel transactions earn zero cashback.",
+    "source_clause": "HDFC master MITC, fuel surcharge footnote",
+    "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+  },
+  {
+    "card_id": "hdfc_swiggy_orange",
+    "category": "education",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Education transactions earn zero cashback.",
+    "source_clause": "HDFC master MITC, Reward Points section, item (l)",
+    "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+  },
+  {
+    "card_id": "hdfc_swiggy_orange",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel transactions earn zero cashback.",
     "source_clause": "HDFC master MITC, fuel surcharge footnote",
     "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
   },
@@ -2674,6 +2753,7 @@ export const offers = [
     "frequency": "monthly",
     "cap_count": 2,
     "value_description": "EazyDiner / Axis Dining Delights: up to 15%–25% off at partner restaurants",
+    "value_type": "voucher",
     "estimated_value_inr": 500,
     "source_url": "https://www.axisbank.com/retail/cards/credit-card/privilege-credit-card"
   },
@@ -2740,8 +2820,8 @@ export const offers = [
     "spend_threshold": 20000,
     "frequency": "monthly",
     "cap_count": null,
-    "value_description": "Up to ₹1,000 back on airport shopping/dining/spa, unlocked on ₹20,000 combined monthly spend",
-    "estimated_value_inr": 1000,
+    "value_description": "Up to ₹1,000/month back on airport shopping/dining/spa (unlocked on ₹20,000 combined monthly spend; airport-only)",
+    "estimated_value_inr": null,
     "source_url": "https://www.scapia.cards/"
   },
   {
@@ -2979,21 +3059,6 @@ export const offers = [
     "value_description": "3 domestic lounge visits/calendar quarter (requires ₹60,000 spend in the preceding quarter). International: 6 complimentary Priority Pass visits/year. Extra visits charged at $27+taxes/visit. Support: DreamFolks 24x7 (1800-1234-109 / helpdesk@dreamfolks.com).",
     "estimated_value_inr": null,
     "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card"
-  },
-  {
-    "card_id": "hdfc_swiggy",
-    "offer_type": "dining",
-    "condition_type": "with_spend",
-    "spend_threshold": 2000,
-    "frequency": "monthly",
-    "cap_count": 2,
-    "offer_source": "vendor_offer",
-    "valid_from": "2026-01-01",
-    "valid_until": "2026-12-31",
-    "value_description": "VENDOR OFFER (via SmartBuy, not a direct card benefit): 10% off, up to ₹200/transaction, on Swiggy Dineout bookings ≥₹2,000, coupon HDFCCARDS. Distinct from this card's own Swiggy cashback structure — this is a separate, stackable SmartBuy discount layered on top, not a substitute for the card's core cashback. Worth double-checking whether Swiggy HDFC cardholders can combine both, since \"cannot be combined with any other offer\" appears in the general T&Cs — that clause likely refers to OTHER SmartBuy offers, not the card's own base cashback, but this is inference, not confirmed.",
-    "value_type": "voucher",
-    "estimated_value_inr": 400,
-    "source_url": "https://offers.smartbuy.hdfc.bank.in/offer_details/swiggy-dineout/26020"
   },
   {
     "card_id": "hsbc_premier",

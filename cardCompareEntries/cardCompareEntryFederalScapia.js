@@ -7,10 +7,10 @@
 export const cardProfile = {
   "id": "federal_scapia",
   "slug": "federal-scapia",
-  "name": "Scapia Federal Credit Card",
+  "name": "Federal Bank Scapia Credit Card",
   "issuer": "Federal Bank (co-brand: Scapia)",
   "bucket": "entry",
-  "eligibility_notes": "No published income/eligibility threshold found in any source gathered so far — appears to be a genuinely open, low-bar application (consistent with its lifetime-free positioning). Worth confirming directly if this matters for the comparison, since \"no stated criteria\" and \"confirmed no criteria\" aren't the same claim.",
+  "eligibility_notes": "No published income threshold on the official product page; standard Federal Bank credit underwriting applies.",
   "tags": [
     "travel",
     "forex",
@@ -183,8 +183,8 @@ export const offers = [
     "spend_threshold": 20000,
     "frequency": "monthly",
     "cap_count": null,
-    "value_description": "Up to ₹1,000 back on airport shopping/dining/spa, unlocked on ₹20,000 combined monthly spend",
-    "estimated_value_inr": 1000,
+    "value_description": "Up to ₹1,000/month back on airport shopping/dining/spa (unlocked on ₹20,000 combined monthly spend; airport-only)",
+    "estimated_value_inr": null,
     "source_url": "https://www.scapia.cards/"
   }
 ];

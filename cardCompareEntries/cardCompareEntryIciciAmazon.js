@@ -6,7 +6,7 @@
 export const cardProfile = {
   "id": "icici_amazon",
   "slug": "icici-amazon-pay",
-  "name": "Amazon Pay ICICI Bank Credit Card",
+  "name": "ICICI Bank Amazon Pay Credit Card",
   "issuer": "ICICI Bank (co-brand: Amazon)",
   "bucket": "entry",
   "card_type": "credit",

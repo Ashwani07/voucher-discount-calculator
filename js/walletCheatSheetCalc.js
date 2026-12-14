@@ -10,6 +10,7 @@ import { NETWORK_PERKS } from './networkPerks.js';
 // Map Voucher Calculator (data.js) card IDs -> cardCompareEntries IDs where they differ
 export const CARD_ID_ALIASES = {
   hdfc_infinia: 'hdfc_infinia_metal',
+  hdfc_swiggy: 'hdfc_swiggy_black',
   icici_times: 'icici_times_black',
   kotak_airplus: 'kotak_air_plus',
   kotak_solitare: 'kotak_solitaire',

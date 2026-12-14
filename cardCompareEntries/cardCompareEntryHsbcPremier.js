@@ -10,7 +10,7 @@ export const cardProfile = {
   "name": "HSBC Premier Credit Card",
   "issuer": "HSBC",
   "bucket": "premier-gated",
-  "eligibility_notes": "Requires an existing HSBC Premier banking relationship: ₹50L+ average quarterly balance, OR ₹3L+/month salary credit, OR a ₹1.15cr+ mortgage with HSBC. This is a relationship-tier gate, not a hard product-level lock — an RM can sometimes help structure balances/salary routing to qualify, which is common practice for relationship-banking products generally. State the condition; the workaround path is the reader's call, not something to imply is guaranteed.",
+  "eligibility_notes": "Requires an HSBC Premier banking relationship: ₹50L+ average quarterly balance, OR ₹3L+/month salary credit, OR a ₹1.15Cr+ mortgage with HSBC.",
   "tags": [
     "travel",
     "lounge-access",

@@ -6,7 +6,7 @@
 export const cardProfile = {
   "id": "axis_flipkart",
   "slug": "axis-flipkart",
-  "name": "Flipkart Axis Bank Credit Card",
+  "name": "Axis Bank Flipkart Credit Card",
   "issuer": "Axis Bank (co-brand: Flipkart)",
   "bucket": "entry",
   "card_type": "credit",

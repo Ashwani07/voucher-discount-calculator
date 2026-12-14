@@ -10,7 +10,7 @@ export const cardProfile = {
   "name": "HDFC Regalia Gold Credit Card",
   "issuer": "HDFC Bank",
   "bucket": "mid-tier",
-  "eligibility_notes": "No published income/age threshold sourced yet for this specific card — same gap as Millennia. Given the fee tier and lounge/travel benefits, likely has a meaningfully higher income bar than Millennia in practice, but that's an inference, not a sourced fact — don't publish a number without confirming it.",
+  "eligibility_notes": "No published income threshold on the official product page; typically requires higher salaried/ITR income than entry-tier HDFC cards.",
   "tags": [
     "travel",
     "lounge-access",

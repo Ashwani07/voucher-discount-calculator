@@ -216,6 +216,27 @@ function renderRewardFormula(card, y1) {
   return lines.length ? `<div class="formula-box">${lines.join('')}</div>` : '';
 }
 
+function renderCardSources(card) {
+  const candidates = [
+    { label: 'Official Page ↗', url: card.source_url },
+    { label: 'Fees MITC ↗', url: card.fees_mitc_url },
+    { label: 'Rewards T&C ↗', url: card.rewards_mitc_url },
+    { label: 'Redemption Portal ↗', url: card.redemption_browse_url }
+  ];
+  const seenUrls = new Set();
+  const links = [];
+  for (const item of candidates) {
+    if (!item.url || typeof item.url !== 'string' || !item.url.startsWith('https://')) continue;
+    if (seenUrls.has(item.url)) continue;
+    seenUrls.add(item.url);
+    const safeUrl = item.url.replace(/"/g, '&quot;');
+    links.push(`<a href="${safeUrl}" target="_blank" rel="noopener noreferrer">${item.label}</a>`);
+  }
+  const verified = card.last_verified ? `<span>Verified ${card.last_verified}</span>` : '';
+  if (!links.length && !verified) return '';
+  return `<div class="card-sources">${links.join('')}${verified}</div>`;
+}
+
 function renderLedgerCell(cardId, variant, isWinnerY2) {
   const card = getCard(cardId);
   const ex = getExclusionsForCard(cardId);
@@ -248,6 +269,7 @@ function renderLedgerCell(cardId, variant, isWinnerY2) {
       ${appliedOffersList}
       ${y1.voucherOfferCount > 0 ? `<div class="uncounted-note">+ ${y1.voucherOfferCount} voucher/conditional benefit${y1.voucherOfferCount > 1 ? 's' : ''} shown in "What you get" below, NOT counted here.</div>` : ''}
       ${y1.expiredOfferCount > 0 ? `<div class="uncounted-note">${y1.expiredOfferCount} vendor offer${y1.expiredOfferCount > 1 ? 's' : ''} marked EXPIRED and excluded.</div>` : ''}
+      ${renderCardSources(card)}
     </div>
   `;
 }
@@ -309,6 +331,17 @@ function renderCrossoverStrip() {
   }).join('');
 }
 
+function formatSpendCellTooltip(res, yearLabel) {
+  if (res.dataInsufficient) {
+    return `${yearLabel}: Base reward rate or point value not yet sourced (Click row to load)`;
+  }
+  const parts = [`Rewards ${fmt(res.rewardValue)}`];
+  if (res.offerValue > 0) parts.push(`+ Offers ${fmt(res.offerValue)}`);
+  if (res.fees.totalFees > 0) parts.push(`− Fee ${fmt(res.fees.totalFees)}`);
+  if (res.extraCategoryFees > 0) parts.push(`− Category/Forex fees ${fmt(res.extraCategoryFees)}`);
+  return `${yearLabel}: ${parts.join(' ')} = ${fmt(res.netValue)} (Click row to load)`;
+}
+
 function renderSpendTable() {
   const spendLevels = [400000, 600000, 800000, 1000000];
   const slots = getSlots();
@@ -327,8 +360,8 @@ function renderSpendTable() {
     const maxY2 = Math.max(...y2s.filter(r => !r.dataInsufficient).map(r => r.netValue));
 
     const cells = slots.map((_, i) => `
-      <td class="${!y1s[i].dataInsufficient && y1s[i].netValue === maxY1 ? 'better' : ''}">${y1s[i].dataInsufficient ? 'n/a' : fmt(y1s[i].netValue)}</td>
-      <td class="${!y2s[i].dataInsufficient && y2s[i].netValue === maxY2 ? 'better' : ''}">${y2s[i].dataInsufficient ? 'n/a' : fmt(y2s[i].netValue)}</td>
+      <td class="${!y1s[i].dataInsufficient && y1s[i].netValue === maxY1 ? 'better' : ''}" title="${formatSpendCellTooltip(y1s[i], 'Yr 1')}"><span class="cell-tip">${y1s[i].dataInsufficient ? 'n/a' : fmt(y1s[i].netValue)}</span></td>
+      <td class="${!y2s[i].dataInsufficient && y2s[i].netValue === maxY2 ? 'better' : ''}" title="${formatSpendCellTooltip(y2s[i], 'Yr 2+')}"><span class="cell-tip">${y2s[i].dataInsufficient ? 'n/a' : fmt(y2s[i].netValue)}</span></td>
     `).join('');
 
     return `<tr class="clickable-row" data-spend="${spend}" title="Click to load ₹${spend.toLocaleString('en-IN')} (${Math.round(getTravelShare() * 100)}% travel) above">
@@ -471,7 +504,8 @@ function getFilteredCards() {
 
 export function populateCardSelects() {
   const filtered = getFilteredCards();
-  const listForOptions = filtered.length ? filtered : cardProfiles;
+  const listForOptions = [...(filtered.length ? filtered : cardProfiles)]
+    .sort((a, b) => a.name.localeCompare(b.name));
   const options = listForOptions.map(c => `<option value="${c.id}">${c.name}</option>`).join('');
   dom.cardSelectA.innerHTML = options;
   dom.cardSelectB.innerHTML = options;

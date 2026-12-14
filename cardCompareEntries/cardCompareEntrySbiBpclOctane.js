@@ -6,7 +6,7 @@
 export const cardProfile = {
   "id": "sbi_bpcl_octane",
   "slug": "sbi-bpcl-octane",
-  "name": "BPCL SBI Card Octane",
+  "name": "SBI BPCL Octane Credit Card",
   "issuer": "SBI Card",
   "bucket": "mid-tier",
   "card_type": "credit",

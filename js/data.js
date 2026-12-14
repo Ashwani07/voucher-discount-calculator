@@ -36800,8 +36800,8 @@ export const masterCards = [
     "direct_reward_note": "5x on SmartBuy capped at ₹30,000/month voucher spend (3,000 RP)"
   },
   {
-    "id": "hdfc_swiggy",
-    "name": "HDFC Swiggy",
+    "id": "hdfc_swiggy_black",
+    "name": "HDFC Swiggy Black",
     "rewardType": "cashback",
     "pointValue": "1.0",
     "spendBlock": "100",
@@ -36829,7 +36829,39 @@ export const masterCards = [
     "applyURL": "https://vouchwise.in/out/apply-hdfc-swiggy",
     "applyStatus": "direct",
     "assumption_note": "Direct statement cashback; no valuation assumption required.",
-    "direct_reward_note": "Earns 10% cashback directly on Swiggy app orders (up to ₹1,500/month) and 5% on Amazon, Flipkart, Myntra, Nykaa (up to ₹1,500/month). Buying vouchers for these brands via a portal is likely suboptimal compared to direct spend on this card."
+    "direct_reward_note": "Earns 10% cashback directly on Swiggy app orders (up to ₹1,500/month) and 5% on Amazon, Flipkart, Myntra, Nykaa (up to ₹1,500/month)."
+  },
+  {
+    "id": "hdfc_swiggy_orange",
+    "name": "HDFC Swiggy Orange",
+    "rewardType": "cashback",
+    "pointValue": "1.0",
+    "spendBlock": "100",
+    "pointsPerBlock": "1.0",
+    "reward_nature": "cashback",
+    "reward_currency": "Cashback",
+    "transfer_multiplier": "0.0",
+    "partner_currency": "",
+    "redemption_context": "statement cash credit",
+    "voucher_risk_policy": "standard",
+    "portalMultipliers": {
+      "hdfc_smartbuy": "5.0",
+      "amex_shopwise": "0",
+      "icici_ishop": "0",
+      "axis_edgerewards": "0",
+      "axis_grabdeals": "0",
+      "gyftr": "0",
+      "amazon": "1",
+      "maximize_money": "1",
+      "sbi_gyftr": "0",
+      "hsbc_instabenefits": "0",
+      "indusind_instavouchers": "0",
+      "default": "1"
+    },
+    "applyURL": "https://vouchwise.in/out/apply-hdfc-swiggy",
+    "applyStatus": "direct",
+    "assumption_note": "Direct statement cashback; no valuation assumption required.",
+    "direct_reward_note": "Earns 5% cashback on Swiggy app orders and 5% on select online merchants."
   },
   {
     "id": "hdfc_tata_neu_infinity",

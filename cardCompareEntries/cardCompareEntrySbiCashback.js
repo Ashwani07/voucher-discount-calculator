@@ -6,7 +6,7 @@
 export const cardProfile = {
   "id": "sbi_cashback",
   "slug": "sbi-cashback",
-  "name": "Cashback SBI Card",
+  "name": "SBI Cashback Credit Card",
   "issuer": "SBI Card",
   "bucket": "mid-tier",
   "card_type": "credit",

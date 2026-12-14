@@ -162,9 +162,9 @@ export function calculateOfferValue(offersForCard, annualSpend, year, options = 
       continue; // expired vendor offers contribute zero — never count stale value as if current
     }
 
-    if (offer.value_type === 'voucher' && (!options.includeVouchers || offer.offer_source === 'vendor_offer')) {
+    if ((offer.value_type === 'voucher' || offer.value_type === 'discount') && (!options.includeVouchers || offer.offer_source === 'vendor_offer')) {
       voucherOfferCount++;
-      continue; // conditional/voucher value — descriptive only unless voucher milestones are toggled on
+      continue; // conditional/voucher/discount value — descriptive only unless voucher milestones are toggled on
     }
 
     if (offer.estimated_value_inr === null || offer.estimated_value_inr === undefined) {

@@ -53,6 +53,7 @@ export const offers = [
     "frequency": "monthly",
     "cap_count": 2,
     "value_description": "EazyDiner / Axis Dining Delights: up to 15%–25% off at partner restaurants",
+    "value_type": "voucher",
     "estimated_value_inr": 500,
     "source_url": "https://www.axisbank.com/retail/cards/credit-card/privilege-credit-card"
   }

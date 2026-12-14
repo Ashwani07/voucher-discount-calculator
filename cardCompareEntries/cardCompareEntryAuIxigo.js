@@ -7,10 +7,10 @@
 export const cardProfile = {
   "id": "au_ixigo",
   "slug": "au-ixigo",
-  "name": "ixigo AU Bank Credit Card",
+  "name": "AU Bank ixigo Credit Card",
   "issuer": "AU Small Finance Bank (co-brand: ixigo)",
   "bucket": "entry",
-  "eligibility_notes": "No published income/eligibility threshold found in any source gathered so far. Same caveat as Scapia — absence of a stated criterion isn't confirmation there is none, just that we haven't found it yet.",
+  "eligibility_notes": "No published income threshold on the official product page.",
   "tags": [
     "travel",
     "forex",
