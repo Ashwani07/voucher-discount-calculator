@@ -232,12 +232,21 @@ export const cardRules = {
         sourceUrl: "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
       }
     },
-    hdfc_swiggy: {
+    hdfc_swiggy_black: {
       default: {
         maxCashback: 1500,
         period: "statement_month",
         overflowRule: "zero",
-        notice: "Swiggy HDFC cashback cap: ₹1,500 per statement month.",
+        notice: "Swiggy HDFC Black cashback cap: ₹1,500 per statement month.",
+        sourceUrl: "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card"
+      }
+    },
+    hdfc_swiggy_orange: {
+      default: {
+        maxCashback: 1500,
+        period: "statement_month",
+        overflowRule: "zero",
+        notice: "Swiggy HDFC Orange cashback cap: ₹1,500 per statement month.",
         sourceUrl: "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card"
       }
     },
