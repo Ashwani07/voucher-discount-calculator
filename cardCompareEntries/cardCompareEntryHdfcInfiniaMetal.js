@@ -22,7 +22,7 @@ export const cardProfile = {
   "annual_fee": 12500,
   "fees_gst_inclusive": null,
   "waiver_spend_threshold": 1000000,
-  "waiver_condition": "Renewal fee waived on ₹10 Lakh/year spend, for cards sourced after 18 Oct 2021 (current tier). Cards sourced BEFORE that date have a lower fee/threshold: ₹10,000 fee, ₹8 Lakh waiver — a real legacy-tier split, not a typo. This profile uses the current (post-2021) tier as default since that's what new applicants get.",
+  "waiver_condition": "Renewal fee waived on ₹10 Lakh/year spend (cards sourced before 18 Oct 2021 have a ₹10,000 fee and ₹8 Lakh waiver).",
   "base_reward_multiplier": 3.33,
   "base_point_value_inr": null,
   "base_is_estimate": 1,
@@ -154,7 +154,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "monthly",
     "cap_count": null,
-    "value_description": "Up to 10X reward points on SmartBuy travel and shopping spends — exact multiplier per category not pinned down yet, needs the SmartBuy accelerated-earn-rules page (same open gap as Regalia Gold's SmartBuy rates)",
+    "value_description": "Up to 10X reward points on SmartBuy travel and shopping spends (rate varies by category; check SmartBuy T&Cs).",
     "estimated_value_inr": null,
     "source_url": "https://offers.smartbuy.hdfc.bank.in/v2/infinia/home"
   }

@@ -136,7 +136,7 @@ export const offers = [
     "spend_threshold": 50000,
     "frequency": "quarterly",
     "cap_count": 8,
-    "value_description": "8 domestic airport lounge visits/year (2/quarter), gated on spend in the PRECEDING quarter — ixigo's own page declines to state the exact figure (\"refer to latest T&Cs\"), but two independent third-party reviews (cardinsider, paisabazaar) both cite ₹50,000/quarter as of an April 2026 devaluation, up from an earlier ₹20,000. Treat ₹50,000 as reasonably confident, not MITC-confirmed.",
+    "value_description": "8 domestic airport lounge visits/year (2/quarter), gated on ₹50,000 spend in the preceding quarter (per third-party reviews; verify against latest T&Cs).",
     "estimated_value_inr": null,
     "source_url": "https://www.ixigo.com/travel-credit-card/comparison"
   },

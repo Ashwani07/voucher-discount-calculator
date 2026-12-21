@@ -21,7 +21,7 @@ export const cardProfile = {
   "annual_fee": 0,
   "fees_gst_inclusive": null,
   "waiver_spend_threshold": null,
-  "waiver_condition": "Lifetime free — CONFIRMED via MITC v11 (30.04.2026), no threshold needed",
+  "waiver_condition": "Lifetime free — no annual spend threshold needed.",
   "base_reward_multiplier": 10,
   "base_point_value_inr": 0.2,
   "base_is_estimate": 0,

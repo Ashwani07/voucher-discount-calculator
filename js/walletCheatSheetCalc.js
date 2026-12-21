@@ -6,6 +6,7 @@
 
 import { allCardProfiles, offers, exclusions } from './cardCompareData.js';
 import { NETWORK_PERKS } from './networkPerks.js';
+import { getCardApplyMeta } from './affiliateConfig.js';
 
 // Map Voucher Calculator (data.js) card IDs -> cardCompareEntries IDs where they differ
 export const CARD_ID_ALIASES = {
@@ -132,6 +133,7 @@ export function buildWalletCheatSheet(rawCreditIds = [], rawDebitIds = [], catal
   const lounges = buildLoungeSummary(matchedProfiles);
   const feeTargets = buildFeeTargets(matchedProfiles);
   const networkPerks = buildNetworkPerks(matchedProfiles);
+  const gaps = buildWalletGaps(matchedProfiles);
 
   return {
     totalSelected: matchedProfiles.length + unmatchedCreditCards.filter(c => !c.stale).length,
@@ -141,7 +143,8 @@ export function buildWalletCheatSheet(rawCreditIds = [], rawDebitIds = [], catal
     categories,
     lounges,
     feeTargets,
-    networkPerks
+    networkPerks,
+    gaps
   };
 }
 
@@ -380,6 +383,103 @@ function buildNetworkPerks(cards) {
   }
 
   return Array.from(byTier.values());
+}
+
+function getCardCategoryRate(card, catId) {
+  if (!Array.isArray(card.category_rates)) return 0;
+  const match = card.category_rates.find(cr => cr.category === catId);
+  return match && typeof match.rate_percent === 'number' ? match.rate_percent : 0;
+}
+
+/**
+ * Identify high-impact gaps in the user's current wallet and suggest
+ * top open-application cards (never invite-only) to fill them.
+ */
+export function buildWalletGaps(matchedProfiles) {
+  if (!matchedProfiles.length) return [];
+  const ownedIds = new Set(matchedProfiles.map(c => c.id));
+  const candidates = allCardProfiles.filter(c => {
+    if (c.card_type === 'debit' || ownedIds.has(c.id)) return false;
+    const meta = getCardApplyMeta(c.id, 'wallet_gap', c.source_url);
+    return meta.status === 'active' && Boolean(meta.url);
+  });
+
+  const gaps = [];
+
+  // 1. Online Shopping (< 4%)
+  const bestOwnedOnline = Math.max(0, ...matchedProfiles.map(c => getCardCategoryRate(c, 'online_shopping')));
+  if (bestOwnedOnline < 4) {
+    const pick = [...candidates]
+      .map(c => ({ card: c, rate: getCardCategoryRate(c, 'online_shopping') }))
+      .filter(x => x.rate >= 5)
+      .sort((a, b) => b.rate - a.rate || (a.card.annual_fee ?? 0) - (b.card.annual_fee ?? 0))[0];
+    if (pick) {
+      const meta = getCardApplyMeta(pick.card.id, 'wallet_gap', pick.card.source_url);
+      gaps.push({
+        gapId: 'online_shopping',
+        icon: '🛒',
+        title: 'Online Shopping Gap',
+        reason: bestOwnedOnline > 0
+          ? `Your best selected card earns ${bestOwnedOnline}% online. ${pick.card.name} earns ${pick.rate}% across online merchants.`
+          : `No dedicated online shopping card selected. ${pick.card.name} earns ${pick.rate}% online.`,
+        cardId: pick.card.id,
+        cardName: pick.card.name,
+        badge: `${pick.rate}% Online`,
+        ctaLabel: meta.ctaLabel,
+        applyUrl: meta.url
+      });
+    }
+  }
+
+  // 2. Zero-Forex International
+  const hasZeroForex = matchedProfiles.some(c => c.forex_markup_percent === 0);
+  if (!hasZeroForex) {
+    const pick = [...candidates]
+      .filter(c => c.forex_markup_percent === 0)
+      .sort((a, b) => (a.annual_fee ?? 0) - (b.annual_fee ?? 0))[0];
+    if (pick) {
+      const meta = getCardApplyMeta(pick.id, 'wallet_gap', pick.source_url);
+      gaps.push({
+        gapId: 'international_forex',
+        icon: '🌍',
+        title: 'Zero-Forex Travel Gap',
+        reason: `Your wallet has no 0% forex markup card (saves ~3.5% + GST on international spends).`,
+        cardId: pick.id,
+        cardName: pick.name,
+        badge: '0% Forex',
+        ctaLabel: meta.ctaLabel,
+        applyUrl: meta.url
+      });
+    }
+  }
+
+  // 3. Dining / Food Delivery (< 5%)
+  const bestOwnedFood = Math.max(
+    0,
+    ...matchedProfiles.map(c => Math.max(getCardCategoryRate(c, 'swiggy'), getCardCategoryRate(c, 'dining_zomato')))
+  );
+  if (bestOwnedFood < 5) {
+    const pick = [...candidates]
+      .map(c => ({ card: c, rate: Math.max(getCardCategoryRate(c, 'swiggy'), getCardCategoryRate(c, 'dining_zomato')) }))
+      .filter(x => x.rate >= 10)
+      .sort((a, b) => b.rate - a.rate || (a.card.annual_fee ?? 0) - (b.card.annual_fee ?? 0))[0];
+    if (pick) {
+      const meta = getCardApplyMeta(pick.card.id, 'wallet_gap', pick.card.source_url);
+      gaps.push({
+        gapId: 'dining_delivery',
+        icon: '🍔',
+        title: 'Dining & Delivery Gap',
+        reason: `Your current wallet earns ${bestOwnedFood > 0 ? bestOwnedFood + '%' : 'base rate'} on food/dining. ${pick.card.name} unlocks up to ${pick.rate}%.`,
+        cardId: pick.card.id,
+        cardName: pick.card.name,
+        badge: `Up to ${pick.rate}%`,
+        ctaLabel: meta.ctaLabel,
+        applyUrl: meta.url
+      });
+    }
+  }
+
+  return gaps;
 }
 
 export function formatCheatSheetText(sheet) {

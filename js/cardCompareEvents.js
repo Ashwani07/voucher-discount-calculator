@@ -5,6 +5,7 @@ import { cardProfiles, getExclusionsForCard, getOffersForCard, scenarios, BUCKET
 import { calculateNetValue, isOfferExpired, isOfferExpiringSoon } from './cardCompareCalc.js';
 import { state, setCard, setVariant, setSpend, setOption, setBucketFilter, toggleTag } from './cardCompareState.js';
 import { dom } from './cardCompareDom.js';
+import { getCardApplyMeta } from './affiliateConfig.js';
 
 function fmt(n) {
   const sign = n < 0 ? '-' : '';
@@ -175,6 +176,12 @@ function renderHeaderCell(cardId, variant, y1) {
   const rewardTypePill = card.reward_type
     ? `<span class="rate-pill">${card.reward_type}</span>`
     : '';
+  const applyMeta = getCardApplyMeta(card.id, 'compare_header', card.source_url);
+  const headerCta = applyMeta.status === 'active' && applyMeta.url
+    ? `<div class="apply-cta-row"><a class="apply-btn" href="${applyMeta.url}" target="_blank" rel="noopener noreferrer">${applyMeta.ctaLabel} ↗</a></div>`
+    : (applyMeta.status === 'invite_only' || applyMeta.status === 'closed'
+      ? `<div class="apply-cta-row"><span class="apply-badge-muted">${applyMeta.ctaLabel}</span></div>`
+      : '');
 
   return `
     <div class="col-cell">
@@ -188,6 +195,7 @@ function renderHeaderCell(cardId, variant, y1) {
         ${y1.isEstimate ? '<span class="badge">ESTIMATE</span>' : ''}
       </div>
       ${card.eligibility_notes ? `<div class="eligibility-note">${card.eligibility_notes}</div>` : ''}
+      ${headerCta}
       ${warnings.length ? `<div class="warning">${warnings.join(' ')}</div>` : ''}
     </div>
   `;
@@ -254,6 +262,11 @@ function renderLedgerCell(cardId, variant, isWinnerY2) {
     ? ` (${((y2.netValue / y2.annualSpend) * 100).toFixed(2)}%)`
     : '';
 
+  const applyMeta = getCardApplyMeta(card.id, isWinnerY2 ? 'compare_winner' : 'compare_ledger', card.source_url);
+  const ledgerCta = isWinnerY2 && applyMeta.status === 'active' && applyMeta.url
+    ? `<div class="apply-cta-row"><a class="apply-btn apply-btn-primary" href="${applyMeta.url}" target="_blank" rel="noopener noreferrer">${applyMeta.ctaLabel} ↗</a></div>`
+    : '';
+
   return `
     <div class="col-cell${isWinnerY2 ? ' winner-cell' : ''}">
       <div class="result-title">
@@ -270,6 +283,7 @@ function renderLedgerCell(cardId, variant, isWinnerY2) {
       ${appliedOffersList}
       ${y1.voucherOfferCount > 0 ? `<div class="uncounted-note">+ ${y1.voucherOfferCount} voucher/conditional benefit${y1.voucherOfferCount > 1 ? 's' : ''} shown in "What you get" below, NOT counted here.</div>` : ''}
       ${y1.expiredOfferCount > 0 ? `<div class="uncounted-note">${y1.expiredOfferCount} vendor offer${y1.expiredOfferCount > 1 ? 's' : ''} marked EXPIRED and excluded.</div>` : ''}
+      ${ledgerCta}
       ${renderCardSources(card)}
     </div>
   `;

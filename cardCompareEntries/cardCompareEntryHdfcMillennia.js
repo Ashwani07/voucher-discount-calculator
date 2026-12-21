@@ -19,7 +19,7 @@ export const cardProfile = {
   "annual_fee": 1000,
   "fees_gst_inclusive": null,
   "waiver_spend_threshold": 100000,
-  "waiver_condition": "Renewal fee waived on ₹1 Lakh/year spend — CONFIRMED via master MITC fee table",
+  "waiver_condition": "Renewal fee waived on ₹1 Lakh/year spend.",
   "base_reward_multiplier": 1,
   "base_point_value_inr": 1,
   "base_is_estimate": 0,
@@ -161,7 +161,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "quarterly",
     "cap_count": null,
-    "value_description": "CONFLICTING SOURCES — NOT confirmed either way: the card's own dedicated rewards T&C (millennia-tnc-20th-jul26.pdf, the same document used for every other Millennia figure in this dataset) explicitly states lounge access was REMOVED effective 1 Dec 2023. But HDFC's general Millennia-family marketing page still lists \"complimentary domestic airport lounge access\" as a current benefit \"with certain cards such as Millennia Credit Card,\" and a third-party review (CardMaven, ~1 month old) describes lounge access as \"no longer complimentary simply by presenting the card\" — implying it still exists, just spend-gated now. The Millennia DEBIT card (a different product) has a confirmed, dated rule: 1 free visit/quarter on ₹10,000+ spend, effective 10 Jan 2026 — possibly the credit card follows an identical pattern, but this is inference, not confirmation. Given the dedicated T&C is the more specific and more authoritative source for THIS card, the honest default is to treat lounge access as likely NOT available — but this is genuinely unresolved, not settled either direction.",
+    "value_description": "Airport lounge access status varies by T&C version: the card's dedicated rewards T&C states complimentary lounge access was removed effective 1 Dec 2023, while some HDFC pages still reference spend-gated access. Verify current eligibility in your HDFC portal before travelling.",
     "estimated_value_inr": null,
     "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf"
   }

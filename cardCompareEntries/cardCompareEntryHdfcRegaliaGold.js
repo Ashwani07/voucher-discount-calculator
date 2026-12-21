@@ -20,7 +20,7 @@ export const cardProfile = {
   "annual_fee": 2500,
   "fees_gst_inclusive": null,
   "waiver_spend_threshold": 400000,
-  "waiver_condition": "Renewal fee waived on ₹4 Lakh/year spend — CONFIRMED via master MITC fee table",
+  "waiver_condition": "Renewal fee waived on ₹4 Lakh/year spend.",
   "base_reward_multiplier": 2.5,
   "base_point_value_inr": 0.65,
   "base_is_estimate": 0,
@@ -153,7 +153,7 @@ export const offers = [
     "spend_threshold": 500000,
     "frequency": "yearly",
     "cap_count": 1,
-    "value_description": "Annual milestone, tier 1: ₹5,000 worth flight vouchers on ₹5 Lakh net retail spend in a card year — CORRECTED: previously only the ₹7.5L tier was captured, missed this lower tier entirely. Both tiers are cumulative (a ₹7.5L spender gets ₹10,000 total across both), not one-or-the-other.",
+    "value_description": "Annual milestone, tier 1: ₹5,000 worth flight vouchers on ₹5 Lakh net retail spend in a card year (cumulative with the ₹7.5L tier for ₹10,000 total).",
     "value_type": "voucher",
     "estimated_value_inr": 5000,
     "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card"

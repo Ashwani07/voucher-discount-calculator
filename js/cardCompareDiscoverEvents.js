@@ -46,8 +46,8 @@ function renderCard(card, meta) {
 }
 
 export function render() {
-  const slug = slugFromUrl();
-  const config = slug ? getCategoryConfig(slug) : null;
+  const slug = slugFromUrl() || new URLSearchParams(window.location.search).get('category') || 'education';
+  const config = getCategoryConfig(slug);
 
   if (!config || config.coverageStatus !== 'confirmed') {
     renderUnsupported(slug);

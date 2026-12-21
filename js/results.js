@@ -8,6 +8,7 @@ import { getBrandById, getPortalById, renderApplyBadge, renderMetricGrid, valida
 import { getActiveWalletIds } from './wallet.js';
 import { resetSearchState } from './search.js';
 import { clearCustomResults } from './customCalc.js';
+import { getCardApplyMeta } from './affiliateConfig.js';
 
 export function isDiscountFlagged(brandId, portalId) {
   return localStorage.getItem(`flag:${brandId}:${portalId}`) === '1';
@@ -340,6 +341,34 @@ export function renderAllCardsList(groups, activeBrandObj, force = false) {
         </summary>
         <div class="mt-1">${rest.map((group, index) => buildCardBlock(group, index + 2, activeBrandObj, voucherAmount)).join('')}</div>
       </details>`;
+  }
+
+  const walletSet = new Set(getActiveWalletIds());
+  const nonWalletIds = cards.filter(c => !walletSet.has(c.id)).map(c => c.id);
+  if (nonWalletIds.length && groups.length) {
+    const otherResults = getEligibleResults(activeBrandObj, nonWalletIds, voucherAmount);
+    const otherGroups = groupAndSortResults(otherResults);
+    const bestOwnedNet = groups[0].bestNet;
+    const bestOtherGroup = otherGroups.find(g => {
+      const meta = getCardApplyMeta(g.card.id, 'voucher_gap', g.card.applyURL);
+      return meta.status === 'active' && Boolean(meta.url);
+    });
+    if (bestOtherGroup) {
+      const diffPct = bestOtherGroup.bestNet - bestOwnedNet;
+      const diffInr = Math.round((diffPct / 100) * voucherAmount);
+      if (diffPct >= 1.5 || diffInr >= 75) {
+        const bestOtherEntry = bestOtherGroup.entries[0];
+        const meta = getCardApplyMeta(bestOtherGroup.card.id, 'voucher_gap', bestOtherGroup.card.applyURL);
+        html += `
+          <div class="mt-4 p-3 rounded-lg border border-emerald-200 bg-emerald-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="text-xs text-slate-700">
+              <span class="font-semibold text-emerald-800">Higher-return card outside your wallet:</span>
+              <span><strong>${escapeHtml(bestOtherGroup.card.name)}</strong> via ${escapeHtml(bestOtherEntry.portal.name)} yields <strong>${bestOtherGroup.bestNet.toFixed(2)}%</strong> (+₹${diffInr.toLocaleString('en-IN')} more on ₹${voucherAmount.toLocaleString('en-IN')}).</span>
+            </div>
+            <a href="${escapeHtml(meta.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold whitespace-nowrap bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-1.5 rounded-md transition-colors self-start sm:self-center">${escapeHtml(meta.ctaLabel)} ↗</a>
+          </div>`;
+      }
+    }
   }
 
   dom.allCardsList.innerHTML = html;

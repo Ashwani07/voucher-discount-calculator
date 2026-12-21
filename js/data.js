@@ -423,7 +423,7 @@ export const masterBrands = [
   {
     "id": "affinity",
     "name": "Affinity",
-    "category_name": "Health & Wellness",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "affinity_amex_shopwise",
@@ -695,7 +695,7 @@ export const masterBrands = [
   {
     "id": "airport_sim",
     "name": "Airport Sim",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "airport_sim_maximize_money",
@@ -730,7 +730,7 @@ export const masterBrands = [
       {
         "compositeId": "ajio_amazon",
         "portalId": "amazon",
-        "upfrontDiscountPercent": 5.0,
+        "upfrontDiscountPercent": 6.0,
         "site": "https://vouchwise.in/out/buy-ajio-amazon",
         "availability": "available",
         "disclaimer": ""
@@ -802,7 +802,7 @@ export const masterBrands = [
       {
         "compositeId": "ajio_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 7.0,
+        "upfrontDiscountPercent": 3.0,
         "site": "https://vouchwise.in/out/buy-ajio-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -889,7 +889,7 @@ export const masterBrands = [
       {
         "compositeId": "ajio_luxe_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 7.0,
+        "upfrontDiscountPercent": 3.75,
         "site": "https://vouchwise.in/out/buy-ajio_luxe-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -2020,7 +2020,7 @@ export const masterBrands = [
   {
     "id": "apollo_pharmacy_in_store",
     "name": "Apollo Pharmacy In Store",
-    "category_name": "Miscellaneous",
+    "category_name": "Health & Wellness",
     "portals": [
       {
         "compositeId": "apollo_pharmacy_in_store_maximize_money",
@@ -2112,7 +2112,7 @@ export const masterBrands = [
   {
     "id": "appy_high_prime",
     "name": "Appy High Prime",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "appy_high_prime_maximize_money",
@@ -2653,7 +2653,7 @@ export const masterBrands = [
   {
     "id": "axora_life_silver_jewellery",
     "name": "Axora Life Silver Jewellery",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "axora_life_silver_jewellery_maximize_money",
@@ -3273,7 +3273,7 @@ export const masterBrands = [
   {
     "id": "bblunt",
     "name": "BBlunt",
-    "category_name": "Health & Wellness",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "bblunt_amex_shopwise",
@@ -3350,7 +3350,7 @@ export const masterBrands = [
   {
     "id": "beat_slayer",
     "name": "Beat Slayer",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "beat_slayer_maximize_money",
@@ -3759,7 +3759,7 @@ export const masterBrands = [
   {
     "id": "bhima_jewellers_coin",
     "name": "Bhima Jewellers - Coin",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "bhima_jewellers_coin_maximize_money",
@@ -3804,7 +3804,7 @@ export const masterBrands = [
   {
     "id": "bhima_jewellery",
     "name": "Bhima Jewellery",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "bhima_jewellery_maximize_money",
@@ -4124,7 +4124,7 @@ export const masterBrands = [
   {
     "id": "blazing_sails",
     "name": "Blazing Sails",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "blazing_sails_maximize_money",
@@ -4562,7 +4562,7 @@ export const masterBrands = [
   {
     "id": "boat",
     "name": "Boat",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "boat_maximize_money",
@@ -4616,7 +4616,7 @@ export const masterBrands = [
   {
     "id": "boditive",
     "name": "Boditive",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "boditive_maximize_money",
@@ -4848,7 +4848,7 @@ export const masterBrands = [
   {
     "id": "bounce",
     "name": "Bounce",
-    "category_name": "Health & Wellness",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "bounce_amex_shopwise",
@@ -4923,7 +4923,7 @@ export const masterBrands = [
       {
         "compositeId": "bpcl_smart_drive_fuel_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 0.5,
+        "upfrontDiscountPercent": -5.45,
         "site": "https://vouchwise.in/out/buy-bpcl_smart_drive_fuel-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -5011,7 +5011,7 @@ export const masterBrands = [
   {
     "id": "brain_gym_jr_gift",
     "name": "Brain Gym Jr Gift",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "brain_gym_jr_gift_maximize_money",
@@ -5105,7 +5105,7 @@ export const masterBrands = [
   {
     "id": "bubbles",
     "name": "Bubbles",
-    "category_name": "Health & Wellness",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "bubbles_amex_shopwise",
@@ -5167,7 +5167,7 @@ export const masterBrands = [
   {
     "id": "buy_with_emi",
     "name": "Buy With EMI",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "buy_with_emi_maximize_money",
@@ -5683,7 +5683,7 @@ export const masterBrands = [
       {
         "compositeId": "candere_gold_coin_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 0.85,
+        "upfrontDiscountPercent": 1.5,
         "site": "https://vouchwise.in/out/buy-candere_gold_coin-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -5904,7 +5904,7 @@ export const masterBrands = [
   {
     "id": "cgh_earth",
     "name": "CGH Earth",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "cgh_earth_maximize_money",
@@ -6311,7 +6311,7 @@ export const masterBrands = [
   {
     "id": "circle_empires_2",
     "name": "Circle Empires 2",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "circle_empires_2_maximize_money",
@@ -7033,7 +7033,7 @@ export const masterBrands = [
   {
     "id": "cordelia_cruises",
     "name": "Cordelia Cruises",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "cordelia_cruises_gyftr",
@@ -7425,7 +7425,7 @@ export const masterBrands = [
   {
     "id": "cut_and_style",
     "name": "Cut And Style",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "cut_and_style_maximize_money",
@@ -7573,7 +7573,7 @@ export const masterBrands = [
   {
     "id": "dark_fairy_tale",
     "name": "Dark Fairy Tale",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "dark_fairy_tale_maximize_money",
@@ -8071,7 +8071,7 @@ export const masterBrands = [
   {
     "id": "dominos_pizza_custom_denomination",
     "name": "Dominos Pizza Custom Denomination",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "dominos_pizza_custom_denomination_maximize_money",
@@ -8905,7 +8905,7 @@ export const masterBrands = [
   {
     "id": "eazydiner_prime_membership",
     "name": "Eazydiner Prime Membership",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "eazydiner_prime_membership_maximize_money",
@@ -8941,7 +8941,7 @@ export const masterBrands = [
       {
         "compositeId": "electricity_bill_payment_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -4.69,
+        "upfrontDiscountPercent": -0.1,
         "site": "https://vouchwise.in/out/buy-electricity_bill_payment-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -9093,7 +9093,7 @@ export const masterBrands = [
   {
     "id": "elver",
     "name": "Elver",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "elver_maximize_money",
@@ -9163,7 +9163,7 @@ export const masterBrands = [
   {
     "id": "enrich",
     "name": "Enrich",
-    "category_name": "Health & Wellness",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "enrich_amex_shopwise",
@@ -9240,7 +9240,7 @@ export const masterBrands = [
   {
     "id": "epic_on_1_month_plan",
     "name": "Epic On 1 Month Plan",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "epic_on_1_month_plan_amex_shopwise",
@@ -9263,7 +9263,7 @@ export const masterBrands = [
   {
     "id": "epic_on_1_year_plan",
     "name": "Epic On 1 Year Plan",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "epic_on_1_year_plan_maximize_money",
@@ -9278,7 +9278,7 @@ export const masterBrands = [
   {
     "id": "epic_on_3_month_plan",
     "name": "Epic On 3 Month Plan",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "epic_on_3_month_plan_amex_shopwise",
@@ -9301,7 +9301,7 @@ export const masterBrands = [
   {
     "id": "epic_on_6_month_plan",
     "name": "Epic On 6 Month Plan",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "epic_on_6_month_plan_amex_shopwise",
@@ -9964,7 +9964,7 @@ export const masterBrands = [
       {
         "compositeId": "fastag_recharge_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -4.69,
+        "upfrontDiscountPercent": -0.1,
         "site": "https://vouchwise.in/out/buy-fastag_recharge-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -10398,12 +10398,12 @@ export const masterBrands = [
   {
     "id": "first_club",
     "name": "First Club",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "first_club_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 0.09,
+        "upfrontDiscountPercent": 1.15,
         "site": "https://vouchwise.in/out/buy-first_club-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -10666,12 +10666,12 @@ export const masterBrands = [
   {
     "id": "flipkart_online",
     "name": "Flipkart (Online)",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "flipkart_online_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 1.85,
+        "upfrontDiscountPercent": 1.9,
         "site": "https://vouchwise.in/out/buy-flipkart_online-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -10821,7 +10821,7 @@ export const masterBrands = [
   {
     "id": "for_the_king_ii",
     "name": "For The King II",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "for_the_king_ii_maximize_money",
@@ -10836,7 +10836,7 @@ export const masterBrands = [
   {
     "id": "forever21",
     "name": "Forever21",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "forever21_maximize_money",
@@ -11491,7 +11491,7 @@ export const masterBrands = [
       {
         "compositeId": "gas_bill_payment_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -4.69,
+        "upfrontDiscountPercent": -0.1,
         "site": "https://vouchwise.in/out/buy-gas_bill_payment-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -11588,7 +11588,7 @@ export const masterBrands = [
   {
     "id": "geetanjali",
     "name": "Geetanjali",
-    "category_name": "Health & Wellness",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "geetanjali_amex_shopwise",
@@ -12001,7 +12001,7 @@ export const masterBrands = [
   {
     "id": "glam_studios",
     "name": "Glam Studios",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "glam_studios_maximize_money",
@@ -12016,7 +12016,7 @@ export const masterBrands = [
   {
     "id": "go_ibibo_hotel",
     "name": "Go Ibibo Hotel",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "go_ibibo_hotel_maximize_money",
@@ -12116,7 +12116,7 @@ export const masterBrands = [
   {
     "id": "green_sm",
     "name": "Green SM",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "green_sm_maximize_money",
@@ -12138,7 +12138,7 @@ export const masterBrands = [
         "portalId": "gyftr",
         "upfrontDiscountPercent": 10.0,
         "site": "https://vouchwise.in/out/buy-green_sm_delhi_ncr-gyftr",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       }
     ]
@@ -12207,7 +12207,7 @@ export const masterBrands = [
       {
         "compositeId": "grt_jewellers_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 1.94,
+        "upfrontDiscountPercent": 2.0,
         "site": "https://vouchwise.in/out/buy-grt_jewellers-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -12499,7 +12499,7 @@ export const masterBrands = [
   {
     "id": "headout",
     "name": "Headout",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "headout_maximize_money",
@@ -12758,7 +12758,7 @@ export const masterBrands = [
   {
     "id": "healthify_me_smart_plan",
     "name": "Healthify Me Smart Plan",
-    "category_name": "Miscellaneous",
+    "category_name": "Health & Wellness",
     "portals": [
       {
         "compositeId": "healthify_me_smart_plan_maximize_money",
@@ -12773,7 +12773,7 @@ export const masterBrands = [
   {
     "id": "heer_by_giva_9kt_gold_jewellery",
     "name": "Heer by Giva 9kt Gold Jewellery",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "heer_by_giva_9kt_gold_jewellery_maximize_money",
@@ -13236,7 +13236,7 @@ export const masterBrands = [
   {
     "id": "holiday_tribe",
     "name": "Holiday Tribe",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "holiday_tribe_maximize_money",
@@ -13521,7 +13521,7 @@ export const masterBrands = [
       {
         "compositeId": "hopscotch_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -4.47,
+        "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-hopscotch-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -13552,7 +13552,7 @@ export const masterBrands = [
       {
         "compositeId": "hp_pay_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -5.56,
+        "upfrontDiscountPercent": -0.5,
         "site": "https://vouchwise.in/out/buy-hp_pay-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -13575,7 +13575,7 @@ export const masterBrands = [
       {
         "compositeId": "hp_pay_in_app_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -1.33,
+        "upfrontDiscountPercent": 0.5,
         "site": "https://vouchwise.in/out/buy-hp_pay_in_app-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -13590,7 +13590,7 @@ export const masterBrands = [
       {
         "compositeId": "hp_pay_inr_5000_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -5.56,
+        "upfrontDiscountPercent": -0.5,
         "site": "https://vouchwise.in/out/buy-hp_pay_inr_5000-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -13686,7 +13686,7 @@ export const masterBrands = [
   {
     "id": "human_fall_flat",
     "name": "Human Fall Flat",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "human_fall_flat_maximize_money",
@@ -14191,7 +14191,7 @@ export const masterBrands = [
       {
         "compositeId": "indriya_aditya_birla_jewellery_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 1.94,
+        "upfrontDiscountPercent": 2.0,
         "site": "https://vouchwise.in/out/buy-indriya_aditya_birla_jewellery-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -14402,7 +14402,7 @@ export const masterBrands = [
         "portalId": "gyftr",
         "upfrontDiscountPercent": -2.36,
         "site": "https://vouchwise.in/out/buy-iocl-gyftr",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       },
       {
@@ -14730,7 +14730,7 @@ export const masterBrands = [
   {
     "id": "jawed_habib",
     "name": "Jawed Habib",
-    "category_name": "Health & Wellness",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "jawed_habib_amex_shopwise",
@@ -14792,7 +14792,7 @@ export const masterBrands = [
   {
     "id": "jcb",
     "name": "JCB",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "jcb_maximize_money",
@@ -15151,12 +15151,12 @@ export const masterBrands = [
   {
     "id": "jos_alukkas_gold_coin",
     "name": "Jos Alukkas Gold Coin",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "jos_alukkas_gold_coin_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -0.02,
+        "upfrontDiscountPercent": 1.1,
         "site": "https://vouchwise.in/out/buy-jos_alukkas_gold_coin-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -15311,7 +15311,7 @@ export const masterBrands = [
   {
     "id": "joyalukkas_gold_and_diamond",
     "name": "Joyalukkas Gold and Diamond",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "joyalukkas_gold_and_diamond_maximize_money",
@@ -15356,7 +15356,7 @@ export const masterBrands = [
   {
     "id": "joyalukkas_pure_gold",
     "name": "Joyalukkas Pure Gold",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "joyalukkas_pure_gold_maximize_money",
@@ -15463,7 +15463,7 @@ export const masterBrands = [
         "portalId": "axis_edgerewards",
         "upfrontDiscountPercent": 12.5,
         "site": "https://vouchwise.in/out/buy-kalki-axis_edgerewards",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       },
       {
@@ -15471,7 +15471,7 @@ export const masterBrands = [
         "portalId": "gyftr",
         "upfrontDiscountPercent": 11.0,
         "site": "https://vouchwise.in/out/buy-kalki-gyftr",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       },
       {
@@ -15479,7 +15479,7 @@ export const masterBrands = [
         "portalId": "hdfc_smartbuy",
         "upfrontDiscountPercent": 12.5,
         "site": "https://vouchwise.in/out/buy-kalki-hdfc_smartbuy",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       },
       {
@@ -15487,7 +15487,7 @@ export const masterBrands = [
         "portalId": "hsbc_instabenefits",
         "upfrontDiscountPercent": 12.0,
         "site": "https://vouchwise.in/out/buy-kalki-hsbc_instabenefits",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       },
       {
@@ -15495,7 +15495,7 @@ export const masterBrands = [
         "portalId": "indusind_instavouchers",
         "upfrontDiscountPercent": 10.0,
         "site": "https://vouchwise.in/out/buy-kalki-indusind_instavouchers",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       },
       {
@@ -15511,7 +15511,7 @@ export const masterBrands = [
         "portalId": "sbi_gyftr",
         "upfrontDiscountPercent": 11.0,
         "site": "https://vouchwise.in/out/buy-kalki-sbi_gyftr",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       }
     ]
@@ -15597,7 +15597,7 @@ export const masterBrands = [
   {
     "id": "kalyan_gold_and_silver_coins",
     "name": "Kalyan Gold and Silver coins",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "kalyan_gold_and_silver_coins_maximize_money",
@@ -15625,7 +15625,7 @@ export const masterBrands = [
       {
         "compositeId": "kalyan_gold_coins_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 1.94,
+        "upfrontDiscountPercent": 2.0,
         "site": "https://vouchwise.in/out/buy-kalyan_gold_coins-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -15790,7 +15790,7 @@ export const masterBrands = [
   {
     "id": "kalyan_jewellery",
     "name": "Kalyan Jewellery",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "kalyan_jewellery_maximize_money",
@@ -16349,7 +16349,7 @@ export const masterBrands = [
   {
     "id": "king_of_retail",
     "name": "King of Retail",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "king_of_retail_maximize_money",
@@ -16630,7 +16630,7 @@ export const masterBrands = [
   {
     "id": "lakme_salons",
     "name": "Lakme Salons",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "lakme_salons_maximize_money",
@@ -16676,7 +16676,7 @@ export const masterBrands = [
   {
     "id": "landmark_group",
     "name": "Landmark Group",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "landmark_group_maximize_money",
@@ -17060,7 +17060,7 @@ export const masterBrands = [
   {
     "id": "levis_offline",
     "name": "Levis Offline",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "levis_offline_maximize_money",
@@ -17290,6 +17290,14 @@ export const masterBrands = [
     "category_name": "Fashion & Accessories",
     "portals": [
       {
+        "compositeId": "lifestyle_amazon",
+        "portalId": "amazon",
+        "upfrontDiscountPercent": 3.0,
+        "site": "https://vouchwise.in/out/buy-lifestyle-amazon",
+        "availability": "available",
+        "disclaimer": ""
+      },
+      {
         "compositeId": "lifestyle_amex_shopwise",
         "portalId": "amex_shopwise",
         "upfrontDiscountPercent": 3.3,
@@ -17302,6 +17310,22 @@ export const masterBrands = [
         "portalId": "axis_edgerewards",
         "upfrontDiscountPercent": 8.5,
         "site": "https://vouchwise.in/out/buy-lifestyle-axis_edgerewards",
+        "availability": "available",
+        "disclaimer": ""
+      },
+      {
+        "compositeId": "lifestyle_axis_grabdeals",
+        "portalId": "axis_grabdeals",
+        "upfrontDiscountPercent": 4.0,
+        "site": "https://vouchwise.in/out/buy-lifestyle-axis_grabdeals",
+        "availability": "available",
+        "disclaimer": ""
+      },
+      {
+        "compositeId": "lifestyle_gyftr",
+        "portalId": "gyftr",
+        "upfrontDiscountPercent": 3.0,
+        "site": "https://vouchwise.in/out/buy-lifestyle-gyftr",
         "availability": "available",
         "disclaimer": ""
       },
@@ -17330,49 +17354,18 @@ export const masterBrands = [
         "disclaimer": ""
       },
       {
+        "compositeId": "lifestyle_maximize_money",
+        "portalId": "maximize_money",
+        "upfrontDiscountPercent": 7.0,
+        "site": "https://vouchwise.in/out/buy-lifestyle-maximize_money",
+        "availability": "available",
+        "disclaimer": ""
+      },
+      {
         "compositeId": "lifestyle_sbi_gyftr",
         "portalId": "sbi_gyftr",
         "upfrontDiscountPercent": 8.0,
         "site": "https://vouchwise.in/out/buy-lifestyle-sbi_gyftr",
-        "availability": "available",
-        "disclaimer": ""
-      }
-    ]
-  },
-  {
-    "id": "lifestyle_offline",
-    "name": "Lifestyle Offline",
-    "category_name": "Fashion & Accessories",
-    "portals": [
-      {
-        "compositeId": "lifestyle_offline_amazon",
-        "portalId": "amazon",
-        "upfrontDiscountPercent": 3.0,
-        "site": "https://vouchwise.in/out/buy-lifestyle_offline-amazon",
-        "availability": "available",
-        "disclaimer": ""
-      },
-      {
-        "compositeId": "lifestyle_offline_axis_grabdeals",
-        "portalId": "axis_grabdeals",
-        "upfrontDiscountPercent": 4.0,
-        "site": "https://vouchwise.in/out/buy-lifestyle_offline-axis_grabdeals",
-        "availability": "available",
-        "disclaimer": ""
-      },
-      {
-        "compositeId": "lifestyle_offline_gyftr",
-        "portalId": "gyftr",
-        "upfrontDiscountPercent": 3.0,
-        "site": "https://vouchwise.in/out/buy-lifestyle_offline-gyftr",
-        "availability": "available",
-        "disclaimer": ""
-      },
-      {
-        "compositeId": "lifestyle_offline_maximize_money",
-        "portalId": "maximize_money",
-        "upfrontDiscountPercent": 5.0,
-        "site": "https://vouchwise.in/out/buy-lifestyle_offline-maximize_money",
         "availability": "available",
         "disclaimer": ""
       }
@@ -17388,7 +17381,7 @@ export const masterBrands = [
         "portalId": "amazon",
         "upfrontDiscountPercent": 7.0,
         "site": "https://vouchwise.in/out/buy-lifestyle_online-amazon",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       },
       {
@@ -17851,7 +17844,7 @@ export const masterBrands = [
   {
     "id": "looks_salons",
     "name": "Looks Salons",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "looks_salons_maximize_money",
@@ -17968,7 +17961,7 @@ export const masterBrands = [
   {
     "id": "lulu_hypermarket",
     "name": "Lulu Hypermarket",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "lulu_hypermarket_maximize_money",
@@ -18179,7 +18172,7 @@ export const masterBrands = [
   {
     "id": "luzo_salon_spa_and_clinics",
     "name": "Luzo salon Spa And Clinics",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "luzo_salon_spa_and_clinics_maximize_money",
@@ -18693,14 +18686,22 @@ export const masterBrands = [
   },
   {
     "id": "make_my_trip_bus_e_pay",
-    "name": "Make My Trip Bus e-Pay",
-    "category_name": "Miscellaneous",
+    "name": "Make My Trip Bus E Pay",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "make_my_trip_bus_e_pay_gyftr",
         "portalId": "gyftr",
         "upfrontDiscountPercent": 6.0,
         "site": "https://vouchwise.in/out/buy-make_my_trip_bus_e_pay-gyftr",
+        "availability": "available",
+        "disclaimer": ""
+      },
+      {
+        "compositeId": "make_my_trip_bus_e_pay_maximize_money",
+        "portalId": "maximize_money",
+        "upfrontDiscountPercent": 8.0,
+        "site": "https://vouchwise.in/out/buy-make_my_trip_bus_e_pay-maximize_money",
         "availability": "available",
         "disclaimer": ""
       }
@@ -18748,7 +18749,7 @@ export const masterBrands = [
   {
     "id": "make_my_trip_cab_e_pay",
     "name": "Make My Trip Cab E Pay",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "make_my_trip_cab_e_pay_maximize_money",
@@ -18908,7 +18909,7 @@ export const masterBrands = [
       {
         "compositeId": "make_my_trip_hotel_amazon",
         "portalId": "amazon",
-        "upfrontDiscountPercent": 15.0,
+        "upfrontDiscountPercent": 14.0,
         "site": "https://vouchwise.in/out/buy-make_my_trip_hotel-amazon",
         "availability": "available",
         "disclaimer": ""
@@ -19020,7 +19021,7 @@ export const masterBrands = [
   {
     "id": "make_my_trip_international",
     "name": "Make My Trip International",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "make_my_trip_international_maximize_money",
@@ -19035,7 +19036,7 @@ export const masterBrands = [
   {
     "id": "make_my_trip_international_e_pay",
     "name": "Make My Trip International E Pay",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "make_my_trip_international_e_pay_gyftr",
@@ -19088,14 +19089,22 @@ export const masterBrands = [
   },
   {
     "id": "make_my_trip_rail_e_pay",
-    "name": "Make My Trip Rail e-Pay",
-    "category_name": "Miscellaneous",
+    "name": "Make My Trip Rail E Pay",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "make_my_trip_rail_e_pay_gyftr",
         "portalId": "gyftr",
         "upfrontDiscountPercent": 2.0,
         "site": "https://vouchwise.in/out/buy-make_my_trip_rail_e_pay-gyftr",
+        "availability": "available",
+        "disclaimer": ""
+      },
+      {
+        "compositeId": "make_my_trip_rail_e_pay_maximize_money",
+        "portalId": "maximize_money",
+        "upfrontDiscountPercent": 3.5,
+        "site": "https://vouchwise.in/out/buy-make_my_trip_rail_e_pay-maximize_money",
         "availability": "available",
         "disclaimer": ""
       }
@@ -19397,7 +19406,7 @@ export const masterBrands = [
       {
         "compositeId": "mamaearth_hdfc_smartbuy",
         "portalId": "hdfc_smartbuy",
-        "upfrontDiscountPercent": 0.0,
+        "upfrontDiscountPercent": 17.5,
         "site": "https://vouchwise.in/out/buy-mamaearth-hdfc_smartbuy",
         "availability": "available",
         "disclaimer": ""
@@ -19729,7 +19738,7 @@ export const masterBrands = [
   {
     "id": "marriott_india_dining",
     "name": "Marriott India - Dining",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "marriott_india_dining_maximize_money",
@@ -19759,7 +19768,7 @@ export const masterBrands = [
   {
     "id": "marriott_india_spa",
     "name": "Marriott India - Spa",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "marriott_india_spa_maximize_money",
@@ -20053,7 +20062,7 @@ export const masterBrands = [
         "portalId": "gyftr",
         "upfrontDiscountPercent": 8.0,
         "site": "https://vouchwise.in/out/buy-max_fashion_online-gyftr",
-        "availability": "available",
+        "availability": "not available",
         "disclaimer": ""
       },
       {
@@ -21471,7 +21480,7 @@ export const masterBrands = [
       {
         "compositeId": "myntra_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 3.5,
+        "upfrontDiscountPercent": 3.25,
         "site": "https://vouchwise.in/out/buy-myntra-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -21667,7 +21676,7 @@ export const masterBrands = [
   {
     "id": "naturals",
     "name": "Naturals",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "naturals_maximize_money",
@@ -21916,7 +21925,7 @@ export const masterBrands = [
   {
     "id": "neerus",
     "name": "Neerus",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "neerus_maximize_money",
@@ -22338,7 +22347,7 @@ export const masterBrands = [
   {
     "id": "nua_women",
     "name": "Nua Women",
-    "category_name": "Miscellaneous",
+    "category_name": "Health & Wellness",
     "portals": [
       {
         "compositeId": "nua_women_maximize_money",
@@ -22627,7 +22636,7 @@ export const masterBrands = [
   {
     "id": "ode_spa_salon",
     "name": "Ode Spa Salon",
-    "category_name": "Health & Wellness",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "ode_spa_salon_amex_shopwise",
@@ -23474,12 +23483,12 @@ export const masterBrands = [
   {
     "id": "pc_chandra_gold_coin",
     "name": "PC Chandra Gold Coin",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "pc_chandra_gold_coin_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -0.24,
+        "upfrontDiscountPercent": 1.0,
         "site": "https://vouchwise.in/out/buy-pc_chandra_gold_coin-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -23661,12 +23670,12 @@ export const masterBrands = [
   {
     "id": "pcj_gold_coin",
     "name": "PCJ Gold Coin",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "pcj_gold_coin_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -0.78,
+        "upfrontDiscountPercent": 0.75,
         "site": "https://vouchwise.in/out/buy-pcj_gold_coin-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -23689,7 +23698,7 @@ export const masterBrands = [
       {
         "compositeId": "pcj_gold_jewellery_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 1.4,
+        "upfrontDiscountPercent": 1.75,
         "site": "https://vouchwise.in/out/buy-pcj_gold_jewellery-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -23957,12 +23966,12 @@ export const masterBrands = [
   {
     "id": "phone_pe",
     "name": "Phone Pe",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "phone_pe_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -4.47,
+        "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-phone_pe-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -23992,8 +24001,23 @@ export const masterBrands = [
       {
         "compositeId": "phone_pe_fixed_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -4.47,
+        "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-phone_pe_fixed-maximize_money",
+        "availability": "available",
+        "disclaimer": ""
+      }
+    ]
+  },
+  {
+    "id": "phonepe",
+    "name": "Phonepe",
+    "category_name": "Miscellaneous",
+    "portals": [
+      {
+        "compositeId": "phonepe_gyftr",
+        "portalId": "gyftr",
+        "upfrontDiscountPercent": 0.0,
+        "site": "https://vouchwise.in/out/buy-phonepe-gyftr",
         "availability": "available",
         "disclaimer": ""
       }
@@ -24088,12 +24112,12 @@ export const masterBrands = [
   {
     "id": "pine_perks_rupay_prime_wh",
     "name": "Pine Perks Rupay Prime - WH",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "pine_perks_rupay_prime_wh_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -0.02,
+        "upfrontDiscountPercent": 1.1,
         "site": "https://vouchwise.in/out/buy-pine_perks_rupay_prime_wh-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -24323,12 +24347,12 @@ export const masterBrands = [
   {
     "id": "pmj_jewellers",
     "name": "PMJ Jewellers",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "pmj_jewellers_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 1.94,
+        "upfrontDiscountPercent": 2.0,
         "site": "https://vouchwise.in/out/buy-pmj_jewellers-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -24456,7 +24480,7 @@ export const masterBrands = [
   {
     "id": "porter",
     "name": "Porter",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "porter_maximize_money",
@@ -24807,7 +24831,7 @@ export const masterBrands = [
         "portalId": "amazon",
         "upfrontDiscountPercent": 16.0,
         "site": "https://vouchwise.in/out/buy-pronto-amazon",
-        "availability": "not available",
+        "availability": "available",
         "disclaimer": ""
       },
       {
@@ -24884,7 +24908,7 @@ export const masterBrands = [
       {
         "compositeId": "puma_amazon",
         "portalId": "amazon",
-        "upfrontDiscountPercent": 10.0,
+        "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-puma-amazon",
         "availability": "available",
         "disclaimer": ""
@@ -25178,7 +25202,7 @@ export const masterBrands = [
   {
     "id": "pvr_inox_cinemas_gyftr",
     "name": "PVR INOX Cinemas - GYFTR",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "pvr_inox_cinemas_gyftr_maximize_money",
@@ -25562,7 +25586,7 @@ export const masterBrands = [
   {
     "id": "ratnadeep_retail",
     "name": "Ratnadeep Retail",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "ratnadeep_retail_amex_shopwise",
@@ -25733,7 +25757,7 @@ export const masterBrands = [
   {
     "id": "razorpay_money_bill",
     "name": "Razorpay Money Bill",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "razorpay_money_bill_maximize_money",
@@ -25786,7 +25810,7 @@ export const masterBrands = [
   {
     "id": "red_bus",
     "name": "red Bus",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "red_bus_maximize_money",
@@ -25940,7 +25964,7 @@ export const masterBrands = [
       {
         "compositeId": "reliance_digital_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -2.83,
+        "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-reliance_digital-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -25987,7 +26011,7 @@ export const masterBrands = [
       {
         "compositeId": "reliance_jewels_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -2.83,
+        "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-reliance_jewels-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -26026,7 +26050,7 @@ export const masterBrands = [
       {
         "compositeId": "reliance_jio_mart_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -0.78,
+        "upfrontDiscountPercent": 0.75,
         "site": "https://vouchwise.in/out/buy-reliance_jio_mart-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -26081,7 +26105,7 @@ export const masterBrands = [
       {
         "compositeId": "reliance_my_jio_store_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -0.78,
+        "upfrontDiscountPercent": 0.75,
         "site": "https://vouchwise.in/out/buy-reliance_my_jio_store-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -26288,7 +26312,7 @@ export const masterBrands = [
   {
     "id": "reliance_smart_super_store",
     "name": "Reliance Smart Super Store",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "reliance_smart_super_store_maximize_money",
@@ -26536,7 +26560,7 @@ export const masterBrands = [
   {
     "id": "riot_league_of_legends_1660",
     "name": "Riot League of Legends 1660",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "riot_league_of_legends_1660_maximize_money",
@@ -26551,7 +26575,7 @@ export const masterBrands = [
   {
     "id": "riot_league_of_legends_2900",
     "name": "Riot League of Legends 2900",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "riot_league_of_legends_2900_maximize_money",
@@ -26566,7 +26590,7 @@ export const masterBrands = [
   {
     "id": "riot_league_of_legends_415",
     "name": "Riot League of Legends 415",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "riot_league_of_legends_415_maximize_money",
@@ -26581,7 +26605,7 @@ export const masterBrands = [
   {
     "id": "riot_league_of_legends_4150",
     "name": "Riot League of Legends 4150",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "riot_league_of_legends_4150_maximize_money",
@@ -26596,7 +26620,7 @@ export const masterBrands = [
   {
     "id": "riot_league_of_legends_830",
     "name": "Riot League of Legends 830",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "riot_league_of_legends_830_maximize_money",
@@ -27102,7 +27126,7 @@ export const masterBrands = [
   {
     "id": "scotch_and_soda_luxe",
     "name": "Scotch and Soda - Luxe",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "scotch_and_soda_luxe_maximize_money",
@@ -28269,9 +28293,9 @@ export const masterBrands = [
       {
         "compositeId": "sony_playstation_gyftr",
         "portalId": "gyftr",
-        "upfrontDiscountPercent": -20.0,
+        "upfrontDiscountPercent": -1.77,
         "site": "https://vouchwise.in/out/buy-sony_playstation-gyftr",
-        "availability": "not available",
+        "availability": "available",
         "disclaimer": ""
       },
       {
@@ -28791,6 +28815,14 @@ export const masterBrands = [
     "category_name": "Entertainment & OTT",
     "portals": [
       {
+        "compositeId": "steam_axis_edgerewards",
+        "portalId": "axis_edgerewards",
+        "upfrontDiscountPercent": 2.5,
+        "site": "https://vouchwise.in/out/buy-steam-axis_edgerewards",
+        "availability": "available",
+        "disclaimer": ""
+      },
+      {
         "compositeId": "steam_axis_grabdeals",
         "portalId": "axis_grabdeals",
         "upfrontDiscountPercent": 2.5,
@@ -28812,6 +28844,14 @@ export const masterBrands = [
         "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-steam-hdfc_smartbuy",
         "availability": "not available",
+        "disclaimer": ""
+      },
+      {
+        "compositeId": "steam_indusind_instavouchers",
+        "portalId": "indusind_instavouchers",
+        "upfrontDiscountPercent": 2.25,
+        "site": "https://vouchwise.in/out/buy-steam-indusind_instavouchers",
+        "availability": "available",
         "disclaimer": ""
       },
       {
@@ -28838,14 +28878,6 @@ export const masterBrands = [
         "disclaimer": ""
       },
       {
-        "compositeId": "steam_wallet_axis_edgerewards",
-        "portalId": "axis_edgerewards",
-        "upfrontDiscountPercent": 2.5,
-        "site": "https://vouchwise.in/out/buy-steam_wallet-axis_edgerewards",
-        "availability": "not available",
-        "disclaimer": ""
-      },
-      {
         "compositeId": "steam_wallet_gyftr",
         "portalId": "gyftr",
         "upfrontDiscountPercent": 1.5,
@@ -28858,14 +28890,6 @@ export const masterBrands = [
         "portalId": "hsbc_instabenefits",
         "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-steam_wallet-hsbc_instabenefits",
-        "availability": "not available",
-        "disclaimer": ""
-      },
-      {
-        "compositeId": "steam_wallet_indusind_instavouchers",
-        "portalId": "indusind_instavouchers",
-        "upfrontDiscountPercent": 2.25,
-        "site": "https://vouchwise.in/out/buy-steam_wallet-indusind_instavouchers",
         "availability": "not available",
         "disclaimer": ""
       }
@@ -28973,7 +28997,7 @@ export const masterBrands = [
   {
     "id": "steve_madde_luxe",
     "name": "Steve Madde - Luxe",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "steve_madde_luxe_maximize_money",
@@ -29075,7 +29099,7 @@ export const masterBrands = [
   {
     "id": "street_food_by_punjab",
     "name": "Street Food by Punjab",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "street_food_by_punjab_maximize_money",
@@ -29645,12 +29669,12 @@ export const masterBrands = [
   {
     "id": "surat_diamond_solitaire",
     "name": "Surat Diamond Solitaire",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "surat_diamond_solitaire_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 1.94,
+        "upfrontDiscountPercent": 2.0,
         "site": "https://vouchwise.in/out/buy-surat_diamond_solitaire-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -30433,7 +30457,7 @@ export const masterBrands = [
   {
     "id": "taj_hotels_j_wellness_circle_bliss_duo",
     "name": "Taj Hotels J Wellness Circle Bliss Duo",
-    "category_name": "Miscellaneous",
+    "category_name": "Health & Wellness",
     "portals": [
       {
         "compositeId": "taj_hotels_j_wellness_circle_bliss_duo_maximize_money",
@@ -30448,7 +30472,7 @@ export const masterBrands = [
   {
     "id": "taj_hotels_j_wellness_circle_bliss_solo",
     "name": "Taj Hotels J Wellness Circle Bliss Solo",
-    "category_name": "Miscellaneous",
+    "category_name": "Health & Wellness",
     "portals": [
       {
         "compositeId": "taj_hotels_j_wellness_circle_bliss_solo_maximize_money",
@@ -30671,7 +30695,7 @@ export const masterBrands = [
       {
         "compositeId": "tanishq_gold_coin_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -0.24,
+        "upfrontDiscountPercent": 1.0,
         "site": "https://vouchwise.in/out/buy-tanishq_gold_coin-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -31056,7 +31080,7 @@ export const masterBrands = [
   {
     "id": "tata_cliq_luxury",
     "name": "Tata Cliq Luxury",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "tata_cliq_luxury_maximize_money",
@@ -31345,7 +31369,7 @@ export const masterBrands = [
   {
     "id": "the_bear_house",
     "name": "The Bear House",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "the_bear_house_maximize_money",
@@ -31721,7 +31745,7 @@ export const masterBrands = [
   {
     "id": "the_postcard_hotels",
     "name": "The Postcard Hotels",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "the_postcard_hotels_maximize_money",
@@ -32194,7 +32218,7 @@ export const masterBrands = [
       {
         "compositeId": "tira_beauty_amazon",
         "portalId": "amazon",
-        "upfrontDiscountPercent": 6.0,
+        "upfrontDiscountPercent": 7.0,
         "site": "https://vouchwise.in/out/buy-tira_beauty-amazon",
         "availability": "available",
         "disclaimer": ""
@@ -32549,7 +32573,7 @@ export const masterBrands = [
   {
     "id": "toni_and_guy",
     "name": "Toni And Guy",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "toni_and_guy_maximize_money",
@@ -32883,7 +32907,7 @@ export const masterBrands = [
   {
     "id": "trip_xoxo",
     "name": "Trip XOXO",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "trip_xoxo_maximize_money",
@@ -32898,7 +32922,7 @@ export const masterBrands = [
   {
     "id": "truefitt_and_hill",
     "name": "TRUEFITT and HILL",
-    "category_name": "Miscellaneous",
+    "category_name": "Health & Wellness",
     "portals": [
       {
         "compositeId": "truefitt_and_hill_maximize_money",
@@ -33162,7 +33186,7 @@ export const masterBrands = [
       {
         "compositeId": "uber_amazon",
         "portalId": "amazon",
-        "upfrontDiscountPercent": 8.0,
+        "upfrontDiscountPercent": 4.0,
         "site": "https://vouchwise.in/out/buy-uber-amazon",
         "availability": "available",
         "disclaimer": ""
@@ -33337,7 +33361,7 @@ export const masterBrands = [
   {
     "id": "unicorn_apple_premium_partner",
     "name": "Unicorn Apple Premium Partner",
-    "category_name": "Miscellaneous",
+    "category_name": "Electronics",
     "portals": [
       {
         "compositeId": "unicorn_apple_premium_partner_maximize_money",
@@ -33695,7 +33719,7 @@ export const masterBrands = [
   {
     "id": "vaango",
     "name": "Vaango",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "vaango_maximize_money",
@@ -33828,7 +33852,7 @@ export const masterBrands = [
   {
     "id": "valorant_kgen_e_gift",
     "name": "Valorant KGEN E Gift",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "valorant_kgen_e_gift_maximize_money",
@@ -34664,7 +34688,7 @@ export const masterBrands = [
       {
         "compositeId": "water_bill_payment_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -4.69,
+        "upfrontDiscountPercent": -0.1,
         "site": "https://vouchwise.in/out/buy-water_bill_payment-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -35398,7 +35422,7 @@ export const masterBrands = [
   {
     "id": "world_of_titan_smart_watch",
     "name": "World of Titan Smart Watch",
-    "category_name": "Miscellaneous",
+    "category_name": "Fashion & Accessories",
     "portals": [
       {
         "compositeId": "world_of_titan_smart_watch_maximize_money",
@@ -35413,7 +35437,7 @@ export const masterBrands = [
   {
     "id": "wow_china",
     "name": "Wow! China",
-    "category_name": "Miscellaneous",
+    "category_name": "Dining & Food",
     "portals": [
       {
         "compositeId": "wow_china_maximize_money",
@@ -35783,7 +35807,7 @@ export const masterBrands = [
       {
         "compositeId": "yalla_ludo_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": 0.85,
+        "upfrontDiscountPercent": 1.5,
         "site": "https://vouchwise.in/out/buy-yalla_ludo-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -35940,7 +35964,7 @@ export const masterBrands = [
   {
     "id": "yatra_flight_1000",
     "name": "Yatra Flight - 1000",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "yatra_flight_1000_maximize_money",
@@ -35955,7 +35979,7 @@ export const masterBrands = [
   {
     "id": "yatra_flight_500",
     "name": "Yatra Flight - 500",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "yatra_flight_500_maximize_money",
@@ -36041,7 +36065,7 @@ export const masterBrands = [
   {
     "id": "yatra_hotels_and_holidays",
     "name": "Yatra Hotels and Holidays",
-    "category_name": "Miscellaneous",
+    "category_name": "Travel & Leisure",
     "portals": [
       {
         "compositeId": "yatra_hotels_and_holidays_maximize_money",
@@ -36396,7 +36420,7 @@ export const masterBrands = [
   {
     "id": "zee5_bangla_and_odia_annual_pack",
     "name": "Zee5 Bangla And Odia Annual Pack",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "zee5_bangla_and_odia_annual_pack_maximize_money",
@@ -36517,7 +36541,7 @@ export const masterBrands = [
   {
     "id": "zee5_kannada_annual_pack",
     "name": "Zee5 Kannada Annual Pack",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "zee5_kannada_annual_pack_amex_shopwise",
@@ -36540,7 +36564,7 @@ export const masterBrands = [
   {
     "id": "zee5_malayalam_annual_pack",
     "name": "Zee5 Malayalam Annual Pack",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "zee5_malayalam_annual_pack_amex_shopwise",
@@ -36563,7 +36587,7 @@ export const masterBrands = [
   {
     "id": "zee5_marathi_annual_pack",
     "name": "Zee5 Marathi Annual Pack",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "zee5_marathi_annual_pack_amex_shopwise",
@@ -36586,7 +36610,7 @@ export const masterBrands = [
   {
     "id": "zee5_tamil_annual_pack",
     "name": "Zee5 Tamil Annual Pack",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "zee5_tamil_annual_pack_amex_shopwise",
@@ -36609,7 +36633,7 @@ export const masterBrands = [
   {
     "id": "zee5_telugu_annual_pack",
     "name": "Zee5 Telugu Annual Pack",
-    "category_name": "Miscellaneous",
+    "category_name": "Entertainment & OTT",
     "portals": [
       {
         "compositeId": "zee5_telugu_annual_pack_amex_shopwise",
@@ -36684,7 +36708,7 @@ export const masterBrands = [
       {
         "compositeId": "zepto_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -0.78,
+        "upfrontDiscountPercent": 0.75,
         "site": "https://vouchwise.in/out/buy-zepto-maximize_money",
         "availability": "available",
         "disclaimer": ""
@@ -36943,7 +36967,7 @@ export const masterBrands = [
       {
         "compositeId": "zudio_maximize_money",
         "portalId": "maximize_money",
-        "upfrontDiscountPercent": -4.47,
+        "upfrontDiscountPercent": 0.0,
         "site": "https://vouchwise.in/out/buy-zudio-maximize_money",
         "availability": "available",
         "disclaimer": ""

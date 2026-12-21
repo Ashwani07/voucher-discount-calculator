@@ -11,7 +11,29 @@ export default {
 
     // Check if the requested path exists in our JSON redirect map
     if (routes[path]) {
-      return Response.redirect(routes[path], 308);
+      const target = new URL(routes[path]);
+      for (const [k, v] of url.searchParams.entries()) {
+        if (!target.searchParams.has(k)) {
+          target.searchParams.set(k, v);
+        }
+      }
+      return Response.redirect(target.toString(), 308);
+    }
+
+    // Short /go/<slug> alias for card apply/affiliate links (forwards to /out/apply-<slug>)
+    if (path.startsWith('/go/')) {
+      const slug = path.slice('/go/'.length).replace(/\/+$/, '').replace(/_/g, '-');
+      const mapped = routes[`/out/apply-${slug}`];
+      if (mapped) {
+        const target = new URL(mapped);
+        for (const [k, v] of url.searchParams.entries()) {
+          if (!target.searchParams.has(k)) {
+            target.searchParams.set(k, v);
+          }
+        }
+        return Response.redirect(target.toString(), 302);
+      }
+      return Response.redirect(new URL(`/compare.html`, url.origin).toString(), 302);
     }
 
     // Clean-URL rewrites for card comparison, category discovery, and app pages

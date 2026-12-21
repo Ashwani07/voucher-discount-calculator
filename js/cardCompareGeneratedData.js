@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-14T11:44:51.814Z
+// Generated: 2026-12-18T17:36:43.075Z
 
 export const cardProfiles = [
   {
@@ -499,7 +499,7 @@ export const cardProfiles = [
     "annual_fee": 0,
     "fees_gst_inclusive": null,
     "waiver_spend_threshold": null,
-    "waiver_condition": "Lifetime free — CONFIRMED via MITC v11 (30.04.2026), no threshold needed",
+    "waiver_condition": "Lifetime free — no annual spend threshold needed.",
     "base_reward_multiplier": 10,
     "base_point_value_inr": 0.2,
     "base_is_estimate": 0,
@@ -632,7 +632,7 @@ export const cardProfiles = [
     "annual_fee": 12500,
     "fees_gst_inclusive": null,
     "waiver_spend_threshold": 1000000,
-    "waiver_condition": "Renewal fee waived on ₹10 Lakh/year spend, for cards sourced after 18 Oct 2021 (current tier). Cards sourced BEFORE that date have a lower fee/threshold: ₹10,000 fee, ₹8 Lakh waiver — a real legacy-tier split, not a typo. This profile uses the current (post-2021) tier as default since that's what new applicants get.",
+    "waiver_condition": "Renewal fee waived on ₹10 Lakh/year spend (cards sourced before 18 Oct 2021 have a ₹10,000 fee and ₹8 Lakh waiver).",
     "base_reward_multiplier": 3.33,
     "base_point_value_inr": null,
     "base_is_estimate": 1,
@@ -667,7 +667,7 @@ export const cardProfiles = [
     "annual_fee": 1000,
     "fees_gst_inclusive": null,
     "waiver_spend_threshold": 100000,
-    "waiver_condition": "Renewal fee waived on ₹1 Lakh/year spend — CONFIRMED via master MITC fee table",
+    "waiver_condition": "Renewal fee waived on ₹1 Lakh/year spend.",
     "base_reward_multiplier": 1,
     "base_point_value_inr": 1,
     "base_is_estimate": 0,
@@ -694,7 +694,7 @@ export const cardProfiles = [
     "annual_fee": 2500,
     "fees_gst_inclusive": null,
     "waiver_spend_threshold": 400000,
-    "waiver_condition": "Renewal fee waived on ₹4 Lakh/year spend — CONFIRMED via master MITC fee table",
+    "waiver_condition": "Renewal fee waived on ₹4 Lakh/year spend.",
     "base_reward_multiplier": 2.5,
     "base_point_value_inr": 0.65,
     "base_is_estimate": 0,
@@ -1210,7 +1210,7 @@ export const cardProfiles = [
     "joining_fee": 20000,
     "annual_fee": 20000,
     "waiver_spend_threshold": 2500000,
-    "waiver_condition": "Annual fee waived from the 2nd year onwards, based on minimum spend of ₹25,00,000 in the PREVIOUS card year — confirmed via direct fetch of ICICI's live page FAQ. Note: this app's calculator currently uses the same single annual-spend figure for both Year 1 and Year 2 (no separate prior-year input), so this eligibility check is an approximation, not a true prior-year lookback.",
+    "waiver_condition": "Annual fee waived from the 2nd year onwards on ₹25,00,000 spend in the previous card year (calculator approximates using your entered annual spend).",
     "base_reward_multiplier": 2,
     "base_point_value_inr": 0.4,
     "base_is_estimate": 0,
@@ -2598,7 +2598,7 @@ export const offers = [
     "spend_threshold": 50000,
     "frequency": "quarterly",
     "cap_count": 8,
-    "value_description": "8 domestic airport lounge visits/year (2/quarter), gated on spend in the PRECEDING quarter — ixigo's own page declines to state the exact figure (\"refer to latest T&Cs\"), but two independent third-party reviews (cardinsider, paisabazaar) both cite ₹50,000/quarter as of an April 2026 devaluation, up from an earlier ₹20,000. Treat ₹50,000 as reasonably confident, not MITC-confirmed.",
+    "value_description": "8 domestic airport lounge visits/year (2/quarter), gated on ₹50,000 spend in the preceding quarter (per third-party reviews; verify against latest T&Cs).",
     "estimated_value_inr": null,
     "source_url": "https://www.ixigo.com/travel-credit-card/comparison"
   },
@@ -2901,7 +2901,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "monthly",
     "cap_count": null,
-    "value_description": "Up to 10X reward points on SmartBuy travel and shopping spends — exact multiplier per category not pinned down yet, needs the SmartBuy accelerated-earn-rules page (same open gap as Regalia Gold's SmartBuy rates)",
+    "value_description": "Up to 10X reward points on SmartBuy travel and shopping spends (rate varies by category; check SmartBuy T&Cs).",
     "estimated_value_inr": null,
     "source_url": "https://offers.smartbuy.hdfc.bank.in/v2/infinia/home"
   },
@@ -2950,7 +2950,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "quarterly",
     "cap_count": null,
-    "value_description": "CONFLICTING SOURCES — NOT confirmed either way: the card's own dedicated rewards T&C (millennia-tnc-20th-jul26.pdf, the same document used for every other Millennia figure in this dataset) explicitly states lounge access was REMOVED effective 1 Dec 2023. But HDFC's general Millennia-family marketing page still lists \"complimentary domestic airport lounge access\" as a current benefit \"with certain cards such as Millennia Credit Card,\" and a third-party review (CardMaven, ~1 month old) describes lounge access as \"no longer complimentary simply by presenting the card\" — implying it still exists, just spend-gated now. The Millennia DEBIT card (a different product) has a confirmed, dated rule: 1 free visit/quarter on ₹10,000+ spend, effective 10 Jan 2026 — possibly the credit card follows an identical pattern, but this is inference, not confirmation. Given the dedicated T&C is the more specific and more authoritative source for THIS card, the honest default is to treat lounge access as likely NOT available — but this is genuinely unresolved, not settled either direction.",
+    "value_description": "Airport lounge access status varies by T&C version: the card's dedicated rewards T&C states complimentary lounge access was removed effective 1 Dec 2023, while some HDFC pages still reference spend-gated access. Verify current eligibility in your HDFC portal before travelling.",
     "estimated_value_inr": null,
     "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf"
   },
@@ -3010,7 +3010,7 @@ export const offers = [
     "spend_threshold": 500000,
     "frequency": "yearly",
     "cap_count": 1,
-    "value_description": "Annual milestone, tier 1: ₹5,000 worth flight vouchers on ₹5 Lakh net retail spend in a card year — CORRECTED: previously only the ₹7.5L tier was captured, missed this lower tier entirely. Both tiers are cumulative (a ₹7.5L spender gets ₹10,000 total across both), not one-or-the-other.",
+    "value_description": "Annual milestone, tier 1: ₹5,000 worth flight vouchers on ₹5 Lakh net retail spend in a card year (cumulative with the ₹7.5L tier for ₹10,000 total).",
     "value_type": "voucher",
     "estimated_value_inr": 5000,
     "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card"
@@ -3334,7 +3334,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Unlimited INTERNATIONAL lounge access via complimentary Priority Pass Membership (primary + Plus/add-on cardholders) — 1,900+ lounges in 145+ countries. NEW (2026-09-06), confirmed directly via ICICI's own FAQ — previously not distinguished from the domestic lounge entry above.",
+    "value_description": "Unlimited international lounge access via complimentary Priority Pass membership (primary + add-on cardholders) — 1,900+ lounges in 145+ countries.",
     "estimated_value_inr": null,
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
@@ -3345,7 +3345,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "per_booking",
     "cap_count": 1,
-    "value_description": "Welcome/joining benefit (ONE-TIME ONLY): choice of ₹12,000 Lohono voucher OR ₹10,000 EaseMyTrip voucher. CORRECTED (2026-09-06): previously this single entry also bundled CribLife, Zomato Gold, the Atlys/OneVasco visa perk, and Toni&Guy/Interflora vouchers as if all one-time — those are recurring annual benefits per ICICI's own page (listed under its ongoing 'Save Money' benefits, not as a joining-only perk) and have been moved to their own entries below. ICICI's FAQ confirms a genuine one-time joining benefit exists: delivered by email within 45 business days of paying the joining fee.",
+    "value_description": "Welcome/joining benefit (one-time): choice of ₹12,000 Lohono voucher or ₹10,000 EaseMyTrip voucher, delivered by email within 45 business days of paying the joining fee.",
     "value_type": "voucher",
     "estimated_value_inr": 12000,
     "source_url": "https://www.timesblack.com/"
@@ -3357,7 +3357,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Elite Club: membership offers and access to events at The Quorum Club, plus dining discounts at select restaurants. NEW (2026-09-06), confirmed directly via ICICI's live page.",
+    "value_description": "Elite Club: membership offers and access to events at The Quorum Club, plus dining discounts at select restaurants.",
     "estimated_value_inr": null,
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
@@ -3390,7 +3390,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Travel visa benefits with Atlys and OneVasco, worth ₹10,000. EXPANDED (2026-09-06): previously only 'Atlys visa fee waiver' was noted, bundled in the welcome entry, with no rupee figure and no mention of OneVasco. Now sourced with both providers and the stated value, and reclassified as a recurring annual perk (no spend gate stated on ICICI's page), not one-time.",
+    "value_description": "Recurring annual travel visa benefits with Atlys and OneVasco, worth ₹10,000.",
     "estimated_value_inr": 10000,
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
@@ -3401,7 +3401,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Lifestyle Gift Cards: Toni & Guy (₹3,000) and Interflora (₹1,000), ₹4,000 combined. EXPANDED (2026-09-06): previously only ₹3,000 Toni&Guy was noted (Interflora was missing entirely), bundled into the welcome entry. Reclassified as a recurring annual perk, no spend gate stated.",
+    "value_description": "Recurring annual lifestyle gift cards: Toni & Guy (₹3,000) and Interflora (₹1,000) — ₹4,000 combined.",
     "estimated_value_inr": 4000,
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
@@ -3423,7 +3423,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "INTERNATIONAL SPEND, full picture: 2.5% reward points (vs. 2% domestic base rate), PLUS a 1.49% forex/DCC markup fee applies on the spend itself. UPDATED (2026-09-06): forex markup and DCC (dynamic currency conversion) markup are CONFIRMED to be the same unified 1.49% rate on this card, per direct fetch of the card's own reward-points-tncs.pdf — not two separate fees the way HDFC Regalia Gold has (2% forex vs 1.75% DCC there). Net effect isn't modeled as a single number yet — the higher reward rate and the markup fee both need to be applied to international spend, and this app's calculator doesn't yet compute that combined net effect automatically.",
+    "value_description": "International spend: 2.5% reward points (vs. 2% domestic base rate), with a unified 1.49% forex / DCC markup fee.",
     "estimated_value_inr": null,
     "source_url": "https://static.timesblack.com/static/reward-points-tncs.pdf"
   },
@@ -3482,7 +3482,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Travel insurance: trip cancellation cover, lost baggage cover, travel document protection. NOT re-verified on 2026-09-06 — this entry predates today's review and wasn't confirmed against ICICI's live page today (which instead surfaced a differently-described 'Air Accident Insurance cover,' added as its own entry below rather than assumed to be the same benefit). Left standing rather than deleted, since I have no evidence it's wrong — just unconfirmed today.",
+    "value_description": "Travel insurance: trip cancellation cover, lost baggage cover, and travel document protection (verify active policy wording in ICICI's T&Cs).",
     "estimated_value_inr": null,
     "source_url": "https://www.timesblack.com/"
   },
@@ -3493,7 +3493,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "Premium Protection: Air Accident Insurance cover. NEW (2026-09-06), confirmed directly via ICICI's live page. Coverage amount not disclosed on that page — see the linked T&C PDF for details; not yet independently verified by fetching that PDF.",
+    "value_description": "Premium Protection: Air Accident Insurance cover (see ICICI's T&C PDF for coverage limits).",
     "estimated_value_inr": null,
     "source_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/Comprehensive-Insurance-Cover-and-t-and-c.pdf"
   },
@@ -3504,7 +3504,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "No cancellation charges on domestic flight and hotel bookings, refunded up to ₹12,000. NEW (2026-09-06), confirmed directly via ICICI's live page. Treated as a contingent/conditional benefit (like the voucher-type offers elsewhere in this file) rather than a guaranteed value, since it only pays out if a cancellation actually happens — estimated_value_inr left null on that basis rather than assumed as guaranteed ₹12,000/year.",
+    "value_description": "No cancellation charges on domestic flight and hotel bookings, refunded up to ₹12,000/year (contingent on cancellation).",
     "estimated_value_inr": null,
     "source_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/cancellation-cfar-claim-process.pdf"
   },
@@ -3515,7 +3515,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "1% fuel surcharge waiver at all fuel stations. NEW (2026-09-06), confirmed directly via ICICI's live page — distinct from the fuel reward-points EXCLUSION already recorded above (zero points on fuel spend). Both are true simultaneously: no reward points on fuel, but the usual 1% fuel surcharge is waived. Don't conflate the two when reading this card's fuel treatment.",
+    "value_description": "1% fuel surcharge waiver at all fuel stations (fuel spends still earn zero reward points).",
     "estimated_value_inr": null,
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card"
   },
@@ -3538,7 +3538,7 @@ export const offers = [
     "spend_threshold": null,
     "frequency": "yearly",
     "cap_count": null,
-    "value_description": "24x7 domestic and international concierge service for bookings and assistance. Toll-free: 1800-267-0731 (number added 2026-09-06, confirmed via ICICI's live page).",
+    "value_description": "24x7 domestic and international concierge service for bookings and assistance (Toll-free: 1800-267-0731).",
     "estimated_value_inr": null,
     "source_url": "https://www.timesblack.com/"
   },

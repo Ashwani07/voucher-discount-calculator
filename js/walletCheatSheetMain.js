@@ -51,7 +51,9 @@ const el = {
   feeTargetsSection: document.getElementById('feeTargetsSection'),
   feeTargetsGrid: document.getElementById('feeTargetsGrid'),
   networkPerksSection: document.getElementById('networkPerksSection'),
-  networkPerksGrid: document.getElementById('networkPerksGrid')
+  networkPerksGrid: document.getElementById('networkPerksGrid'),
+  walletGapsSection: document.getElementById('walletGapsSection'),
+  walletGapsGrid: document.getElementById('walletGapsGrid')
 };
 
 let currentSheet = null;
@@ -259,6 +261,29 @@ function renderAll() {
   renderLounges(currentSheet.lounges);
   renderFeeTargets(currentSheet.feeTargets);
   renderNetworkPerks(currentSheet.networkPerks);
+  renderWalletGaps(currentSheet.gaps);
+}
+
+function renderWalletGaps(gaps) {
+  if (!el.walletGapsSection || !el.walletGapsGrid) return;
+  if (!gaps || !gaps.length) {
+    el.walletGapsSection.classList.add('hidden');
+    return;
+  }
+  el.walletGapsSection.classList.remove('hidden');
+  el.walletGapsGrid.innerHTML = gaps.map(g => `
+    <article class="gap-card">
+      <div class="rank-head">
+        <span>${g.icon}</span>
+        <span class="rank-card">${escapeHtml(g.title)}</span>
+        <span class="rate-badge">${escapeHtml(g.badge)}</span>
+      </div>
+      <p class="rank-detail">${escapeHtml(g.reason)}</p>
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:auto;">
+        <span class="muted-note">Suggested: <strong>${escapeHtml(g.cardName)}</strong></span>
+        <a class="gap-cta" href="${escapeHtml(g.applyUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(g.ctaLabel)} ↗</a>
+      </div>
+    </article>`).join('');
 }
 
 el.toggleSelectorBtn.addEventListener('click', () => {

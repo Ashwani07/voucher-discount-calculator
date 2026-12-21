@@ -49,11 +49,13 @@
   .site-nav-inner{
     max-width:1180px;
     margin:0 auto;
-    height:56px;
+    min-height:56px;
+    padding:8px 0;
     display:flex;
     align-items:center;
     justify-content:space-between;
-    gap:16px;
+    flex-wrap:wrap;
+    gap:10px 16px;
   }
   .nav-brand{
     font-family:'Space Grotesk',sans-serif;
@@ -186,7 +188,7 @@
   }
   .sheet-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fill,minmax(330px,1fr));
+    grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));
     gap:14px;
   }
   .sheet-card{
@@ -303,6 +305,32 @@
   .perk-list{margin:0;padding-left:18px;font-size:13px;color:var(--ink-soft);display:flex;flex-direction:column;gap:5px;}
   .source-link{margin-left:auto;font-size:12px;color:var(--good);text-decoration:none;font-weight:600;}
   .source-link:hover{text-decoration:underline;}
+  .gap-card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-left:3px solid var(--good);
+    border-radius:12px;
+    padding:16px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .gap-cta{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    align-self:flex-start;
+    font-size:12.5px;
+    font-weight:600;
+    padding:7px 12px;
+    border-radius:8px;
+    background:var(--good-bg);
+    color:var(--good);
+    border:1px solid var(--good-border);
+    text-decoration:none;
+    transition:background 0.15s;
+  }
+  .gap-cta:hover{background:#d1fae5;}
 
   .notice-banner{
     background:var(--warn-bg);
@@ -396,6 +424,12 @@
       <h2 class="section-title">Network Perks (Travel, Hotels &amp; Golf)</h2>
       <p class="muted-note" style="margin:-6px 0 14px;">Network-tier benefits vary by issuing bank and card variant. Confirm eligibility on the official network portal before booking.</p>
       <div id="networkPerksGrid" class="sheet-grid"></div>
+    </section>
+
+    <section id="walletGapsSection" class="hidden">
+      <h2 class="section-title">Missing from Your Wallet (Top Gaps)</h2>
+      <p class="muted-note" style="margin:-6px 0 14px;">High-impact categories where your current cards earn below market rate. Compare before applying.</p>
+      <div id="walletGapsGrid" class="sheet-grid"></div>
     </section>
   </div>
 </main>

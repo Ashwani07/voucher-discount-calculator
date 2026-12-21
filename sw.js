@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'vouchwise-v4';
+const CACHE_VERSION = 'vouchwise-v5';
 
 const APP_SHELL_PATHS = [
   './',
@@ -16,6 +16,7 @@ const APP_SHELL_PATHS = [
   './assets/icon-512.png',
   './assets/vouchwise-horizontal.svg',
   './css/cardCompareDiscover.css',
+  './js/affiliateConfig.js',
   './js/calculator.js',
   './js/cardCompareBuildData.js',
   './js/cardCompareCalc.js',
