@@ -44,6 +44,12 @@ export function parseUrlIntoState() {
     const cardFromB = cardBySlug(pathMatch[2]);
     if (cardFromA) state.cardAId = cardFromA.id;
     if (cardFromB) state.cardBId = cardFromB.id;
+  } else {
+    const singleMatch = window.location.pathname.match(/\/compare\/([a-z0-9-]+)\/?$/);
+    if (singleMatch) {
+      const cardFromSingle = cardBySlug(singleMatch[1]);
+      if (cardFromSingle) state.cardAId = cardFromSingle.id;
+    }
   }
 
   const params = new URLSearchParams(window.location.search);

@@ -6,7 +6,7 @@
 
 import { cardProfiles, getExclusionsForCard } from './cardCompareData.js';
 import { rankCardsForCategory, buildWhyLine } from './cardCompareDiscoverCalc.js';
-import { getCategoryConfig } from './cardCompareDiscoverData.js';
+import { DISCOVERY_CATEGORIES, getCategoryConfig } from './cardCompareDiscoverData.js';
 import { setCategory } from './cardCompareDiscoverState.js';
 import { dom } from './cardCompareDiscoverDom.js';
 
@@ -30,6 +30,11 @@ function renderUnsupported(slug) {
   `;
 }
 
+function cardHref(slug) {
+  const isStaticServer = window.location.port === '8000' || window.location.pathname.endsWith('.html');
+  return isStaticServer ? `/card.html?card=${slug}` : `/card/${slug}`;
+}
+
 function renderCard(card, meta) {
   const rateDisplay = meta.effectiveRatePercent !== null
     ? `${meta.effectiveRatePercent.toFixed(2)}%`
@@ -37,7 +42,7 @@ function renderCard(card, meta) {
 
   return `
     <div class="discover-card">
-      <div class="discover-card-name"><a href="/compare/${card.slug}">${card.name}</a></div>
+      <div class="discover-card-name"><a href="${cardHref(card.slug)}">${card.name}</a></div>
       <div class="discover-card-rate">${rateDisplay}</div>
       <div class="discover-card-why">${buildWhyLine(meta)}</div>
       ${meta.isEstimate ? '<span class="badge">ESTIMATE</span>' : ''}
@@ -45,8 +50,37 @@ function renderCard(card, meta) {
   `;
 }
 
+function renderCategoryPills(activeSlug) {
+  if (!dom.categoryPills) return;
+  const confirmed = Object.values(DISCOVERY_CATEGORIES).filter(c => c.coverageStatus === 'confirmed');
+  dom.categoryPills.innerHTML = confirmed.map(c => `
+    <a href="/best-for/${c.slug}" data-category-slug="${c.slug}" class="category-pill${c.slug === activeSlug ? ' active' : ''}">${c.label}</a>
+  `).join('');
+}
+
+let listenersBound = false;
+function bindListeners() {
+  if (listenersBound) return;
+  listenersBound = true;
+  if (dom.categoryPills) {
+    dom.categoryPills.addEventListener('click', (e) => {
+      const link = e.target.closest('a[data-category-slug]');
+      if (!link) return;
+      e.preventDefault();
+      const targetSlug = link.dataset.categorySlug;
+      if (targetSlug && targetSlug !== slugFromUrl()) {
+        history.pushState(null, '', `/best-for/${targetSlug}`);
+        render();
+      }
+    });
+  }
+  window.addEventListener('popstate', () => render());
+}
+
 export function render() {
+  bindListeners();
   const slug = slugFromUrl() || new URLSearchParams(window.location.search).get('category') || 'education';
+  renderCategoryPills(slug);
   const config = getCategoryConfig(slug);
 
   if (!config || config.coverageStatus !== 'confirmed') {

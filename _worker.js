@@ -36,7 +36,10 @@ export default {
       return Response.redirect(new URL(`/compare.html`, url.origin).toString(), 302);
     }
 
-    // Clean-URL rewrites for card comparison, category discovery, and app pages
+    // Clean-URL rewrites for card comparison, single card, category discovery, and app pages
+    if (path.startsWith('/card/')) {
+      return env.ASSETS.fetch(rewriteAsset(request, url, '/card.html'));
+    }
     if (path.startsWith('/compare/')) {
       return env.ASSETS.fetch(rewriteAsset(request, url, '/compare.html'));
     }

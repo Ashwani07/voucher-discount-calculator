@@ -25,6 +25,7 @@ export const cardProfile = {
   "travel_reward_multiplier": 5,
   "base_point_value_inr": 1,
   "base_is_estimate": 0,
+  "forex_markup_percent": 3.5,
   "redemption_value_by_category_inr": {
     "travel_edge_flights_hotels": 1.0,
     "airmiles_standard_1_to_1": 1.0,

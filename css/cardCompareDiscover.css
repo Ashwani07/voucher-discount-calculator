@@ -84,6 +84,37 @@ body {
   font-weight: 600;
 }
 
+.category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 24px;
+}
+
+.category-pill {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 14px;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.category-pill:hover {
+  background: #f1f5f9;
+  color: var(--ink);
+}
+
+.category-pill.active {
+  background: var(--emerald-bg);
+  color: var(--emerald);
+  border-color: var(--emerald-border);
+  font-weight: 600;
+}
+
 .wrap {
   max-width: 1120px;
   margin: 0 auto;

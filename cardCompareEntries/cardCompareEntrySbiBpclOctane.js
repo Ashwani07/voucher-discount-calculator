@@ -35,5 +35,13 @@ export const cardProfile = {
   "notes": "Top co-branded fuel card: 6.25% reward rate (25 RP/₹100 at ₹0.25/RP) + 1% surcharge waiver on BPCL fuel (monthly cap 2,500 RP), plus 2.5% on dining, movies, and groceries."
 };
 
-export const exclusions = [];
-export const offers = [];
+export const exclusions = [
+  { "card_id": "sbi_bpcl_octane", "category": "rent", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Rent payments (MCC 6513) earn zero reward points, do not count toward fee waivers, and attract a processing fee.", "source_clause": "SBI Card T&C", "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page" },
+  { "card_id": "sbi_bpcl_octane", "category": "wallet_load", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Wallet loads (MCC 6540/6541) earn zero reward points.", "source_clause": "SBI Card T&C", "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page" },
+  { "card_id": "sbi_bpcl_octane", "category": "government_payment", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Government spends (MCC 9399/9311) earn zero reward points.", "source_clause": "SBI Card T&C", "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page" },
+  { "card_id": "sbi_bpcl_octane", "category": "cash_advance", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Cash advances and EMI conversions do not earn reward points.", "source_clause": "SBI Card T&C", "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page" }
+];
+export const offers = [
+  { "card_id": "sbi_bpcl_octane", "offer_type": "other", "condition_type": "flat", "spend_threshold": null, "frequency": "per_booking", "cap_count": 1, "value_description": "Welcome benefit: 6,000 bonus Reward Points (worth ₹1,500) on payment of the ₹1,499 + GST joining fee.", "estimated_value_inr": 1500, "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page" },
+  { "card_id": "sbi_bpcl_octane", "offer_type": "other", "condition_type": "with_spend", "spend_threshold": 300000, "frequency": "yearly", "cap_count": 1, "value_description": "Annual milestone: ₹2,000 e-gift voucher (Aditya Birla Fashion / Yatra / Bata) on ₹3 Lakh annual spend.", "estimated_value_inr": 2000, "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page" }
+];

@@ -30,7 +30,7 @@ assert.equal(regaliaIntl.extraFees, 2000);
 const infinia = cardProfiles.find(c => c.id === 'hdfc_infinia_metal');
 assert.equal(infinia.forex_markup_percent, 2.0);
 const infiniaIntl = calculateRewardValue(infinia, getExclusionsForCard('hdfc_infinia_metal'), { international_spend: 100000 });
-assert.equal(infiniaIntl.hasUnknownPointValue, true);
+assert.equal(infiniaIntl.hasUnknownPointValue, false);
 assert.equal(infiniaIntl.extraFees, 2000);
 
 const atlasIntl = calculateRewardValue(atlas, getExclusionsForCard('axis_atlas'), { international_spend: 100000 });

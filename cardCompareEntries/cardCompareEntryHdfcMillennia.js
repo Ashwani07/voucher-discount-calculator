@@ -23,6 +23,7 @@ export const cardProfile = {
   "base_reward_multiplier": 1,
   "base_point_value_inr": 1,
   "base_is_estimate": 0,
+  "forex_markup_percent": 3.5,
   "accelerated_category_rate": 5,
   "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
   "rewards_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",

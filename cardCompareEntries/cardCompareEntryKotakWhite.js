@@ -34,5 +34,13 @@ export const cardProfile = {
   "notes": "Milestone-driven card: earns White Pass luxury/travel vouchers at ₹2L, ₹4L, ₹6L, ₹9L, ₹12L annual spend instead of per-transaction base points."
 };
 
-export const exclusions = [];
+export const exclusions = [
+  { "card_id": "kotak_white", "category": "fuel", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Fuel spends are excluded from White Pass milestones and fee-waiver calculations.", "source_clause": "Kotak White T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_white", "category": "rent", "reward_factor": 0, "extra_fee_percent": 1, "extra_fee_cap_inr": null, "notes": "Rent payments are excluded from White Pass milestones and attract a 1% + GST fee.", "source_clause": "Kotak White T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_white", "category": "wallet_load", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Wallet loads (MCC 6540) are excluded from White Pass milestones and fee waivers.", "source_clause": "Kotak White T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_white", "category": "government_payment", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Government spends are excluded from White Pass milestones and fee waivers.", "source_clause": "Kotak White T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_white", "category": "utilities", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Utility spends are excluded from White Pass milestones.", "source_clause": "Kotak White T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_white", "category": "education", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Education spends are excluded from White Pass milestones.", "source_clause": "Kotak White T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_white", "category": "insurance", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Insurance spends are excluded from White Pass milestones.", "source_clause": "Kotak White T&C", "source_url": "https://www.kotak.bank.in/" }
+];
 export const offers = [];

@@ -25,6 +25,7 @@ export const cardProfile = {
   "base_reward_multiplier": 2,
   "base_point_value_inr": 0.4,
   "base_is_estimate": 0,
+  "forex_markup_percent": 1.49,
   "fees_mitc_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
   "rewards_mitc_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/times-black-icici-credit-card-terms-conditions.pdf",
   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",

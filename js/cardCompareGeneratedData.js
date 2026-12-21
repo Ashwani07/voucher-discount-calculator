@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-18T17:36:43.075Z
+// Generated: 2026-12-21T17:02:24.106Z
 
 export const cardProfiles = [
   {
@@ -259,6 +259,7 @@ export const cardProfiles = [
     "travel_reward_multiplier": 5,
     "base_point_value_inr": 1,
     "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
     "redemption_value_by_category_inr": {
       "travel_edge_flights_hotels": 1,
       "airmiles_standard_1_to_1": 1,
@@ -634,8 +635,8 @@ export const cardProfiles = [
     "waiver_spend_threshold": 1000000,
     "waiver_condition": "Renewal fee waived on ₹10 Lakh/year spend (cards sourced before 18 Oct 2021 have a ₹10,000 fee and ₹8 Lakh waiver).",
     "base_reward_multiplier": 3.33,
-    "base_point_value_inr": null,
-    "base_is_estimate": 1,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
     "accelerated_category_rate": null,
     "forex_markup_percent": 2,
     "category_rates": [
@@ -649,7 +650,7 @@ export const cardProfiles = [
     "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
     "rewards_mitc_url": null,
     "source_url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
-    "last_verified": "2026-08-15",
+    "last_verified": "2026-12-21",
     "notes": "Invite-only card — \"By Invite Only\" stated directly on the page, meaning this isn't even an open-application premier-gated card the way HSBC Premier is (which at least has stated eligibility criteria you could work toward) — Infinia is discretionary invitation, no published path to qualify. Forex markup: 2% CONFIRMED, explicitly stated as \"lowest markup fee.\" Fuel surcharge waiver: 1%, unusually wide ₹400–₹1,00,000 range (other cards cap around ₹5,000) — CONFIRMED. POSITIVE DIFFERENTIATOR, explicitly confirmed: insurance, utilities, and education ALL earn the full base rate normally — Infinia does NOT apply the exclusions/caps/reduced-rates seen on Times Black, Millennia, ixigo AU, or Scapia for these categories. This is a genuine standout worth surfacing in any comparison. Cross-referenced against the general master MITC (already on file) for Infinia-specific rules not repeated on this page: reward point validity 3 years (not the standard 2); FUP cap 2,00,000 points/statement cycle (highest of any card in the dataset); insurance-specific monthly cap 10,000 points (higher than the 2,000 general-card cap, consistent with \"earns normally\" claim above); flight/hotel redemption cap 1,50,000 points/month; up to 70% of booking value redeemable via points; Infinia is EXCLUDED from both the ₹99 points-redemption fee and ₹50 cashback-redemption fee that apply to nearly every other card in this dataset — a real, confirmed cost advantage. Tanishq voucher redemption capped 50,000 points/quarter; Apple product redemption capped to 1 unit/quarter — both Infinia-specific caps from the general MITC."
   },
   {
@@ -671,6 +672,7 @@ export const cardProfiles = [
     "base_reward_multiplier": 1,
     "base_point_value_inr": 1,
     "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
     "accelerated_category_rate": 5,
     "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
     "rewards_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
@@ -953,7 +955,7 @@ export const cardProfiles = [
         "category": "dining_pos",
         "rate_percent": 10,
         "label": "Dining, Food Delivery & Groceries",
-        "cap_note": "10% cashback across dining, food delivery & groceries capped at ₹1,000/month"
+        "cap_note": "10% cashback across dining, food delivery & groceries capped at ₹1,200/month (up to ₹12,000 spend/month)"
       },
       {
         "category": "offline_general",
@@ -963,8 +965,9 @@ export const cardProfiles = [
       }
     ],
     "source_url": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
-    "last_verified": "2026-12-14",
-    "notes": "10% cashback on dining, food delivery, and groceries (capped at ₹1,000/billing cycle); 1.5% unlimited cashback elsewhere."
+    "fees_and_charges_page_url": "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+    "last_verified": "2026-12-21",
+    "notes": "10% cashback on dining, food delivery, and groceries (capped at ₹1,200/billing cycle, i.e. ₹12,000 spend/month); 1.5% unlimited cashback elsewhere. Verified against official HSBC India Live+ product page."
   },
   {
     "id": "hsbc_premier",
@@ -986,6 +989,7 @@ export const cardProfiles = [
     "base_reward_multiplier": 3,
     "base_point_value_inr": 0.25,
     "base_is_estimate": 0,
+    "forex_markup_percent": 0.99,
     "fees_mitc_url": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/premier_cc_tariff_mitc.pdf",
     "rewards_mitc_url": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/hsbc-rewards-tcs.pdf",
     "rewards_page_url": "https://www.hsbc.co.in/credit-cards/products/premier/rewards/",
@@ -1080,8 +1084,9 @@ export const cardProfiles = [
     "waiver_spend_threshold": null,
     "waiver_condition": "Always ₹0 — no joining or annual fee at all, no spend threshold needed. Genuinely fee-free, not a promotional waiver like ixigo AU's.",
     "base_reward_multiplier": 1.33,
-    "base_point_value_inr": null,
+    "base_point_value_inr": 0.5,
     "base_is_estimate": 1,
+    "forex_markup_percent": 3.5,
     "accelerated_category_rate": null,
     "fees_mitc_url": null,
     "rewards_mitc_url": null,
@@ -1091,15 +1096,21 @@ export const cardProfiles = [
     "lounge": null,
     "category_rates": [
       {
+        "category": "offline_general",
+        "rate_percent": 0.67,
+        "label": "Offline Shopping / General",
+        "cap_note": "2 Reward Points per ₹150 spent (est. ₹0.50/pt via 2:1 airmile transfer)"
+      },
+      {
         "category": "online_bank_offers",
         "rate_percent": 0,
         "label": "Online Instant Bank Offers",
-        "cap_note": "Eligible for HSBC instant bank discounts & Accor/Marriott transfers (1.33 pts/₹100 base; pt value unverified)"
+        "cap_note": "Eligible for HSBC instant bank discounts & airline/hotel transfers"
       }
     ],
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/",
-    "last_verified": "2026-08-15",
-    "notes": "Open-market card, unlike HSBC Premier — but NOT unrestricted: eligibility requires being an Indian resident specifically in one of 20 named cities (Chennai, Gurgaon, Delhi NCR, Pune, Noida, Hyderabad, Mumbai, Bengaluru, Kochi, Coimbatore, Jaipur, Chandigarh, Ahmedabad, Kolkata, Amritsar, Baroda, Indore, Lucknow, Nagpur, Surat, Trivandrum) — most cards in this dataset have no such geographic restriction, worth its own taxonomy consideration (income/relationship gating vs geographic gating are different kinds of \"can I even get this card\"). Income requirement: ₹6L/year salaried (age 18-65) or ₹12L/year self-employed (age 25-65) — much lower bar than HSBC Premier or Times Black. Forex markup: NOT stated on this page, genuine gap — HSBC Premier's own page had this conflict issue (0.99% vs 1.99%), so don't assume Platinum shares either number without checking its own MITC once found. Air miles conversion: direct partnerships with Air India, Etihad Airways, British Airways, and Singapore Airlines specifically named — narrower airline list than a typical points marketplace, worth noting as a real constraint on travel redemption value."
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+    "last_verified": "2026-12-21",
+    "notes": "Lifetime-free open-market card available to residents in 20 serviceable Indian cities (₹6L/yr salaried or ₹12L/yr self-employed). Earns 2 Reward Points per ₹150 (~0.67% est. via 2:1 airmile transfers to Air India, Etihad, British Airways, and Singapore Airlines). 3.5% + GST forex markup. Includes fuel surcharge waiver up to ₹250/month and ₹250/quarter contactless fuel cashback."
   },
   {
     "id": "icici_amazon",
@@ -1214,6 +1225,7 @@ export const cardProfiles = [
     "base_reward_multiplier": 2,
     "base_point_value_inr": 0.4,
     "base_is_estimate": 0,
+    "forex_markup_percent": 1.49,
     "fees_mitc_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
     "rewards_mitc_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/times-black-icici-credit-card-terms-conditions.pdf",
     "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
@@ -1242,6 +1254,7 @@ export const cardProfiles = [
     "travel_reward_multiplier": 3,
     "base_point_value_inr": 1,
     "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
     "redemption_value_by_category_inr": {
       "kotak_unbox_flights_hotels": 1
     },
@@ -1287,6 +1300,7 @@ export const cardProfiles = [
     "travel_reward_multiplier": 5,
     "base_point_value_inr": 1,
     "base_is_estimate": 0,
+    "forex_markup_percent": 2,
     "redemption_value_by_category_inr": {
       "kotak_unbox_flights_hotels": 1
     },
@@ -2345,6 +2359,16 @@ export const exclusions = [
     "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/#fn-reward-points-exclusions"
   },
   {
+    "card_id": "hsbc_visa_platinum",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel transactions do not earn reward points (eligible for 1% surcharge waiver up to ₹250/month on ₹400–₹4,000 spends).",
+    "source_clause": "HSBC Visa Platinum Fuel Benefits & T&C",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
+  },
+  {
     "card_id": "icici_amazon",
     "category": "fuel",
     "reward_factor": 0,
@@ -2529,6 +2553,66 @@ export const exclusions = [
     "source_url": "https://www.kotak.bank.in/"
   },
   {
+    "card_id": "kotak_indianoil",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero reward points and attract a 1% + GST transaction fee.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_indianoil",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads earn zero reward points and may attract a 1% + GST fee above threshold limits.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_indianoil",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends are excluded from standard reward point accrual.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_indianoil",
+    "category": "utilities",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Utility bill payments earn zero reward points.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_indianoil",
+    "category": "education",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Education spends earn zero reward points.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_indianoil",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance payments earn zero reward points.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
     "card_id": "kotak_solitaire",
     "category": "fuel",
     "reward_factor": 0,
@@ -2536,6 +2620,76 @@ export const exclusions = [
     "extra_fee_cap_inr": null,
     "notes": "Fuel spends do not earn Air Miles.",
     "source_clause": "Kotak Solitaire T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_white",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends are excluded from White Pass milestones and fee-waiver calculations.",
+    "source_clause": "Kotak White T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_white",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments are excluded from White Pass milestones and attract a 1% + GST fee.",
+    "source_clause": "Kotak White T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_white",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads (MCC 6540) are excluded from White Pass milestones and fee waivers.",
+    "source_clause": "Kotak White T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_white",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends are excluded from White Pass milestones and fee waivers.",
+    "source_clause": "Kotak White T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_white",
+    "category": "utilities",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Utility spends are excluded from White Pass milestones.",
+    "source_clause": "Kotak White T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_white",
+    "category": "education",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Education spends are excluded from White Pass milestones.",
+    "source_clause": "Kotak White T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_white",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance spends are excluded from White Pass milestones.",
+    "source_clause": "Kotak White T&C",
     "source_url": "https://www.kotak.bank.in/"
   },
   {
@@ -2547,6 +2701,46 @@ export const exclusions = [
     "notes": "Fuel spends do not earn Zen Points.",
     "source_clause": "Kotak Zen T&C",
     "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "sbi_bpcl_octane",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments (MCC 6513) earn zero reward points, do not count toward fee waivers, and attract a processing fee.",
+    "source_clause": "SBI Card T&C",
+    "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page"
+  },
+  {
+    "card_id": "sbi_bpcl_octane",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads (MCC 6540/6541) earn zero reward points.",
+    "source_clause": "SBI Card T&C",
+    "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page"
+  },
+  {
+    "card_id": "sbi_bpcl_octane",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends (MCC 9399/9311) earn zero reward points.",
+    "source_clause": "SBI Card T&C",
+    "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page"
+  },
+  {
+    "card_id": "sbi_bpcl_octane",
+    "category": "cash_advance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Cash advances and EMI conversions do not earn reward points.",
+    "source_clause": "SBI Card T&C",
+    "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page"
   },
   {
     "card_id": "sbi_cashback",
@@ -3226,7 +3420,7 @@ export const offers = [
     "cap_count": 1,
     "value_description": "Welcome offer 1: 2,000 reward points for downloading + logging into the HSBC India Mobile Banking app and spending ₹5,000 within the first 30 days of having the card",
     "estimated_value_inr": null,
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
   },
   {
     "card_id": "hsbc_visa_platinum",
@@ -3237,7 +3431,7 @@ export const offers = [
     "cap_count": 1,
     "value_description": "Welcome offer 2: complimentary 3-month Swiggy One membership on card activation",
     "estimated_value_inr": null,
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
   },
   {
     "card_id": "hsbc_visa_platinum",
@@ -3248,7 +3442,7 @@ export const offers = [
     "cap_count": 1,
     "value_description": "Welcome offer 3: voucher worth up to ₹500 (Amazon Pay / Zomato / Swiggy) on activating the card with a single transaction of ₹300 or more",
     "estimated_value_inr": 500,
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
   },
   {
     "card_id": "hsbc_visa_platinum",
@@ -3259,7 +3453,7 @@ export const offers = [
     "cap_count": 1,
     "value_description": "Welcome offer 4: ₹250 Amazon eGift Card for applying online and completing Video KYC",
     "estimated_value_inr": 250,
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
   },
   {
     "card_id": "hsbc_visa_platinum",
@@ -3268,9 +3462,10 @@ export const offers = [
     "spend_threshold": 10000,
     "frequency": "quarterly",
     "cap_count": null,
-    "value_description": "₹250 cashback on contactless (tap-and-pay) fuel purchases when spending ₹10,000/quarter on fuel, PLUS a separate fuel surcharge waiver up to ₹250/month on transactions between ₹400 and ₹4,000 — two distinct fuel benefits stacked, not one",
+    "value_description": "₹250 cashback on contactless (tap-and-pay) fuel purchases when spending ₹10,000/quarter on fuel, PLUS a 1% fuel surcharge waiver up to ₹250/month on transactions between ₹400 and ₹4,000.",
     "estimated_value_inr": 250,
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+    "source_clause": "HSBC Visa Platinum Fuel Contactless Offer T&C (PDF)",
+    "source_url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/offers/visa-platinum-fuel-contactless-offer-terms-and-conditions.pdf"
   },
   {
     "card_id": "hsbc_visa_platinum",
@@ -3281,7 +3476,7 @@ export const offers = [
     "cap_count": null,
     "value_description": "District by Zomato: 10% off dining, activities, and shopping; buy-one-get-one cinema tickets",
     "estimated_value_inr": null,
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
   },
   {
     "card_id": "hsbc_visa_platinum",
@@ -3292,7 +3487,7 @@ export const offers = [
     "cap_count": null,
     "value_description": "Visa Signature perks: complimentary 12-month Times Prime subscription (bundles Spotify Premium, Uber One, Discovery+, Moneycontrol Pro, Lenskart Gold); 2x/year complimentary flight seat selection on domestic MakeMyTrip bookings; 15% cashback to MakeMyTrip Wallet for India hotel stays booked with promo code VISASIGNATURE",
     "estimated_value_inr": null,
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
   },
   {
     "card_id": "hsbc_visa_platinum",
@@ -3303,7 +3498,7 @@ export const offers = [
     "cap_count": 2,
     "value_description": "BookMyShow Saturday App offer: Buy 1 Get 1 free up to ₹250 on Saturdays via BMS mobile app",
     "estimated_value_inr": 250,
-    "source_url": "https://www.hsbc.co.in/credit-cards/products/platinum/"
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
   },
   {
     "card_id": "icici_sapphiro",
@@ -3577,5 +3772,27 @@ export const offers = [
     "value_type": "lounge",
     "estimated_value_inr": null,
     "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "sbi_bpcl_octane",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": 1,
+    "value_description": "Welcome benefit: 6,000 bonus Reward Points (worth ₹1,500) on payment of the ₹1,499 + GST joining fee.",
+    "estimated_value_inr": 1500,
+    "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page"
+  },
+  {
+    "card_id": "sbi_bpcl_octane",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 300000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual milestone: ₹2,000 e-gift voucher (Aditya Birla Fashion / Yatra / Bata) on ₹3 Lakh annual spend.",
+    "estimated_value_inr": 2000,
+    "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page"
   }
 ];

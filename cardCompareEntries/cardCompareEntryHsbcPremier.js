@@ -24,6 +24,7 @@ export const cardProfile = {
   "base_reward_multiplier": 3,
   "base_point_value_inr": 0.25,
   "base_is_estimate": 0,
+  "forex_markup_percent": 0.99,
   "fees_mitc_url": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/premier_cc_tariff_mitc.pdf",
   "rewards_mitc_url": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/hsbc-rewards-tcs.pdf",
   "rewards_page_url": "https://www.hsbc.co.in/credit-cards/products/premier/rewards/",

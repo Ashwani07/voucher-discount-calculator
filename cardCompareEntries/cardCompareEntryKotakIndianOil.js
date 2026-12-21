@@ -32,5 +32,12 @@ export const cardProfile = {
   "notes": "Co-branded RuPay fuel card for IndianOil fuel spends + UPI-linkable."
 };
 
-export const exclusions = [];
+export const exclusions = [
+  { "card_id": "kotak_indianoil", "category": "rent", "reward_factor": 0, "extra_fee_percent": 1, "extra_fee_cap_inr": null, "notes": "Rent payments earn zero reward points and attract a 1% + GST transaction fee.", "source_clause": "Kotak Credit Card T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_indianoil", "category": "wallet_load", "reward_factor": 0, "extra_fee_percent": 1, "extra_fee_cap_inr": null, "notes": "Wallet loads earn zero reward points and may attract a 1% + GST fee above threshold limits.", "source_clause": "Kotak Credit Card T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_indianoil", "category": "government_payment", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Government spends are excluded from standard reward point accrual.", "source_clause": "Kotak Credit Card T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_indianoil", "category": "utilities", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Utility bill payments earn zero reward points.", "source_clause": "Kotak Credit Card T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_indianoil", "category": "education", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Education spends earn zero reward points.", "source_clause": "Kotak Credit Card T&C", "source_url": "https://www.kotak.bank.in/" },
+  { "card_id": "kotak_indianoil", "category": "insurance", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Insurance payments earn zero reward points.", "source_clause": "Kotak Credit Card T&C", "source_url": "https://www.kotak.bank.in/" }
+];
 export const offers = [];

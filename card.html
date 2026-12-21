@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Credit Card Details | The Real Rate — VouchWise</title>
+<meta name="description" content="Reward rates, caps, perks, exclusions, fees, and official T&C references for Indian credit cards.">
+<link rel="stylesheet" href="/css/cardPage.css">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b2841">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="VouchWise">
+<script src="/js/pwa.js" defer></script>
+</head>
+<body>
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <a class="nav-brand" href="/">Vouch<span>Wise</span></a>
+    <div class="nav-links">
+      <a class="nav-link" href="/">Voucher Calculator</a>
+      <a class="nav-link" href="/compare.html">Compare Cards</a>
+      <a class="nav-link" href="/cardCompareDiscover.html">Best by Category</a>
+      <a class="nav-link" href="/wallet.html">Wallet Cheat Sheet</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="top-bar">
+    <a class="back-link" href="/cardCompareDiscover.html">&larr; All categories</a>
+    <label class="switcher-label" for="cardSwitcher">
+      <span>Jump to card:</span>
+      <select id="cardSwitcher"></select>
+    </label>
+  </div>
+
+  <div id="cardPageRoot">
+    <p class="loading-note">Loading card details…</p>
+  </div>
+</main>
+
+<script type="module" src="/js/cardPageMain.js"></script>
+</body>
+</html>

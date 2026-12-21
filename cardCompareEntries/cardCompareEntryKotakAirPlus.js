@@ -25,6 +25,7 @@ export const cardProfile = {
   "travel_reward_multiplier": 5,
   "base_point_value_inr": 1,
   "base_is_estimate": 0,
+  "forex_markup_percent": 2.0,
   "redemption_value_by_category_inr": {
     "kotak_unbox_flights_hotels": 1.0
   },

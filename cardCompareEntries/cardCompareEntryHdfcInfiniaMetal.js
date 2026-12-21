@@ -24,8 +24,8 @@ export const cardProfile = {
   "waiver_spend_threshold": 1000000,
   "waiver_condition": "Renewal fee waived on ₹10 Lakh/year spend (cards sourced before 18 Oct 2021 have a ₹10,000 fee and ₹8 Lakh waiver).",
   "base_reward_multiplier": 3.33,
-  "base_point_value_inr": null,
-  "base_is_estimate": 1,
+  "base_point_value_inr": 1.0,
+  "base_is_estimate": 0,
   "accelerated_category_rate": null,
   "forex_markup_percent": 2.0,
   "category_rates": [
@@ -39,7 +39,7 @@ export const cardProfile = {
   "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
   "rewards_mitc_url": null,
   "source_url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
-  "last_verified": "2026-08-15",
+  "last_verified": "2026-12-21",
   "notes": "Invite-only card — \"By Invite Only\" stated directly on the page, meaning this isn't even an open-application premier-gated card the way HSBC Premier is (which at least has stated eligibility criteria you could work toward) — Infinia is discretionary invitation, no published path to qualify. Forex markup: 2% CONFIRMED, explicitly stated as \"lowest markup fee.\" Fuel surcharge waiver: 1%, unusually wide ₹400–₹1,00,000 range (other cards cap around ₹5,000) — CONFIRMED. POSITIVE DIFFERENTIATOR, explicitly confirmed: insurance, utilities, and education ALL earn the full base rate normally — Infinia does NOT apply the exclusions/caps/reduced-rates seen on Times Black, Millennia, ixigo AU, or Scapia for these categories. This is a genuine standout worth surfacing in any comparison. Cross-referenced against the general master MITC (already on file) for Infinia-specific rules not repeated on this page: reward point validity 3 years (not the standard 2); FUP cap 2,00,000 points/statement cycle (highest of any card in the dataset); insurance-specific monthly cap 10,000 points (higher than the 2,000 general-card cap, consistent with \"earns normally\" claim above); flight/hotel redemption cap 1,50,000 points/month; up to 70% of booking value redeemable via points; Infinia is EXCLUDED from both the ₹99 points-redemption fee and ₹50 cashback-redemption fee that apply to nearly every other card in this dataset — a real, confirmed cost advantage. Tanishq voucher redemption capped 50,000 points/quarter; Apple product redemption capped to 1 unit/quarter — both Infinia-specific caps from the general MITC."
 };
 
