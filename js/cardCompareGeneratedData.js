@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-21T17:02:24.106Z
+// Generated: 2026-12-22T14:18:36.304Z
 
 export const cardProfiles = [
   {

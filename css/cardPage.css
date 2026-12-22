@@ -34,16 +34,21 @@ body {
   background: var(--surface);
   border-bottom: 1px solid var(--line);
   padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 30;
 }
 
 .site-nav-inner {
   max-width: 1040px;
   margin: 0 auto;
-  height: 56px;
+  min-height: 56px;
+  padding: 8px 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 10px 16px;
 }
 
 .nav-brand {
@@ -62,7 +67,7 @@ body {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   flex-wrap: wrap;
 }
 
@@ -73,6 +78,7 @@ body {
   text-decoration: none;
   padding: 6px 12px;
   border-radius: 999px;
+  white-space: nowrap;
   transition: background 0.15s, color 0.15s;
 }
 
@@ -357,6 +363,14 @@ body {
   width: 100%;
   border-collapse: collapse;
   font-size: 13.5px;
+}
+
+@media (max-width: 640px) {
+  .excl-table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 .excl-table th,
