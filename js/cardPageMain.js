@@ -47,11 +47,13 @@ function cleanUserText(str) {
   let s = String(str ?? '').trim();
   if (!s) return '';
   // Strip internal research/audit prefixes & commentary
-  s = s.replace(/^(?:CONFIRMED|RESOLVED|UNVERIFIED)(?:\s+via\s+[^:]+)?\s*[:—-]\s*/i, '');
+  s = s.replace(/^(?:CONFIRMED|RESOLVED|UNVERIFIED)(?:\s*\([^)]*\))?(?:\s+via\s+[^:]+)?\s*[:—-]\s*/i, '');
   s = s.replace(/^VENDOR OFFER\s*\([^)]*\)\s*:\s*/i, 'SmartBuy Partner Offer: ');
   s = s.replace(/^CONFLICT BETWEEN[^:]+:\s*/i, 'Note: ');
-  s = s.replace(/\s*—\s*(?:a\s+data-entry\s+gap|not\s+a\s+research\s+gap|worth\s+(?:noting|surfacing|adding|a\s+comparison)|explicit\s+in\s+the\s+Agreement|this\s+is\s+the\s+most-penalized|unlike\s+Times\s+Black|not\s+in\s+the\s+short\s+list)[^.]*\.?/gi, '.');
-  s = s.replace(/\b(?:New category[^.]*\.|Three different cards[^.]*\.|Do not resolve this[^.]*\.|Both mechanisms confirmed[^.]*\.|This was already sourced[^.]*\.)/gi, '');
+  s = s.replace(/^IMPORTANT CHANNEL CAVEAT[^:]*:\s*/i, '');
+  s = s.replace(/\s*—\s*(?:a\s+data-entry\s+gap|not\s+a\s+research\s+gap|worth\s+(?:noting|surfacing|adding|a\s+comparison)|explicit\s+in\s+the\s+Agreement|this\s+is\s+the\s+most-penalized|unlike\s+Times\s+Black|not\s+in\s+the\s+short\s+list|don't\s+conflate|two\s+separate\s+facts|same\s+gap-close)[^.]*\.?/gi, '.');
+  s = s.replace(/\b(?:New category[^.]*\.|Three different cards[^.]*\.|Do not resolve this[^.]*\.|Both mechanisms confirmed[^.]*\.|This was already sourced[^.]*\.|This cap is LOWER[^.]*\.|Separately, a 1% fuel surcharge WAIVER applies[^.]*\.|Standard cash advance fee terms apply[^.]*\.)/gi, '');
+  s = s.replace(/\s*\([^)]*(?:not yet cross-checked|filed under wallet_load|see offers array|same reversal policy|gap-close)[^)]*\)/gi, '');
   s = s.replace(/\b(?:CONFIRMED|also CONFIRMED)\b/g, 'confirmed');
   return s.replace(/\s+/g, ' ').replace(/\.\s*\./g, '.').trim();
 }

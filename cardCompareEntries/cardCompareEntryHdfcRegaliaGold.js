@@ -41,7 +41,7 @@ export const cardProfile = {
   "forex_markup_percent": 2.0,
   "lounge": {
     "domestic": { "visits": 3, "period": "quarter", "spend_gate_inr": 60000, "gate_period": "quarter", "note": "3 visits/quarter on ₹60,000 spend in preceding quarter" },
-    "international": { "visits": 6, "period": "year", "note": "6 complimentary Priority Pass visits/year" }
+    "international": { "visits": 6, "period": "year", "spend_gate_inr": 0, "gate_period": null, "note": "6 complimentary Priority Pass visits/year" }
   },
   "category_rates": [
     { "category": "flights_hotels", "rate_percent": 6.25, "label": "Flights / Hotels / SmartBuy", "cap_note": "Up to 5X flights (6.25%) – 10X hotels (12.5%) via SmartBuy at ₹0.50/pt (4,000 pts/mo cap)" },

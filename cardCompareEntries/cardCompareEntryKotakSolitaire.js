@@ -26,7 +26,7 @@ export const cardProfile = {
   "forex_markup_percent": 0,
   "lounge": {
     "domestic": { "visits": 99, "period": "year", "spend_gate_inr": 0, "gate_period": null, "note": "Unlimited domestic airport lounge access" },
-    "international": { "visits": 99, "period": "year", "note": "Unlimited international airport lounge access" }
+    "international": { "visits": 99, "period": "year", "spend_gate_inr": 0, "gate_period": null, "note": "Unlimited international airport lounge access" }
   },
   "category_rates": [
     { "category": "international_forex", "rate_percent": 3.0, "label": "International / Forex (0%)", "cap_note": "0% forex markup + 3% base Air Miles" },

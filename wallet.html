@@ -354,10 +354,14 @@
   .hidden{display:none !important;}
 
   @media print {
-    .site-nav, .toolbar, .selector-panel, .notice-banner { display:none !important; }
+    .site-nav, .site-footer, .toolbar, .selector-panel, .notice-banner { display:none !important; }
     body { background:#fff; padding:0; }
     .sheet-card { break-inside:avoid; }
   }
+    .site-footer{width:100%;text-align:center;padding:32px 20px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin-top:40px;}
+    .site-footer .disclaimer{max-width:800px;margin:0 auto 12px;font-style:italic;}
+    .site-footer .feedback a{color:var(--good);text-decoration:none;font-weight:600;}
+    .site-footer .copyright p{margin:8px 0 0;}
 </style>
 </head>
 <body>
@@ -434,6 +438,18 @@
     </section>
   </div>
 </main>
+
+<footer class="site-footer">
+  <div class="disclaimer">
+    <p><strong>Affiliate Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases. This means that if you click on an Amazon link and make a purchase, I may receive a small commission at no extra cost to you.</p>
+  </div>
+  <div class="feedback">
+    <p>Your feedback helps improve VouchWise. Please send your suggestions or report issues to <a href="mailto:VouchWise.feedback@gmail.com">VouchWise.feedback@gmail.com</a>.</p>
+  </div>
+  <div class="copyright">
+    <p>&copy; 2026 VouchWise. All rights reserved.</p>
+  </div>
+</footer>
 
 <script type="module" src="./js/walletCheatSheetMain.js"></script>
 </body>

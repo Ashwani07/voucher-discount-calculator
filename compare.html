@@ -830,6 +830,11 @@
     color:var(--muted);
     border:1px solid var(--line);
   }
+  .foot-note{margin-top:16px;font-size:12px;color:var(--muted);}
+  .site-footer{width:100%;text-align:center;padding:32px 20px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin-top:40px;}
+  .site-footer .disclaimer{max-width:800px;margin:0 auto 12px;font-style:italic;}
+  .site-footer .feedback a{color:var(--good);text-decoration:none;font-weight:600;}
+  .site-footer .copyright p{margin:8px 0 0;}
 </style>
 </head>
 <body>
@@ -971,10 +976,22 @@
   <div class="two-col-grid" id="exclusionsRow"></div>
 
   <p class="foot-note">
-    "n/a" means the card's base reward rate or point value hasn't been sourced yet — not that it earns zero. Estimates use the most conservative confirmed value where a range exists (e.g. HSBC's ₹0.25–₹1.00 redemption range uses ₹0.25). Accelerated categories, per-transaction caps, and shared statement-cycle caps aren't modeled yet — real value with active category optimization is higher than shown for most cards. Voucher/conditional-value benefits (merchant gift cards, discount coupons) are shown in "What you get" but excluded from the Net Value Ledger above — their face value isn't guaranteed the way a points-to-statement-credit redemption is.
+    Note: Estimates use conservative confirmed point values; portal accelerators and per-transaction caps are not fully modeled.
   </p>
 
 </div>
+
+<footer class="site-footer">
+  <div class="disclaimer">
+    <p><strong>Affiliate Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases. This means that if you click on an Amazon link and make a purchase, I may receive a small commission at no extra cost to you.</p>
+  </div>
+  <div class="feedback">
+    <p>Your feedback helps improve VouchWise. Please send your suggestions or report issues to <a href="mailto:VouchWise.feedback@gmail.com">VouchWise.feedback@gmail.com</a>.</p>
+  </div>
+  <div class="copyright">
+    <p>&copy; 2026 VouchWise. All rights reserved.</p>
+  </div>
+</footer>
 
 <script type="module" src="/js/cardCompareMain.js"></script>
 </body>

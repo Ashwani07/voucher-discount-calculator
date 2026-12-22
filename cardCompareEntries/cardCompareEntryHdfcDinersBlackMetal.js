@@ -25,7 +25,7 @@ export const cardProfile = {
   "forex_markup_percent": 2.0,
   "lounge": {
     "domestic": { "visits": 99, "period": "year", "spend_gate_inr": 0, "gate_period": null, "note": "Unlimited domestic airport lounge access (primary + add-on)" },
-    "international": { "visits": 99, "period": "year", "note": "Unlimited international airport lounge access" }
+    "international": { "visits": 99, "period": "year", "spend_gate_inr": 0, "gate_period": null, "note": "Unlimited international airport lounge access" }
   },
   "category_rates": [
     { "category": "flights_hotels", "rate_percent": 16.65, "label": "Flights / Hotels / SmartBuy", "cap_note": "5X flights (16.65%) to 10X hotels (33.3%) via SmartBuy (10,000 pts/month cap)" },

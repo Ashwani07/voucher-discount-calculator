@@ -25,7 +25,7 @@ export const cardProfile = {
   "forex_markup_percent": 3.5,
   "lounge": {
     "domestic": { "visits": 4, "period": "quarter", "spend_gate_inr": 75000, "gate_period": "quarter", "note": "4 domestic lounge visits/quarter (gated on ₹75,000 spend in preceding quarter)" },
-    "international": { "visits": 2, "period": "year", "note": "2 international airport lounge visits/year via Priority Pass" }
+    "international": { "visits": 2, "period": "year", "spend_gate_inr": 0, "gate_period": null, "note": "2 international airport lounge visits/year via Priority Pass" }
   },
   "category_rates": [
     {

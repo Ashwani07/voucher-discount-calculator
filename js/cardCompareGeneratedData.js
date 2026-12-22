@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-22T14:18:36.304Z
+// Generated: 2026-12-22T17:47:13.917Z
 
 export const cardProfiles = [
   {
@@ -588,6 +588,8 @@ export const cardProfiles = [
       "international": {
         "visits": 99,
         "period": "year",
+        "spend_gate_inr": 0,
+        "gate_period": null,
         "note": "Unlimited international airport lounge access"
       }
     },
@@ -726,6 +728,8 @@ export const cardProfiles = [
       "international": {
         "visits": 6,
         "period": "year",
+        "spend_gate_inr": 0,
+        "gate_period": null,
         "note": "6 complimentary Priority Pass visits/year"
       }
     },
@@ -1189,6 +1193,8 @@ export const cardProfiles = [
       "international": {
         "visits": 2,
         "period": "year",
+        "spend_gate_inr": 0,
+        "gate_period": null,
         "note": "2 international airport lounge visits/year via Priority Pass"
       }
     },
@@ -1407,6 +1413,8 @@ export const cardProfiles = [
       "international": {
         "visits": 99,
         "period": "year",
+        "spend_gate_inr": 0,
+        "gate_period": null,
         "note": "Unlimited international airport lounge access"
       }
     },
