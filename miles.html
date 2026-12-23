@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miles &amp; Hotel Loyalty Programs (India) | VouchWise</title>
+<meta name="description" content="A concise, no-fluff reference of major hotel and airline loyalty programs for Indian cardholders — typical value per point, how to burn miles, key T&C gotchas, and official links.">
+<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#0b2841">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="VouchWise">
+<script src="./js/pwa.js" defer></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
+
+  :root{
+    --paper:#f8fafc;
+    --ink:#0f172a;
+    --ink-soft:#475569;
+    --muted:#64748b;
+    --line:#e2e8f0;
+    --good:#059669;
+    --good-bg:#ecfdf5;
+    --good-border:#a7f3d0;
+    --blue:#1d4ed8;
+    --blue-bg:#eff6ff;
+    --blue-border:#bfdbfe;
+    --warn:#92400e;
+    --warn-bg:#fffbeb;
+    --warn-border:#fde68a;
+    --paper-card:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    padding:0 0 64px;
+  }
+
+  .site-nav{
+    background:var(--paper-card);
+    border-bottom:1px solid var(--line);
+    padding:0 20px;
+    position:sticky;
+    top:0;
+    z-index:30;
+  }
+  .site-nav-inner{
+    max-width:1180px;
+    margin:0 auto;
+    min-height:56px;
+    padding:8px 0;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px 16px;
+  }
+  .nav-brand{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:18px;
+    color:var(--ink);
+    text-decoration:none;
+    letter-spacing:-0.02em;
+  }
+  .nav-brand span{color:var(--good);}
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    flex-wrap:wrap;
+  }
+  .nav-link{
+    font-size:13px;
+    font-weight:500;
+    color:var(--ink-soft);
+    text-decoration:none;
+    padding:6px 12px;
+    border-radius:999px;
+    white-space:nowrap;
+    transition:background 0.15s,color 0.15s;
+  }
+  .nav-link:hover{background:#f1f5f9;color:var(--ink);}
+  .nav-link.active{background:var(--good-bg);color:var(--good);font-weight:600;}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 20px 0;}
+  .hero-head{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:16px;
+    margin-bottom:18px;
+  }
+  h1{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:28px;
+    line-height:1.15;
+    margin:0 0 6px;
+    letter-spacing:-0.02em;
+  }
+  .sub{
+    margin:0;
+    color:var(--ink-soft);
+    font-size:14.5px;
+    max-width:680px;
+    line-height:1.5;
+  }
+  .snapshot-meta{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    color:var(--muted);
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    padding:6px 10px;
+    border-radius:8px;
+    white-space:nowrap;
+  }
+
+  .notice-banner{
+    background:var(--warn-bg);
+    border:1px solid var(--warn-border);
+    color:var(--warn);
+    border-radius:10px;
+    padding:11px 14px;
+    font-size:13px;
+    line-height:1.5;
+    margin-bottom:20px;
+  }
+
+  /* Evergreen Burn Playbook */
+  .playbook{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:16px 18px;
+    margin-bottom:22px;
+  }
+  .playbook-title{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:15px;
+    font-weight:700;
+    margin:0 0 12px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .playbook-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:12px;
+  }
+  .playbook-step{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:10px 12px;
+  }
+  .playbook-step strong{
+    display:block;
+    font-size:12.5px;
+    color:var(--ink);
+    margin-bottom:3px;
+  }
+  .playbook-step span{
+    font-size:12px;
+    color:var(--ink-soft);
+    line-height:1.45;
+  }
+
+  /* Filter Toolbar */
+  .toolbar{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:18px;
+  }
+  .filter-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+  }
+  .filter-btn{
+    appearance:none;
+    border:1px solid var(--line);
+    background:var(--paper-card);
+    color:var(--ink-soft);
+    font-size:12.5px;
+    font-weight:500;
+    padding:6px 12px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:all 0.15s;
+  }
+  .filter-btn:hover{border-color:#cbd5e1;color:var(--ink);}
+  .filter-btn.active{
+    background:var(--ink);
+    border-color:var(--ink);
+    color:#ffffff;
+  }
+  .search-input{
+    border:1px solid var(--line);
+    background:var(--paper-card);
+    border-radius:8px;
+    padding:7px 12px;
+    font-size:13px;
+    color:var(--ink);
+    min-width:220px;
+    outline:none;
+  }
+  .search-input:focus{border-color:var(--good);}
+
+  /* Program Cards */
+  .programs-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+    gap:16px;
+  }
+  .prog-card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:18px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .prog-head{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:10px;
+  }
+  .prog-name{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:17px;
+    font-weight:700;
+    margin:0 0 4px;
+    line-height:1.2;
+  }
+  .prog-meta{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:6px;
+  }
+  .type-pill{
+    font-size:10.5px;
+    font-weight:600;
+    padding:2px 7px;
+    border-radius:4px;
+    text-transform:uppercase;
+    letter-spacing:0.03em;
+  }
+  .type-hotel{background:#f3e8ff;color:#6b21a8;}
+  .type-airline{background:#e0f2fe;color:#0369a1;}
+
+  .verdict-pill{
+    font-size:11px;
+    font-weight:600;
+    padding:3px 8px;
+    border-radius:999px;
+    white-space:nowrap;
+  }
+  .verdict-core{background:var(--good-bg);color:var(--good);border:1px solid var(--good-border);}
+  .verdict-good{background:var(--blue-bg);color:var(--blue);border:1px solid var(--blue-border);}
+  .verdict-niche{background:var(--warn-bg);color:var(--warn);border:1px solid var(--warn-border);}
+  .verdict-low{background:#f1f5f9;color:var(--muted);border:1px solid var(--line);}
+
+  .value-box{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:8px 11px;
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    gap:8px;
+    flex-wrap:wrap;
+  }
+  .value-label{font-size:11.5px;color:var(--muted);font-weight:500;}
+  .value-num{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    font-weight:600;
+    color:var(--good);
+  }
+
+  .prog-summary{
+    margin:0;
+    font-size:13px;
+    color:var(--ink-soft);
+    line-height:1.5;
+  }
+
+  .prog-section-label{
+    font-size:11px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:var(--muted);
+    margin:0 0 5px;
+  }
+  .bullet-list{
+    margin:0;
+    padding-left:16px;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    line-height:1.5;
+    display:flex;
+    flex-direction:column;
+    gap:3px;
+  }
+
+  .tnc-box{
+    background:#fffdf7;
+    border:1px solid #fef3c7;
+    border-radius:8px;
+    padding:9px 11px;
+    font-size:12px;
+    color:#78350f;
+    line-height:1.45;
+  }
+  .tnc-box strong{color:#92400e;}
+
+  .access-row{
+    font-size:12px;
+    color:var(--ink-soft);
+    line-height:1.45;
+  }
+  .access-row strong{color:var(--ink);}
+
+  .prog-links{
+    margin-top:auto;
+    padding-top:10px;
+    border-top:1px solid var(--line);
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .official-link{
+    font-size:12px;
+    font-weight:600;
+    color:var(--good);
+    text-decoration:none;
+  }
+  .official-link:hover{text-decoration:underline;}
+
+  .empty-state{
+    background:var(--paper-card);
+    border:1px dashed var(--line);
+    border-radius:12px;
+    padding:36px 20px;
+    text-align:center;
+    color:var(--ink-soft);
+    font-size:14px;
+  }
+  .hidden{display:none !important;}
+
+  .site-footer{
+    width:100%;
+    text-align:center;
+    padding:32px 20px;
+    font-size:13px;
+    color:var(--muted);
+    border-top:1px solid var(--line);
+    margin-top:44px;
+  }
+  .site-footer .disclaimer{max-width:800px;margin:0 auto 12px;font-style:italic;}
+  .site-footer .feedback a{color:var(--good);text-decoration:none;font-weight:600;}
+  .site-footer .copyright p{margin:8px 0 0;}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <a class="nav-brand" href="./">Vouch<span>Wise</span></a>
+    <div class="nav-links">
+      <a class="nav-link" href="./">Voucher Calculator</a>
+      <a class="nav-link" href="./compare.html">Compare Cards</a>
+      <a class="nav-link" href="./cardCompareDiscover.html">Best by Category</a>
+      <a class="nav-link" href="./wallet.html">Wallet Cheat Sheet</a>
+      <a class="nav-link active" href="./miles.html">Miles &amp; Hotel Programs</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="hero-head">
+    <div>
+      <h1>Miles &amp; Hotel Loyalty Programs</h1>
+      <p class="sub">A 1-stop reference on which travel loyalty programs are worth collecting in India, what points are roughly worth, how to burn them, and key T&amp;C rules.</p>
+    </div>
+    <div class="snapshot-meta">Snapshot: Dec 2026</div>
+  </div>
+
+  <div class="notice-banner">
+    <strong>Note:</strong> This page is a high-level reference and is <strong>not updated frequently</strong>. Transfer partners, point expiry rules, and award pricing change without notice — always verify the latest Terms &amp; Conditions on the official program website before transferring card points.
+  </div>
+
+  <section class="playbook" aria-label="How to burn miles and hotel points">
+    <h2 class="playbook-title">How to Burn Miles &amp; Points (Evergreen Checklist)</h2>
+    <div class="playbook-grid">
+      <div class="playbook-step">
+        <strong>1. Search Award Space First</strong>
+        <span>Create a free loyalty account and confirm award seat or room availability <em>before</em> transferring bank points. Transfers are one-way and irreversible.</span>
+      </div>
+      <div class="playbook-step">
+        <strong>2. Check Cash vs. Points (₹/pt)</strong>
+        <span>Compare the cash fare/room rate against required points + taxes. Avoid burning flexible points below ~₹0.50/pt if better partners exist.</span>
+      </div>
+      <div class="playbook-step">
+        <strong>3. Watch Taxes &amp; Surcharges</strong>
+        <span>Some airlines pass on heavy carrier-imposed surcharges on award tickets, which can erase most of the savings on economy flights.</span>
+      </div>
+      <div class="playbook-step">
+        <strong>4. Mind Expiry &amp; Transfer Caps</strong>
+        <span>Track whether points expire on a hard clock or extend with activity, and check your bank's annual transfer cap before moving large balances.</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="filter-group" id="typeFilters">
+      <button type="button" class="filter-btn active" data-type="all">All Programs</button>
+      <button type="button" class="filter-btn" data-type="hotel">Hotels</button>
+      <button type="button" class="filter-btn" data-type="airline">Airlines</button>
+      <button type="button" class="filter-btn" data-verdict="core">Worth Having (Core)</button>
+      <button type="button" class="filter-btn" data-verdict="niche">Niche / Low Access</button>
+    </div>
+    <input id="programSearch" class="search-input" type="search" placeholder="Filter by program or bank..." aria-label="Filter loyalty programs">
+  </div>
+
+  <div id="programsGrid" class="programs-grid"></div>
+  <div id="emptyState" class="empty-state hidden">No matching loyalty programs found.</div>
+</main>
+
+<footer class="site-footer">
+  <div class="disclaimer">
+    <p><strong>Affiliate Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases. This means that if you click on an Amazon link and make a purchase, I may receive a small commission at no extra cost to you.</p>
+  </div>
+  <div class="feedback">
+    <p>Your feedback helps improve VouchWise. Please send your suggestions or report issues to <a href="mailto:VouchWise.feedback@gmail.com">VouchWise.feedback@gmail.com</a>.</p>
+  </div>
+  <div class="copyright">
+    <p>&copy; 2026 VouchWise. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  const PROGRAMS = [
+    {
+      id: 'all-accor',
+      name: 'ALL — Accor Live Limitless',
+      type: 'hotel',
+      verdictTier: 'core',
+      verdictLabel: 'Core · Fixed Value',
+      valueRange: '~₹1.75 – ₹2.00 / pt',
+      summary: 'Covers brands like Raffles, Fairmont, Sofitel, Pullman, Swissôtel, Novotel, Mercure, and ibis. One of the easiest high-value programs for Indian travelers because points have a fixed euro-pegged redemption value with no award chart guesswork.',
+      howToBurn: [
+        'Log in on ALL.com or the Accor app and select "Use my Reward points" at checkout.',
+        'Points redeem in blocks of 2,000 pts = €40 off your bill (including partial payments + card).',
+        'Can also be used against eligible dining/spa bills charged to your room at participating properties.'
+      ],
+      tncGotchas: 'Points expire after 12 months of no eligible earning/burning activity. Certain partner brands (e.g., IntercityHotel, Steigenberger) have redemption exceptions.',
+      indianAccess: 'HDFC, Axis, HSBC (check your specific card transfer cap & ratio).',
+      links: [
+        { label: 'Official Program', url: 'https://all.accor.com/' },
+        { label: 'Official T&C', url: 'https://all.accor.com/information/legal/terms-and-conditions-of-membership.en.shtml' }
+      ]
+    },
+    {
+      id: 'marriott-bonvoy',
+      name: 'Marriott Bonvoy',
+      type: 'hotel',
+      verdictTier: 'core',
+      verdictLabel: 'Core · Dynamic',
+      valueRange: '~₹0.50 – ₹0.85+ / pt',
+      summary: 'Widest hotel footprint in India and globally. Best used for hotel stays (especially 5-night award bookings) rather than converting points into airline miles.',
+      howToBurn: [
+        'Search on Marriott.com with "Use Points / Awards" checked to compare points vs. cash rate.',
+        'Book 5 consecutive award nights to get the lowest-priced night free (Pay for 4, Stay 5).',
+        'Points-to-Miles conversion exists (3:1, plus 5,000 bonus miles per 60,000 pts) — usually poor value except for top-ups.'
+      ],
+      tncGotchas: 'Dynamic award pricing means peak dates cost more points. Points expire after 24 months of account inactivity.',
+      indianAccess: 'Amex, HDFC, Axis, HSBC.',
+      links: [
+        { label: 'Official Program', url: 'https://www.marriott.com/loyalty.mi' },
+        { label: 'Points-to-Miles Portal', url: 'https://www.marriott.com/loyalty/redeem/travel/points-to-miles.mi' }
+      ]
+    },
+    {
+      id: 'club-itc',
+      name: 'Club ITC (ITC Hotels)',
+      type: 'hotel',
+      verdictTier: 'core',
+      verdictLabel: 'Core · Fixed (India)',
+      valueRange: '₹1.00 / Green Point',
+      summary: 'Straightforward domestic luxury hotel currency where 1 Green Point equals ₹1 on eligible stays and dining across ITC properties in India.',
+      howToBurn: [
+        'Book directly via itchotels.com or settle eligible room/dining bills at checkout using Green Points.',
+        'No complex award charts — value is fixed at ₹1 per Green Point for eligible redemptions.'
+      ],
+      tncGotchas: 'Green Points are usable only within ITC Hotels properties (limited international reach). Check tier-specific validity and excluded taxes/charges in official T&Cs.',
+      indianAccess: 'Axis, HDFC (subject to issuer transfer caps).',
+      links: [
+        { label: 'Official Program', url: 'https://www.itchotels.com/in/en/clubitc' }
+      ]
+    },
+    {
+      id: 'world-of-hyatt',
+      name: 'World of Hyatt',
+      type: 'hotel',
+      verdictTier: 'niche',
+      verdictLabel: 'Low India Card Access',
+      valueRange: '~₹1.20 – ₹1.80+ / pt',
+      summary: 'Globally loved for predictable category-based award charts, but low relevance for most Indian cardholders because almost no Indian credit card transfers to Hyatt.',
+      howToBurn: [
+        'Search on hyatt.com with "Use Points" selected; properties fall into fixed Award Categories.',
+        'Best earned directly from paid Hyatt stays rather than Indian bank transfers.'
+      ],
+      tncGotchas: 'Points expire after 24 months of inactivity. Very limited Indian bank transfer support.',
+      indianAccess: 'Minimal direct Indian credit card partners (primarily earned via stays or international cards).',
+      links: [
+        { label: 'Official Program', url: 'https://world.hyatt.com/' },
+        { label: 'Official T&C', url: 'https://help.hyatt.com/en/hyatt-terms/world-of-hyatt-terms.html' }
+      ]
+    },
+    {
+      id: 'ihg-one-rewards',
+      name: 'IHG One Rewards',
+      type: 'hotel',
+      verdictTier: 'good',
+      verdictLabel: 'Good · Check ₹/pt',
+      valueRange: '~₹0.35 – ₹0.60 / pt',
+      summary: 'Covers InterContinental, Crowne Plaza, Holiday Inn, and Six Senses. Dynamic pricing means value per point is modest unless your card transfers at 1:2.',
+      howToBurn: [
+        'Search on ihg.com with "Reward Nights" selected to compare points vs. cash rates.',
+        'Works best when transferring from cards offering 1:2 ratios or during point-discount promos.'
+      ],
+      tncGotchas: 'Points expire after 12 months of inactivity for Club-tier members (no expiry for Silver Elite and above). Dynamic pricing varies widely by date.',
+      indianAccess: 'HDFC, Axis, HSBC (and indirect from Amex via Virgin Atlantic).',
+      links: [
+        { label: 'Official Program', url: 'https://www.ihg.com/onerewards' },
+        { label: 'Official T&C', url: 'https://www.ihg.com/content/us/en/customer-care/member-tc' }
+      ]
+    },
+    {
+      id: 'hilton-honors',
+      name: 'Hilton Honors',
+      type: 'hotel',
+      verdictTier: 'niche',
+      verdictLabel: 'Niche · Dynamic',
+      valueRange: '~₹0.25 – ₹0.45 / pt',
+      summary: 'Covers Conrad, Hilton, DoubleTree, and Hampton. Award nights require high point counts, so it is mostly useful for top-ups or 5th-night-free elite stays.',
+      howToBurn: [
+        'Search on hilton.com with "Use Points" checked; you can also mix Points & Money.',
+        'Silver Elite and higher members get the 5th night free on standard room reward stays.'
+      ],
+      tncGotchas: 'Points expire after 24 months of no qualifying activity. Dynamic pricing can push peak-date redemptions high.',
+      indianAccess: 'Amex, Axis.',
+      links: [
+        { label: 'Official Program', url: 'https://www.hilton.com/en/hilton-honors/' },
+        { label: 'Official T&C', url: 'https://www.hilton.com/en/hilton-honors/terms/' }
+      ]
+    },
+    {
+      id: 'taj-neupass',
+      name: 'Taj / IHCL — NeuPass (NeuCoins)',
+      type: 'hotel',
+      verdictTier: 'core',
+      verdictLabel: 'Core (India) · Ecosystem',
+      valueRange: '₹1.00 / NeuCoin',
+      summary: 'Fixed-value currency across Taj, SeleQtions, Vivanta, Gateway, and Ginger hotels (plus Tata brands). Strong India footprint, but earned via Tata Neu cards/stays rather than flexible bank transfers.',
+      howToBurn: [
+        'Book via tajhotels.com or Tata Neu and apply NeuCoins at checkout (1 NeuCoin = ₹1).',
+        'Can also be redeemed at hotel restaurants/spas or across partner Tata brands.'
+      ],
+      tncGotchas: 'Not a flexible transfer partner for core HDFC/Amex/Axis points. NeuCoins expire in 1 year (Copper/Silver) or 3 years (Gold/Platinum).',
+      indianAccess: 'Tata Neu HDFC credit cards & direct IHCL stays (not a general bank-points transfer partner).',
+      links: [
+        { label: 'Official Program', url: 'https://www.tajhotels.com/' }
+      ]
+    },
+    {
+      id: 'indigo-bluchip',
+      name: 'IndiGo BluChip',
+      type: 'airline',
+      verdictTier: 'good',
+      verdictLabel: 'Good · Domestic',
+      valueRange: 'Fare-linked (Revenue)',
+      summary: 'IndiGo’s loyalty currency for frequent domestic flyers. Easy to redeem with no blackout dates, though without outsized international business-class upside.',
+      howToBurn: [
+        'Log in on goindigo.in or the IndiGo app and redeem BluChips on eligible IndiGo fares and add-ons.',
+        'No blackout dates (redeemable up to the last available seat); minimum 500 BluChips required and up to 5 nominees allowed.'
+      ],
+      tncGotchas: 'BluChips stay valid as long as you have at least 1 qualifying earn or redemption every 24 months. No cash-out value.',
+      indianAccess: 'Axis Bank (transfer partner), plus IndiGo co-branded cards (HDFC, Kotak).',
+      links: [
+        { label: 'Official Program', url: 'https://www.goindigo.in/' }
+      ]
+    },
+    {
+      id: 'maharaja-club',
+      name: 'Air India Maharaja Club',
+      type: 'airline',
+      verdictTier: 'good',
+      verdictLabel: 'Good · Domestic & Star Alliance',
+      valueRange: '~₹0.40 – ₹1.00+ / pt',
+      summary: 'Air India’s unified loyalty program (post-Vistara merger). Useful for domestic redemptions and Star Alliance international routes.',
+      howToBurn: [
+        'Search "Book with Points" on airindia.com for Air India flights or Star Alliance partner award seats.',
+        'Also usable for cabin upgrades on eligible paid fares and family pooling.'
+      ],
+      tncGotchas: 'Points remain active when you fly Air India / Air India Express within a 24-month window; check official T&Cs for partner-only activity rules and award change fees.',
+      indianAccess: 'Axis, Amex, HDFC, HSBC, plus Air India co-branded cards.',
+      links: [
+        { label: 'Official Program', url: 'https://www.airindia.com/in/en/maharaja-club.html' }
+      ]
+    },
+    {
+      id: 'krisflyer',
+      name: 'Singapore Airlines KrisFlyer',
+      type: 'airline',
+      verdictTier: 'core',
+      verdictLabel: 'Core · Sweet-Spot Airline',
+      valueRange: '~₹0.80 – ₹1.80+ / mile',
+      summary: 'Benchmark international airline program for Indians — strong availability on Singapore Airlines, Star Alliance partners, and monthly "Spontaneous Escapes" discounts.',
+      howToBurn: [
+        'Log in at singaporeair.com and toggle "Redeem flights" to view Saver vs. Advantage award pricing.',
+        'Target "Saver" awards or monthly Spontaneous Escapes (30% off select routes) for best value.'
+      ],
+      tncGotchas: 'Strict 36-month hard expiry on miles from the month earned — earning or spending does NOT reset the clock (one-time extension costs a fee).',
+      indianAccess: 'Axis, HDFC, Amex, HSBC.',
+      links: [
+        { label: 'Official Program', url: 'https://www.singaporeair.com/en_UK/ppsclub-krisflyer/' },
+        { label: 'Official T&C', url: 'https://www.singaporeair.com/en_UK/ppsclub-krisflyer/terms-and-conditions/' }
+      ]
+    },
+    {
+      id: 'avios',
+      name: 'Avios (Qatar Privilege Club & BA Club)',
+      type: 'airline',
+      verdictTier: 'core',
+      verdictLabel: 'Core · Oneworld',
+      valueRange: '~₹0.70 – ₹1.50+ / Avios',
+      summary: 'Shared currency across Qatar Airways, British Airways, Finnair, and Iberia. Very versatile for Europe, Middle East, and Oneworld business class.',
+      howToBurn: [
+        'Link your BA and Qatar accounts to move Avios 1:1 instantly between them.',
+        'Search award space on qatarairways.com or ba.com; Qatar often has lower surcharges than BA on long-haul routes.'
+      ],
+      tncGotchas: 'BA award flights (especially ex-London/Europe) carry high carrier-imposed surcharges. Avios expire after 36 months of zero account activity.',
+      indianAccess: 'Amex, HDFC, Axis, HSBC.',
+      links: [
+        { label: 'Qatar Privilege Club', url: 'https://www.qatarairways.com/en/Privilege-Club.html' },
+        { label: 'British Airways Club', url: 'https://www.britishairways.com/content/the-british-airways-club' }
+      ]
+    },
+    {
+      id: 'flying-blue',
+      name: 'Air France–KLM Flying Blue',
+      type: 'airline',
+      verdictTier: 'good',
+      verdictLabel: 'Good · Europe / SkyTeam',
+      valueRange: '~₹0.70 – ₹1.40+ / mile',
+      summary: 'Useful for India–Europe flights and monthly Promo Rewards (25%–50% off award pricing on rotating routes).',
+      howToBurn: [
+        'Create a Flying Blue account and search "Book with Miles" on airfrance.in or klm.com.',
+        'Check monthly Promo Rewards on the 1st of each month before transferring points.'
+      ],
+      tncGotchas: 'Dynamic award pricing and moderate carrier surcharges. Miles expire after 24 months without qualifying flight/partner activity.',
+      indianAccess: 'Axis, HDFC, HSBC.',
+      links: [
+        { label: 'Official Program', url: 'https://www.flyingblue.com/' }
+      ]
+    },
+    {
+      id: 'virgin-atlantic',
+      name: 'Virgin Atlantic Flying Club',
+      type: 'airline',
+      verdictTier: 'niche',
+      verdictLabel: 'Niche · No Expiry',
+      valueRange: '~₹0.80 – ₹1.50+ / pt',
+      summary: 'Niche sweet-spot program with non-expiring Virgin Points. Best for specific partner redemptions (SkyTeam, ANA) rather than everyday India flights.',
+      howToBurn: [
+        'Search "Book with Points" on virginatlantic.com for Virgin, Air France/KLM, or Delta routes.',
+        'Some partner awards (like ANA) require calling Virgin Atlantic after finding partner space.'
+      ],
+      tncGotchas: 'Virgin Points never expire (no inactivity clock), though Tier Points reset annually. Virgin-operated flights to/from London carry high surcharges.',
+      indianAccess: 'Amex, Axis.',
+      links: [
+        { label: 'Official Program', url: 'https://flywith.virginatlantic.com/' },
+        { label: 'Flying Club T&C', url: 'https://flywith.virginatlantic.com/gb/en/flying-club/terms-and-conditions.html' }
+      ]
+    }
+  ];
+
+  const grid = document.getElementById('programsGrid');
+  const emptyState = document.getElementById('emptyState');
+  const searchInput = document.getElementById('programSearch');
+  const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+
+  let activeFilter = { mode: 'type', value: 'all' };
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function getVerdictClass(tier) {
+    if (tier === 'core') return 'verdict-core';
+    if (tier === 'good') return 'verdict-good';
+    return tier === 'niche' ? 'verdict-niche' : 'verdict-low';
+  }
+
+  function render() {
+    const q = searchInput.value.trim().toLowerCase();
+    const filtered = PROGRAMS.filter(p => {
+      if (activeFilter.mode === 'type' && activeFilter.value !== 'all' && p.type !== activeFilter.value) {
+        return false;
+      }
+      if (activeFilter.mode === 'verdict') {
+        if (activeFilter.value === 'core' && p.verdictTier !== 'core') return false;
+        if (activeFilter.value === 'niche' && p.verdictTier !== 'niche') return false;
+      }
+      if (!q) return true;
+      const haystack = [p.name, p.summary, p.indianAccess, p.tncGotchas, p.type].join(' ').toLowerCase();
+      return haystack.includes(q);
+    });
+
+    if (!filtered.length) {
+      grid.innerHTML = '';
+      emptyState.classList.remove('hidden');
+      return;
+    }
+
+    emptyState.classList.add('hidden');
+    grid.innerHTML = filtered.map(p => {
+      const typeClass = p.type === 'hotel' ? 'type-hotel' : 'type-airline';
+      const typeLabel = p.type === 'hotel' ? 'Hotel' : 'Airline';
+      const verdictClass = getVerdictClass(p.verdictTier);
+      const burnItems = p.howToBurn.map(item => `<li>${escapeHtml(item)}</li>`).join('');
+      const linksHtml = p.links.map(l =>
+        `<a class="official-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)} ↗</a>`
+      ).join('');
+
+      return `
+        <article class="prog-card">
+          <div class="prog-head">
+            <div>
+              <h2 class="prog-name">${escapeHtml(p.name)}</h2>
+              <div class="prog-meta">
+                <span class="type-pill ${typeClass}">${typeLabel}</span>
+              </div>
+            </div>
+            <span class="verdict-pill ${verdictClass}">${escapeHtml(p.verdictLabel)}</span>
+          </div>
+
+          <div class="value-box">
+            <span class="value-label">Typical redemption value</span>
+            <span class="value-num">${escapeHtml(p.valueRange)}</span>
+          </div>
+
+          <p class="prog-summary">${escapeHtml(p.summary)}</p>
+
+          <div>
+            <div class="prog-section-label">How to Burn</div>
+            <ul class="bullet-list">${burnItems}</ul>
+          </div>
+
+          <div class="tnc-box">
+            <strong>Key T&amp;C Gotchas:</strong> ${escapeHtml(p.tncGotchas)}
+          </div>
+
+          <div class="access-row">
+            <strong>Indian Card Access:</strong> ${escapeHtml(p.indianAccess)}
+          </div>
+
+          <div class="prog-links">${linksHtml}</div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      if (btn.dataset.type) {
+        activeFilter = { mode: 'type', value: btn.dataset.type };
+      } else if (btn.dataset.verdict) {
+        activeFilter = { mode: 'verdict', value: btn.dataset.verdict };
+      }
+      render();
+    });
+  });
+
+  searchInput.addEventListener('input', render);
+  render();
+})();
+</script>
+</body>
+</html>

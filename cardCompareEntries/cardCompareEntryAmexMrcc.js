@@ -13,7 +13,7 @@ export const cardProfile = {
   "network": "Amex",
   "network_tier": "amex",
   "eligibility_notes": "Salaried/self-employed ≥₹6L/year; serviceable cities only.",
-  "tags": ["lifestyle", "shopping"],
+  "tags": ["lifestyle", "shopping", "airmiles"],
   "joining_fee": 1000,
   "annual_fee": 4500,
   "fees_gst_inclusive": false,

@@ -13,7 +13,7 @@ export const cardProfile = {
   "network": "Diners",
   "network_tier": null,
   "eligibility_notes": "Salaried ≥₹2.5L/month or self-employed ≥₹30L ITR.",
-  "tags": ["travel", "lounge-access", "dining", "lifestyle"],
+  "tags": ["travel", "airmiles", "lounge-access", "dining", "lifestyle"],
   "joining_fee": 10000,
   "annual_fee": 10000,
   "fees_gst_inclusive": false,

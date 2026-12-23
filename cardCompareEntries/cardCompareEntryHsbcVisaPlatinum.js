@@ -13,6 +13,7 @@ export const cardProfile = {
   "eligibility_notes": "Age 18–65 (salaried) or 25–65 (self-employed). Income: ₹6L/year salaried or ₹12L/year self-employed. Available to residents in 20 serviceable Indian cities.",
   "tags": [
     "travel",
+    "airmiles",
     "fuel",
     "dining",
     "shopping"

@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-22T17:47:13.917Z
+// Generated: 2026-12-23T15:41:49.777Z
 
 export const cardProfiles = [
   {
@@ -17,7 +17,8 @@ export const cardProfiles = [
     "eligibility_notes": "Salaried/self-employed ≥₹6L/year; serviceable cities only.",
     "tags": [
       "lifestyle",
-      "shopping"
+      "shopping",
+      "airmiles"
     ],
     "joining_fee": 1000,
     "annual_fee": 4500,
@@ -59,6 +60,7 @@ export const cardProfiles = [
     "eligibility_notes": "Salaried/self-employed ≥₹6L/year; serviceable cities only.",
     "tags": [
       "travel",
+      "airmiles",
       "lounge-access",
       "milestone"
     ],
@@ -564,6 +566,7 @@ export const cardProfiles = [
     "eligibility_notes": "Salaried ≥₹2.5L/month or self-employed ≥₹30L ITR.",
     "tags": [
       "travel",
+      "airmiles",
       "lounge-access",
       "dining",
       "lifestyle"
@@ -626,6 +629,7 @@ export const cardProfiles = [
     "eligibility_notes": "By Invite Only — no published income or spend threshold; typically extended to high-value existing HDFC Bank customers.",
     "tags": [
       "travel",
+      "airmiles",
       "lounge-access",
       "lifestyle",
       "forex",
@@ -691,6 +695,7 @@ export const cardProfiles = [
     "eligibility_notes": "No published income threshold on the official product page; typically requires higher salaried/ITR income than entry-tier HDFC cards.",
     "tags": [
       "travel",
+      "airmiles",
       "lounge-access",
       "lifestyle"
     ],
@@ -982,6 +987,7 @@ export const cardProfiles = [
     "eligibility_notes": "Requires an HSBC Premier banking relationship: ₹50L+ average quarterly balance, OR ₹3L+/month salary credit, OR a ₹1.15Cr+ mortgage with HSBC.",
     "tags": [
       "travel",
+      "airmiles",
       "lounge-access",
       "forex"
     ],
@@ -1078,6 +1084,7 @@ export const cardProfiles = [
     "eligibility_notes": "Age 18–65 (salaried) or 25–65 (self-employed). Income: ₹6L/year salaried or ₹12L/year self-employed. Available to residents in 20 serviceable Indian cities.",
     "tags": [
       "travel",
+      "airmiles",
       "fuel",
       "dining",
       "shopping"

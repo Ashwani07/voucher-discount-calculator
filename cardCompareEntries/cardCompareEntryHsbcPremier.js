@@ -13,6 +13,7 @@ export const cardProfile = {
   "eligibility_notes": "Requires an HSBC Premier banking relationship: ₹50L+ average quarterly balance, OR ₹3L+/month salary credit, OR a ₹1.15Cr+ mortgage with HSBC.",
   "tags": [
     "travel",
+    "airmiles",
     "lounge-access",
     "forex"
   ],

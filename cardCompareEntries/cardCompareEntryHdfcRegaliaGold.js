@@ -13,6 +13,7 @@ export const cardProfile = {
   "eligibility_notes": "No published income threshold on the official product page; typically requires higher salaried/ITR income than entry-tier HDFC cards.",
   "tags": [
     "travel",
+    "airmiles",
     "lounge-access",
     "lifestyle"
   ],

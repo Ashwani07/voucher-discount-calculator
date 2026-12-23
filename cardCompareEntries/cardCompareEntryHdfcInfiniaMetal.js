@@ -13,6 +13,7 @@ export const cardProfile = {
   "eligibility_notes": "By Invite Only — no published income or spend threshold; typically extended to high-value existing HDFC Bank customers.",
   "tags": [
     "travel",
+    "airmiles",
     "lounge-access",
     "lifestyle",
     "forex",

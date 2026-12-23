@@ -194,6 +194,12 @@ function renderCard(card) {
 
   const tagsHtml = (card.tags || []).slice(0, 4).map(t => `<span class="pill">${escapeHtml(t)}</span>`).join('');
   const heroSummary = buildHeroSummary(card, baseStat, feeStat);
+  const hasMilesTransfer = (card.tags || []).includes('airmiles')
+    || Boolean(card.point_value_options && Object.keys(card.point_value_options).some(k => k.includes('airmiles')));
+  const milesHref = isStaticServer ? './miles.html' : '/miles.html';
+  const milesLineHtml = hasMilesTransfer
+    ? `<p class="hero-summary" style="margin-top:8px;">Points transfer to airline &amp; hotel partners — <a href="${milesHref}" style="color:var(--good,#059669);font-weight:600;text-decoration:none;">see program guide &amp; burn rules &rarr;</a></p>`
+    : '';
 
   // Section 2: Where It Shines
   const rates = Array.isArray(card.category_rates) ? card.category_rates : [];
@@ -269,6 +275,7 @@ function renderCard(card) {
           </div>
           <h1 class="hero-title">${escapeHtml(card.name)}</h1>
           ${heroSummary ? `<p class="hero-summary">${formatKeyText(heroSummary)}</p>` : ''}
+          ${milesLineHtml}
         </div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="${escapeHtml(compareHref)}">Compare with another card &rarr;</a>
