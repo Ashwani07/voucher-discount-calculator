@@ -9,6 +9,7 @@
 //   6. References (verified official links + last_verified)
 
 import { allCardProfiles, getExclusionsForCard, getOffersForCard } from './cardCompareData.js';
+import { getCardApplyMeta } from './affiliateConfig.js';
 
 const CATEGORY_LABELS = {
   general: 'General / Retail',
@@ -183,10 +184,19 @@ function renderCard(card) {
   const forexSub = card.forex_markup_percent === 0 ? 'Zero forex markup' : (card.forex_markup_percent ? '+ GST on foreign spend' : '');
 
   const isStaticServer = window.location.port === '8000' || window.location.pathname.endsWith('.html');
+  const applyMeta = getCardApplyMeta(card.id, 'card_page', card.source_url);
+  const isClosed = applyMeta.status === 'closed' || applyMeta.status === 'invite_only';
   const mappedApplyUrl = routes[`/out/apply-${card.slug}`];
-  const applyRoute = mappedApplyUrl
-    ? (isStaticServer ? mappedApplyUrl : `/out/apply-${card.slug}`)
-    : (card.source_url || '#');
+  const applyRoute = isClosed
+    ? '#'
+    : (mappedApplyUrl
+      ? (isStaticServer ? mappedApplyUrl : `/out/apply-${card.slug}`)
+      : (applyMeta.url || card.source_url || '#'));
+  const applyActionHtml = isClosed
+    ? `<span class="btn btn-disabled">${escapeHtml(applyMeta.ctaLabel)}</span>`
+    : (applyRoute !== '#'
+      ? `<a class="btn btn-secondary" href="${escapeHtml(applyRoute)}" target="_blank" rel="noopener noreferrer">Official Page / Apply &#8599;</a>`
+      : '');
   const comparePartner = allCardProfiles.find(c => c.id !== card.id && c.card_type !== 'debit');
   const compareHref = isStaticServer
     ? '/compare.html'
@@ -279,7 +289,7 @@ function renderCard(card) {
         </div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="${escapeHtml(compareHref)}">Compare with another card &rarr;</a>
-          ${applyRoute !== '#' ? `<a class="btn btn-secondary" href="${escapeHtml(applyRoute)}" target="_blank" rel="noopener noreferrer">Official Page / Apply &#8599;</a>` : ''}
+          ${applyActionHtml}
         </div>
       </div>
 

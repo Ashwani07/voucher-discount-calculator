@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-23T15:41:49.777Z
+// Generated: 2026-12-23T16:29:50.052Z
 
 export const cardProfiles = [
   {
@@ -14,7 +14,7 @@ export const cardProfiles = [
     "card_type": "credit",
     "network": "Amex",
     "network_tier": "amex",
-    "eligibility_notes": "Salaried/self-employed ≥₹6L/year; serviceable cities only.",
+    "eligibility_notes": "New applications currently paused by American Express India. Historical criteria: salaried/self-employed ≥₹6L/year in serviceable cities.",
     "tags": [
       "lifestyle",
       "shopping",
@@ -57,7 +57,7 @@ export const cardProfiles = [
     "card_type": "credit",
     "network": "Amex",
     "network_tier": "amex",
-    "eligibility_notes": "Salaried/self-employed ≥₹6L/year; serviceable cities only.",
+    "eligibility_notes": "New applications currently paused by American Express India. Historical criteria: salaried/self-employed ≥₹6L/year in serviceable cities.",
     "tags": [
       "travel",
       "airmiles",

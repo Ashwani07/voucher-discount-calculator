@@ -35,18 +35,18 @@ export function resolveAffiliateCardId(rawId) {
  */
 export const CARD_AFFILIATES = {
   amex_platinum_travel: {
-    status: 'active',
-    kind: 'referral',
-    url: '/out/apply-amex-platinum-reserve',
-    ctaLabel: 'Apply via Referral',
-    eligibilityHint: 'Salaried/self-employed ≥₹6L/yr'
+    status: 'closed',
+    kind: 'direct',
+    url: null,
+    ctaLabel: 'Applications Paused',
+    eligibilityHint: 'New applications currently paused by Amex India'
   },
   amex_mrcc: {
-    status: 'active',
-    kind: 'referral',
-    url: '/out/apply-amex-platinum-reserve',
-    ctaLabel: 'Apply via Referral',
-    eligibilityHint: 'Salaried/self-employed ≥₹6L/yr'
+    status: 'closed',
+    kind: 'direct',
+    url: null,
+    ctaLabel: 'Applications Paused',
+    eligibilityHint: 'New applications currently paused by Amex India'
   },
   axis_horizon: {
     status: 'active',

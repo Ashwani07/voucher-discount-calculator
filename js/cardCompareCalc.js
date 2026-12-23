@@ -59,7 +59,8 @@ function resolveBaseRate(cardProfile, variantNetwork) {
  * spendByCategory: { general: 500000, fuel: 20000, rent: 0, ... }
  * 'general' (or any key with no matching exclusion row) earns at the base rate.
  */
-export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCategory, variantNetwork) {
+export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCategory, variantNetwork, options = {}) {
+  const gstMult = options.includeGst ? 1.18 : 1;
   const baseRate = resolveBaseRate(cardProfile, variantNetwork);
   const pointValue = cardProfile.base_point_value_inr;
 
@@ -90,7 +91,7 @@ export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCate
         const feeBase = exclusion.extra_fee_cap_inr
           ? Math.min(amount * (exclusion.extra_fee_percent / 100), exclusion.extra_fee_cap_inr)
           : amount * (exclusion.extra_fee_percent / 100);
-        result.extraFees += feeBase;
+        result.extraFees += Math.round(feeBase * gstMult * 100) / 100;
       }
     }
 
@@ -100,7 +101,7 @@ export function calculateRewardValue(cardProfile, exclusionsForCard, spendByCate
       typeof cardProfile.forex_markup_percent === 'number' &&
       cardProfile.forex_markup_percent > 0
     ) {
-      result.extraFees += Math.round(amount * (cardProfile.forex_markup_percent / 100) * 100) / 100;
+      result.extraFees += Math.round(amount * (cardProfile.forex_markup_percent / 100) * gstMult * 100) / 100;
     }
 
     if (!canComputeRewards) {
@@ -205,7 +206,7 @@ export function calculateOfferValue(offersForCard, annualSpend, year, options = 
 export function calculateNetValue(cardProfile, exclusionsForCard, offersForCard, spendByCategory, year, variantNetwork, options = {}) {
   const annualSpend = Object.values(spendByCategory).reduce((a, b) => a + (b || 0), 0);
 
-  const rewards = calculateRewardValue(cardProfile, exclusionsForCard, spendByCategory, variantNetwork);
+  const rewards = calculateRewardValue(cardProfile, exclusionsForCard, spendByCategory, variantNetwork, options);
   const fees = calculateFees(cardProfile, annualSpend, year, options);
   const offerResult = calculateOfferValue(offersForCard, annualSpend, year, options);
 

@@ -4,7 +4,8 @@
 
 import assert from 'node:assert/strict';
 import { cardProfiles, debitCardProfiles, getExclusionsForCard } from '../js/cardCompareData.js';
-import { calculateFees, calculateOfferValue, calculateRewardValue } from '../js/cardCompareCalc.js';
+import { calculateFees, calculateNetValue, calculateOfferValue, calculateRewardValue } from '../js/cardCompareCalc.js';
+import { getCardApplyMeta } from '../js/affiliateConfig.js';
 import { buildWalletCheatSheet, formatCheatSheetText, resolveProfileId } from '../js/walletCheatSheetCalc.js';
 
 // 1. Debit cards must never leak into credit cardProfiles
@@ -22,23 +23,33 @@ const atlas = cardProfiles.find(c => c.id === 'axis_atlas');
 assert.equal(calculateFees(atlas, 0, 2).annualFee, 5000);
 assert.equal(calculateFees(atlas, 0, 2, { includeGst: true }).annualFee, 5900);
 
-// 4. Forex markup must be deducted on international_spend when known (including Infinia 2%)
+// 4. Forex markup & surcharge fees: pre-GST vs 18% GST
 const regalia = cardProfiles.find(c => c.id === 'hdfc_regalia_gold');
-const regaliaIntl = calculateRewardValue(regalia, getExclusionsForCard('hdfc_regalia_gold'), { international_spend: 100000 });
-assert.equal(regaliaIntl.extraFees, 2000);
+const regaliaIntlPreGst = calculateRewardValue(regalia, getExclusionsForCard('hdfc_regalia_gold'), { international_spend: 100000 });
+assert.equal(regaliaIntlPreGst.extraFees, 2000);
+const regaliaIntlWithGst = calculateRewardValue(regalia, getExclusionsForCard('hdfc_regalia_gold'), { international_spend: 100000 }, null, { includeGst: true });
+assert.equal(regaliaIntlWithGst.extraFees, 2360);
 
 const infinia = cardProfiles.find(c => c.id === 'hdfc_infinia_metal');
 assert.equal(infinia.forex_markup_percent, 2.0);
-const infiniaIntl = calculateRewardValue(infinia, getExclusionsForCard('hdfc_infinia_metal'), { international_spend: 100000 });
+const infiniaIntl = calculateRewardValue(infinia, getExclusionsForCard('hdfc_infinia_metal'), { international_spend: 100000 }, null, { includeGst: true });
 assert.equal(infiniaIntl.hasUnknownPointValue, false);
-assert.equal(infiniaIntl.extraFees, 2000);
+assert.equal(infiniaIntl.extraFees, 2360);
 
-const atlasIntl = calculateRewardValue(atlas, getExclusionsForCard('axis_atlas'), { international_spend: 100000 });
-assert.equal(atlasIntl.extraFees, 3500);
+const atlasIntlPreGst = calculateRewardValue(atlas, getExclusionsForCard('axis_atlas'), { international_spend: 100000 });
+assert.equal(atlasIntlPreGst.extraFees, 3500);
+const atlasIntlWithGst = calculateNetValue(atlas, getExclusionsForCard('axis_atlas'), [], { international_spend: 100000 }, 2, null, { includeGst: true });
+assert.equal(atlasIntlWithGst.extraCategoryFees, 4130);
 
 const ixigo = cardProfiles.find(c => c.id === 'au_ixigo');
-const ixigoIntl = calculateRewardValue(ixigo, getExclusionsForCard('au_ixigo'), { international_spend: 100000 });
+const ixigoIntl = calculateRewardValue(ixigo, getExclusionsForCard('au_ixigo'), { international_spend: 100000 }, null, { includeGst: true });
 assert.equal(ixigoIntl.extraFees, 0);
+
+// 4b. Amex MRCC and Platinum Travel are paused/closed (must not route to Platinum Reserve referral)
+assert.equal(getCardApplyMeta('amex_mrcc').status, 'closed');
+assert.equal(getCardApplyMeta('amex_mrcc').url, null);
+assert.equal(getCardApplyMeta('amex_platinum_travel').status, 'closed');
+assert.equal(getCardApplyMeta('amex_platinum_travel').url, null);
 
 // 5. Stale debit IDs must NOT pollute unmatchedCreditCards or totalSelected
 const sheet = buildWalletCheatSheet(

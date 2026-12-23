@@ -12,7 +12,7 @@ export const cardProfile = {
   "card_type": "credit",
   "network": "Amex",
   "network_tier": "amex",
-  "eligibility_notes": "Salaried/self-employed ≥₹6L/year; serviceable cities only.",
+  "eligibility_notes": "New applications currently paused by American Express India. Historical criteria: salaried/self-employed ≥₹6L/year in serviceable cities.",
   "tags": ["lifestyle", "shopping", "airmiles"],
   "joining_fee": 1000,
   "annual_fee": 4500,

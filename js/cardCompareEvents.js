@@ -283,7 +283,7 @@ function renderLedgerCell(cardId, variant, isWinnerY2) {
       ${renderRewardFormula(card, y1)}
       <div class="ledger-line"><span>Welcome / milestone offers (Yr 1)</span><span>${fmt(y1.offerValue)}</span></div>
       <div class="ledger-line"><span>Annual fee${gstNote} (Yr 1 / Yr 2+)</span><span class="neg">-${fmt(y1.fees.totalFees).slice(1)} / -${fmt(y2.fees.totalFees).slice(1)}</span></div>
-      ${y1.extraCategoryFees > 0 ? `<div class="ledger-line"><span>Category convenience fees</span><span class="neg">-${fmt(y1.extraCategoryFees).slice(1)}</span></div>` : ''}
+      ${y1.extraCategoryFees > 0 ? `<div class="ledger-line"><span>Category convenience &amp; forex fees${gstNote}</span><span class="neg">-${fmt(y1.extraCategoryFees).slice(1)}</span></div>` : ''}
       <div class="ledger-line total"><span>Net, Year 1</span><span class="${y1.dataInsufficient ? '' : (y1.netValue >= 0 ? 'pos' : 'neg')}">${y1.dataInsufficient ? 'n/a (unverified base)' : fmt(y1.netValue)}</span></div>
       <div class="ledger-line total"><span>Net, Year 2+</span><span class="${y2.dataInsufficient ? '' : (y2.netValue >= 0 ? 'pos' : 'neg')}">${y2.dataInsufficient ? 'n/a (unverified base)' : `${fmt(y2.netValue)}${returnPctY2}`}</span></div>
       ${appliedOffersList}
