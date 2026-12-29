@@ -340,4 +340,20 @@ export function initEvents() {
     });
   }
 
+  // Popular brand shortcut pills above Search Brand
+  const popularBrandsBar = document.getElementById('popularBrandsBar');
+  if (popularBrandsBar) {
+    const baseCls = 'px-3 py-1 bg-slate-50 hover:bg-emerald-50 text-slate-700 hover:text-emerald-700 border border-slate-200 hover:border-emerald-200 rounded-full text-xs font-medium whitespace-nowrap shrink-0 transition-colors';
+    const activeCls = 'px-3 py-1 bg-emerald-600 text-white border border-emerald-600 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 transition-colors';
+    popularBrandsBar.addEventListener('click', event => {
+      const btn = event.target.closest('[data-quick-brand-id]');
+      if (!btn) return;
+      const brandId = btn.getAttribute('data-quick-brand-id');
+      popularBrandsBar.querySelectorAll('[data-quick-brand-id]').forEach(b => {
+        b.className = b === btn ? activeCls : baseCls;
+      });
+      selectBrand(brandId);
+    });
+  }
+
 }
