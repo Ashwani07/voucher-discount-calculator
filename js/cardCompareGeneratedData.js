@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-29T14:48:45.446Z
+// Generated: 2026-12-29T15:24:12.905Z
 
 export const cardProfiles = [
   {
@@ -272,7 +272,7 @@ export const cardProfiles = [
     "rewards_mitc_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
     "fees_and_charges_page_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
     "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-29",
     "notes": "Base earn: 2 EDGE Miles (EM) per ₹100 on eligible retail spends. Travel earn: 5 EM per ₹100 on Axis Travel EDGE portal and direct airline websites/counters (note: unlike Atlas, hotel-direct bookings outside Travel EDGE may earn base 2 EM/₹100 — verify MCC). Miles transfer: 1:1 to most of Axis's 27 partners (2:1 on select exceptions like British Airways, Finnair, Vietnam Airlines); annual caps of 1,00,000 EM (Group A) and 4,00,000 EM (Group B) — higher Group A cap than Atlas's 30,000 EM. No spend-based milestones (unlike Atlas's ₹3L/₹7.5L/₹15L milestones). Forex markup: 3.5% + GST. Lounge access: up to 8 domestic/quarter (Visa) or 6/quarter (Mastercard), gated on ₹50,000 spend in the preceding 3 calendar months; plus 8 international Priority Pass visits/year."
   },
   {
@@ -551,8 +551,8 @@ export const cardProfiles = [
       }
     ],
     "source_url": "https://www.federal.bank.in/scapia",
-    "last_verified": "2026-08-14",
-    "notes": "Base rate CONFIRMED via official Federal Bank Cardholder Agreement: 10% Scapia Coins on Visa (min ₹20/txn), 5% on RuPay/UPI (min ₹500/txn), 20% on app travel bookings (variant-agnostic) — all under the same 5-coins=₹1 conversion, so real values are 2%, 1%, and 4% respectively. RuPay's \"5%\" ambiguity from earlier is now resolved: it IS coin-count, same as Visa. Coin value can change with 1 month notice per the Agreement — not permanently fixed. Per the Cardholder Agreement, spend on each variant tracks separately toward the ₹20,000 lounge threshold too — a cardholder with both variants can't combine Visa + RuPay spend to unlock lounge access faster; see the lounge offer entry."
+    "last_verified": "2026-12-29",
+    "notes": "Base rate CONFIRMED via official Federal Bank Cardholder Agreement (re-verified 2026-12-29 on federal.bank.in/scapia): 10% Scapia Coins on Visa (min ₹20/txn), 5% on RuPay/UPI (min ₹500/txn), 20% on app travel bookings (variant-agnostic) — all under the same 5-coins=₹1 conversion, so real values are 2%, 1%, and 4% respectively. RuPay's \"5%\" ambiguity from earlier is now resolved: it IS coin-count, same as Visa. Coin value can change with 1 month notice per the Agreement — not permanently fixed. Lounge gate (re-verified 2026-12-29): ₹20,000 in the preceding billing cycle; federal.bank.in live product page now states combined across Visa and RuPay cards, while Cardholder Agreement v13 previously tracked per-variant separately — verify against the latest agreement version if holding both variants."
   },
   {
     "id": "hdfc_dbm",

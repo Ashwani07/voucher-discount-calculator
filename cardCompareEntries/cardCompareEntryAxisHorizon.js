@@ -36,7 +36,7 @@ export const cardProfile = {
   "rewards_mitc_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
   "fees_and_charges_page_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
   "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-horizon-credit-card",
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-29",
   "notes": "Base earn: 2 EDGE Miles (EM) per ₹100 on eligible retail spends. Travel earn: 5 EM per ₹100 on Axis Travel EDGE portal and direct airline websites/counters (note: unlike Atlas, hotel-direct bookings outside Travel EDGE may earn base 2 EM/₹100 — verify MCC). Miles transfer: 1:1 to most of Axis's 27 partners (2:1 on select exceptions like British Airways, Finnair, Vietnam Airlines); annual caps of 1,00,000 EM (Group A) and 4,00,000 EM (Group B) — higher Group A cap than Atlas's 30,000 EM. No spend-based milestones (unlike Atlas's ₹3L/₹7.5L/₹15L milestones). Forex markup: 3.5% + GST. Lounge access: up to 8 domestic/quarter (Visa) or 6/quarter (Mastercard), gated on ₹50,000 spend in the preceding 3 calendar months; plus 8 international Priority Pass visits/year.",
 };
 
