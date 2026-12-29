@@ -28,13 +28,13 @@ export const cardProfile = {
     "international": { "visits": 99, "period": "year", "spend_gate_inr": 0, "gate_period": null, "note": "Unlimited international airport lounge access" }
   },
   "category_rates": [
-    { "category": "flights_hotels", "rate_percent": 16.65, "label": "Flights / Hotels / SmartBuy", "cap_note": "5X flights (16.65%) to 10X hotels (33.3%) via SmartBuy (10,000 pts/month cap)" },
+    { "category": "flights_hotels", "rate_percent": 16.65, "label": "Flights / Hotels / SmartBuy", "cap_note": "5X flights (16.65%) to 10X hotels (33.3%) via SmartBuy (bonus caps: 10,000 RP/mo, 10,000 RP/day, 3,000 RP/mo voucher sub-cap; max ₹75K/mo on 5X flights)" },
     { "category": "offline_general", "rate_percent": 3.33, "label": "Offline Shopping / General", "cap_note": "5 RP / ₹150 (3.33% at ₹1/RP on SmartBuy travel/airmiles)" },
     { "category": "international_forex", "rate_percent": 3.33, "label": "International / Forex", "cap_note": "2% forex markup vs 3.33% base earn" }
   ],
   "source_url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition",
-  "last_verified": "2026-12-14",
-  "notes": "Flagship Diners Club card: 3.33% base rate, unlimited domestic/international lounges, 2% forex markup, and 10,000 bonus RP on ₹4L quarterly spend."
+  "last_verified": "2026-12-29",
+  "notes": "Flagship Diners Club card: 3.33% base rate (5 RP/₹150), unlimited domestic/international lounges, 2% forex markup, and 10,000 bonus RP on ₹4L quarterly spend. SMARTBUY ACCELERATED BONUS CAPS (verified 2026-12-29 via hdfc.bank.in): 10,000 RP/calendar month overall, 10,000 RP/day daily cap, 3,000 RP/month brand-voucher sub-cap (GyFTR/Woohoo). For 5X flights (4X bonus = 20 RP/₹150), max bonus-eligible flight spend is ₹75,000/month (or day)."
 };
 
 export const exclusions = [

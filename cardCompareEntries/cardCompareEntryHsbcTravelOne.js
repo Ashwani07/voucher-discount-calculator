@@ -29,7 +29,8 @@ export const cardProfile = {
   "base_point_value_inr": 1,
   "base_is_estimate": 0,
   "redemption_value_by_category_inr": {
-    "airmiles_1_to_1": 1.0
+    "airmiles_1_to_1": 1.0,
+    "accor_all_1_to_1_est": 1.8
   },
   "redemption_browse_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
   "card_type": "credit",
@@ -41,15 +42,15 @@ export const cardProfile = {
     "international": { "visits": 4, "period": "year", "note": "4 complimentary international airport lounge visits/year" }
   },
   "category_rates": [
-    { "category": "flights_hotels", "rate_percent": 4.0, "label": "Flights / Travel Aggregators", "cap_note": "4 RP / ₹100 (4% at 1:1 airmiles/hotel conversion)" },
+    { "category": "flights_hotels", "rate_percent": 4.0, "label": "Flights / Travel Aggregators", "cap_note": "4 RP / ₹100 (4% at 1:1 airmiles; higher via 1:1 Accor ALL)" },
     { "category": "international_forex", "rate_percent": 4.0, "label": "International / Forex", "cap_note": "4 RP / ₹100 (4% earn vs 3.5% + GST forex markup)" }
   ],
   "fees_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
   "rewards_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
   "fees_and_charges_page_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
   "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
-  "last_verified": "2026-12-02",
-  "notes": "Base earn: 2 Reward Points (RP) per ₹100 on all eligible spends with no cap. Accelerated earn: 4 RP per ₹100 on flights, travel aggregators, and foreign currency transactions. Instant 1:1 conversion of Reward Points to Air Miles & hotel partner points in the HSBC app (base_point_value_inr set to ₹1.00 reflecting 1:1 airmile conversion at ₹1/mile). Annual milestone: 10,000 bonus RP on >₹12,00,000 annual spend. Joining & annual fee: ₹4,999 + GST, waived on ₹8,00,000 annual spend. Forex markup: 3.5% + GST. Lounge access: 6 domestic and 4 international airport lounge visits per year. Purchase protection: up to USD 20,000 per year. Includes Mastercard World Platform golf benefits (4 complimentary rounds + 12 lessons/year, max 1/month; 50% off green fees thereafter) and The Bicester Collection Villages eVIP privileges.",
+  "last_verified": "2026-12-29",
+  "notes": "Base earn: 2 Reward Points (RP) per ₹100 on all eligible spends with no cap. Accelerated earn: 4 RP per ₹100 on flights, travel aggregators, and foreign currency transactions. Instant 1:1 conversion of Reward Points to Air Miles & hotel partner points in the HSBC India mobile app, including Accor Live Limitless (ALL) at 1:1 (verified via accor.com, 2026-12-29). ALL points carry a fixed euro-pegged redemption value (2,000 ALL = EUR 40, roughly ₹1.75–₹2.00/pt per miles.html). base_point_value_inr stays conservatively at ₹1.00 for general 1:1 partner transfers. Annual milestone: 10,000 bonus RP on net eligible spend >₹12,00,000 per anniversary year (confirmed via milestone-benefits-2-tnc.pdf; separate from the ₹8,00,000 annual fee waiver). Joining & annual fee: ₹4,999 + GST, waived on ₹8,00,000 annual spend. Forex markup: 3.5% + GST. Lounge access: 6 domestic and 4 international airport lounge visits per year. Purchase protection: up to USD 20,000 per year. Includes Mastercard World Platform golf benefits (4 complimentary rounds + 12 lessons/year, max 1/month; 50% off green fees thereafter) and The Bicester Collection Villages eVIP privileges.",
 };
 
 export const exclusions = [

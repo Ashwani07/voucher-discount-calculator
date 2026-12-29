@@ -27,7 +27,8 @@ export const cardProfile = {
   "base_is_estimate": 0,
   "forex_markup_percent": 2.0,
   "redemption_value_by_category_inr": {
-    "kotak_unbox_flights_hotels": 1.0
+    "kotak_unbox_flights_hotels": 1.0,
+    "accor_all_2_to_1_est": 0.9
   },
   "redemption_browse_url": "https://www.kotak.bank.in/",
   "card_type": "credit",
@@ -42,8 +43,8 @@ export const cardProfile = {
   "rewards_mitc_url": "https://www.kotak.bank.in/",
   "fees_and_charges_page_url": "https://www.kotak.bank.in/",
   "source_url": "https://www.kotak.bank.in/",
-  "last_verified": "2026-12-02",
-  "notes": "Base earn: 2 Air Miles per ₹100 on eligible retail spends. Accelerated travel earn: 5 Air Miles per ₹100 on flight and hotel bookings via the Kotak Unbox portal (1 Air Mile = ₹1 on Kotak Unbox flights/hotels; also transferable to select airline/hotel partners). Joining & annual fee: ₹3,000 + GST (waived at ₹4,00,000 annual spend). Welcome benefit: 2,500 Air Miles within 120 days of issuance on payment of joining fee. Lounge access: 4 domestic visits/year (up to 2/quarter) + 2 international Priority Pass visits/year. Fuel surcharge waiver on ₹400–₹7,500 transactions.",
+  "last_verified": "2026-12-29",
+  "notes": "Base earn: 2 Air Miles per ₹100 on eligible domestic retail spends. Accelerated travel earn: 5 Air Miles per ₹100 on flight and hotel bookings via the Kotak Unbox portal (1 Air Mile = ₹1 on Kotak Unbox flights/hotels; also transferable to Accor Live Limitless at 2:1, confirmed via kotak.bank.in 2026-12-29, yielding ~₹0.88–₹1.00/Air Mile at ₹1.75–₹2.00/ALL pt; min 1,000 Air Miles, 3–5 working days). Note: international transactions do NOT earn Air Miles on standard Kotak Air+ (confirmed via kotak.bank.in, 2026-12-29). Joining & annual fee: ₹3,000 + GST (waived at ₹4,00,000 annual spend). Welcome benefit: 2,500 Air Miles within 120 days of issuance on payment of joining fee. Lounge access: 4 domestic visits/year (up to 2/quarter) + 2 international Priority Pass visits/year. Fuel surcharge waiver on ₹400–₹7,500 transactions.",
 };
 
 export const exclusions = [
@@ -115,6 +116,16 @@ export const exclusions = [
     "extra_fee_cap_inr": null,
     "notes": "Education spends earn zero Air Miles.",
     "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "international_spend",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "International transactions do not earn Air Miles on the standard Kotak Air+ card (forex markup is 2% + GST).",
+    "source_clause": "Kotak Air+ Credit Card Features & T&C",
     "source_url": "https://www.kotak.bank.in/"
   },
   {

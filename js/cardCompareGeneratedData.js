@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-23T16:29:50.052Z
+// Generated: 2026-12-29T14:48:45.446Z
 
 export const cardProfiles = [
   {
@@ -195,8 +195,8 @@ export const cardProfiles = [
     "rewards_mitc_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf",
     "fees_and_charges_page_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
     "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
-    "last_verified": "2026-12-02",
-    "notes": "Post-devaluation profile (2027 revisions). Base earn: 2 EDGE Miles (EM) per ₹100 on eligible retail spends; 5 EM per ₹100 on eligible airline, hotel, and Travel EDGE bookings (capped at ₹2,00,000/month travel spend; base 2 EM/₹100 thereafter). Effective 01-01-2027, Miles Transfer ratios revised to: Group A = 2 EM : 1 Partner Mile/Point (capped at 30,000 EM/calendar year), Group B = 1 EM : 1 Partner Mile/Point (capped at 1,20,000 EM/calendar year). Effective 01-07-2027, annual fee doubles to ₹10,000 + GST (₹11,800). base_point_value_inr is set to ₹1.00 reflecting 1:1 voucher redemption, Travel EDGE portal redemption (1 EM = ₹1), and 1:1 Group B partner transfers (Group A drops to ₹0.50/EM at ₹1/partner mile from 01-01-2027). Forex markup: 3.5% + GST. Lounge access is NOT gated by quarterly spend requirements: Silver 8 domestic / 4 international per year; Gold (₹7.5L annual spend) 12 domestic / 4 international; Platinum (₹15L annual spend) 18 domestic / 4 international."
+    "last_verified": "2026-12-29",
+    "notes": "Post-devaluation profile (2027 revisions). Base earn: 2 EDGE Miles (EM) per ₹100 on eligible retail spends; 5 EM per ₹100 on eligible airline, hotel, and Travel EDGE bookings (capped at ₹2,00,000/month travel spend; base 2 EM/₹100 thereafter). Effective 01-01-2027, Miles Transfer ratios revised down from the previous 1:2 (1 EM = 2 partner miles/points) ratio: Group A = 2 EM : 1 Partner Mile/Point (75% cut from 1:2, capped at 30,000 EM/calendar year), Group B = 1 EM : 1 Partner Mile/Point (50% cut from 1:2, capped at 1,20,000 EM/calendar year). Effective 01-07-2027, annual fee doubles to ₹10,000 + GST (₹11,800). base_point_value_inr is set to ₹1.00 reflecting 1:1 voucher redemption, Travel EDGE portal redemption (1 EM = ₹1), and 1:1 Group B partner transfers (Group A drops to ₹0.50/EM at ₹1/partner mile from 01-01-2027). Forex markup: 3.5% + GST. Lounge access is NOT gated by quarterly spend requirements: Silver 8 domestic / 4 international per year; Gold (₹7.5L annual spend) 12 domestic / 4 international; Platinum (₹15L annual spend) 18 domestic / 4 international."
   },
   {
     "id": "axis_flipkart",
@@ -601,7 +601,7 @@ export const cardProfiles = [
         "category": "flights_hotels",
         "rate_percent": 16.65,
         "label": "Flights / Hotels / SmartBuy",
-        "cap_note": "5X flights (16.65%) to 10X hotels (33.3%) via SmartBuy (10,000 pts/month cap)"
+        "cap_note": "5X flights (16.65%) to 10X hotels (33.3%) via SmartBuy (bonus caps: 10,000 RP/mo, 10,000 RP/day, 3,000 RP/mo voucher sub-cap; max ₹75K/mo on 5X flights)"
       },
       {
         "category": "offline_general",
@@ -617,8 +617,8 @@ export const cardProfiles = [
       }
     ],
     "source_url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition",
-    "last_verified": "2026-12-14",
-    "notes": "Flagship Diners Club card: 3.33% base rate, unlimited domestic/international lounges, 2% forex markup, and 10,000 bonus RP on ₹4L quarterly spend."
+    "last_verified": "2026-12-29",
+    "notes": "Flagship Diners Club card: 3.33% base rate (5 RP/₹150), unlimited domestic/international lounges, 2% forex markup, and 10,000 bonus RP on ₹4L quarterly spend. SMARTBUY ACCELERATED BONUS CAPS (verified 2026-12-29 via hdfc.bank.in): 10,000 RP/calendar month overall, 10,000 RP/day daily cap, 3,000 RP/month brand-voucher sub-cap (GyFTR/Woohoo). For 5X flights (4X bonus = 20 RP/₹150), max bonus-eligible flight spend is ₹75,000/month (or day)."
   },
   {
     "id": "hdfc_infinia_metal",
@@ -711,6 +711,7 @@ export const cardProfiles = [
       "exclusive_gold_catalogue": 0.65,
       "flights_and_hotels": 0.5,
       "airmiles": 0.5,
+      "accor_all_2_to_1_est": 0.9,
       "products_and_vouchers": 0.35,
       "statement_balance": 0.15
     },
@@ -743,7 +744,7 @@ export const cardProfiles = [
         "category": "flights_hotels",
         "rate_percent": 6.25,
         "label": "Flights / Hotels / SmartBuy",
-        "cap_note": "Up to 5X flights (6.25%) – 10X hotels (12.5%) via SmartBuy at ₹0.50/pt (4,000 pts/mo cap)"
+        "cap_note": "5X flights (6.25%) to 10X hotels (12.5%) via SmartBuy @ ₹0.50/pt (bonus caps: 4,000 RP/mo, 2,000 RP/day, 3,000 RP/mo voucher sub-cap; max ₹40K/mo & ₹20K/day on 5X flights)"
       },
       {
         "category": "dining_pos",
@@ -759,8 +760,8 @@ export const cardProfiles = [
       }
     ],
     "source_url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
-    "last_verified": "2026-09-06",
-    "notes": "Base rate CONFIRMED: 5 points/₹200 (2.5%) on retail spend. BOTH prior conflicts now RESOLVED: (1) Welcome benefit — rgc2.pdf's \"Club Vistara Silver\" is dead: Vistara airline was decommissioned and no longer exists, so that document is stale on this point. Swiggy One + MMT Black Gold (from the live page) is the correct current benefit, still on the ₹1L/90-day threshold. rgc2.pdf should be treated as unreliable going forward, not just on this one field. (2) Statement-balance point value — confirmed ₹0.15/point via a properly re-rendered fees-and-charges page, matching the general MITC. The earlier ₹0.20 came from a bad/partial render of the same page, not a genuine second source — worth remembering that a failed or partial fetch can look like a legitimate conflicting source if not double-checked. PRODUCT DECISION applied here and going forward: base_point_value_inr uses the BEST confirmed redemption rate (not an average or the weakest one) plus a browse-out link, since actual best value depends on which channel the reader uses and that shifts over time — re-verify this field periodically rather than treating it as fixed. Lounge: 3 domestic visits/quarter, gated on ₹60,000 spend in the PRECEDING quarter. International: 6 complimentary Priority Pass visits/year. Forex markup — RESOLVED, two distinct fees, don't conflate them: (1) Standard foreign-currency-transaction markup: 2%, per the card's own live product page (Additional Features tab, 'Foreign Currency Markup — 2% on all your foreign currency spends'), captured via screenshot 2026-09-06 — I confirmed the URL and page structure directly but the literal tab text is taken from that screenshot, not an independent re-fetch of the tab content itself, since the page's nav menu prevented a clean fetch of the tab body. Re-verify with a direct fetch if this field is ever disputed. (2) Dynamic Currency Conversion (DCC) markup: 1.75%, effective 15 May 2026, CONFIRMED directly by me against the master MITC (mitc-in-english.pdf, v4.8, item (o)) — applies specifically to transactions billed in INR at an international location or at India-based merchants registered overseas (i.e., the DCC trap, not a standard forex swipe). This DCC clause is a blanket MITC term, not Regalia-Gold-specific, but it does apply to this card. These are two different, stackable charges depending on how a transaction is billed — don't collapse them into one number in any downstream calculation. Finance charge: 3.75%/month. FUP cap: 50,000 points/cycle. Redemption fees ₹99 (points)/₹50 (cashback) apply. SmartBuy portal has separate accelerated rates (up to 10X hotels/flights, 5X instant vouchers, up to 10X select brands) layered on top of the base 2.5% — not yet modeled, a further gap; see https://offers.smartbuy.hdfcbank.com/v2/accelerated-earn-rules."
+    "last_verified": "2026-12-29",
+    "notes": "Base rate CONFIRMED: 5 points/₹200 (2.5%) on retail spend (effective May 15, 2026, updated from 4 RP/₹150). ACCOR ALL TRANSFER (verified 2026-12-29 via accor.com): 2 HDFC RP = 1 ALL point (0–3 days), yielding ~₹0.88–₹1.00/RP at ₹1.75–₹2.00/ALL pt. SMARTBUY ACCELERATED BONUS CAPS (verified 2026-12-29 via hdfc.bank.in): 4,000 RP/calendar month overall, 2,000 RP/day daily cap, 3,000 RP/month brand-voucher sub-cap (GyFTR/Woohoo). For 5X flights (4X bonus = 20 RP/₹200), max bonus-eligible flight spend is ₹40,000/month and ₹20,000/day. BOTH prior conflicts now RESOLVED: (1) Welcome benefit — rgc2.pdf's \"Club Vistara Silver\" is dead: Vistara airline was decommissioned and no longer exists, so that document is stale on this point. Swiggy One + MMT Black Gold (from the live page) is the correct current benefit, still on the ₹1L/90-day threshold. rgc2.pdf should be treated as unreliable going forward, not just on this one field. (2) Statement-balance point value — confirmed ₹0.15/point via a properly re-rendered fees-and-charges page, matching the general MITC. The earlier ₹0.20 came from a bad/partial render of the same page, not a genuine second source — worth remembering that a failed or partial fetch can look like a legitimate conflicting source if not double-checked. PRODUCT DECISION applied here and going forward: base_point_value_inr uses the BEST confirmed redemption rate (not an average or the weakest one) plus a browse-out link, since actual best value depends on which channel the reader uses and that shifts over time — re-verify this field periodically rather than treating it as fixed. Lounge: 3 domestic visits/quarter, gated on ₹60,000 spend in the PRECEDING quarter. International: 6 complimentary Priority Pass visits/year. Forex markup — RESOLVED, two distinct fees, don't conflate them: (1) Standard foreign-currency-transaction markup: 2%, per the card's own live product page (Additional Features tab, 'Foreign Currency Markup — 2% on all your foreign currency spends'), captured via screenshot 2026-09-06 — I confirmed the URL and page structure directly but the literal tab text is taken from that screenshot, not an independent re-fetch of the tab content itself, since the page's nav menu prevented a clean fetch of the tab body. Re-verify with a direct fetch if this field is ever disputed. (2) Dynamic Currency Conversion (DCC) markup: 1.75%, effective 15 May 2026, CONFIRMED directly by me against the master MITC (mitc-in-english.pdf, v4.8, item (o)) — applies specifically to transactions billed in INR at an international location or at India-based merchants registered overseas (i.e., the DCC trap, not a standard forex swipe). This DCC clause is a blanket MITC term, not Regalia-Gold-specific, but it does apply to this card. These are two different, stackable charges depending on how a transaction is billed — don't collapse them into one number in any downstream calculation. Finance charge: 3.75%/month. FUP cap: 50,000 points/cycle. Redemption fees ₹99 (points)/₹50 (cashback) apply. SmartBuy portal has separate accelerated rates (up to 10X hotels/flights, 5X instant vouchers, up to 10X select brands) layered on top of the base 2.5% — not yet modeled, a further gap; see https://offers.smartbuy.hdfcbank.com/v2/accelerated-earn-rules."
   },
   {
     "id": "hdfc_swiggy_black",
@@ -1033,7 +1034,8 @@ export const cardProfiles = [
     "base_point_value_inr": 1,
     "base_is_estimate": 0,
     "redemption_value_by_category_inr": {
-      "airmiles_1_to_1": 1
+      "airmiles_1_to_1": 1,
+      "accor_all_1_to_1_est": 1.8
     },
     "redemption_browse_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
     "card_type": "credit",
@@ -1059,7 +1061,7 @@ export const cardProfiles = [
         "category": "flights_hotels",
         "rate_percent": 4,
         "label": "Flights / Travel Aggregators",
-        "cap_note": "4 RP / ₹100 (4% at 1:1 airmiles/hotel conversion)"
+        "cap_note": "4 RP / ₹100 (4% at 1:1 airmiles; higher via 1:1 Accor ALL)"
       },
       {
         "category": "international_forex",
@@ -1072,8 +1074,8 @@ export const cardProfiles = [
     "rewards_mitc_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
     "fees_and_charges_page_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
     "source_url": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
-    "last_verified": "2026-12-02",
-    "notes": "Base earn: 2 Reward Points (RP) per ₹100 on all eligible spends with no cap. Accelerated earn: 4 RP per ₹100 on flights, travel aggregators, and foreign currency transactions. Instant 1:1 conversion of Reward Points to Air Miles & hotel partner points in the HSBC app (base_point_value_inr set to ₹1.00 reflecting 1:1 airmile conversion at ₹1/mile). Annual milestone: 10,000 bonus RP on >₹12,00,000 annual spend. Joining & annual fee: ₹4,999 + GST, waived on ₹8,00,000 annual spend. Forex markup: 3.5% + GST. Lounge access: 6 domestic and 4 international airport lounge visits per year. Purchase protection: up to USD 20,000 per year. Includes Mastercard World Platform golf benefits (4 complimentary rounds + 12 lessons/year, max 1/month; 50% off green fees thereafter) and The Bicester Collection Villages eVIP privileges."
+    "last_verified": "2026-12-29",
+    "notes": "Base earn: 2 Reward Points (RP) per ₹100 on all eligible spends with no cap. Accelerated earn: 4 RP per ₹100 on flights, travel aggregators, and foreign currency transactions. Instant 1:1 conversion of Reward Points to Air Miles & hotel partner points in the HSBC India mobile app, including Accor Live Limitless (ALL) at 1:1 (verified via accor.com, 2026-12-29). ALL points carry a fixed euro-pegged redemption value (2,000 ALL = EUR 40, roughly ₹1.75–₹2.00/pt per miles.html). base_point_value_inr stays conservatively at ₹1.00 for general 1:1 partner transfers. Annual milestone: 10,000 bonus RP on net eligible spend >₹12,00,000 per anniversary year (confirmed via milestone-benefits-2-tnc.pdf; separate from the ₹8,00,000 annual fee waiver). Joining & annual fee: ₹4,999 + GST, waived on ₹8,00,000 annual spend. Forex markup: 3.5% + GST. Lounge access: 6 domestic and 4 international airport lounge visits per year. Purchase protection: up to USD 20,000 per year. Includes Mastercard World Platform golf benefits (4 complimentary rounds + 12 lessons/year, max 1/month; 50% off green fees thereafter) and The Bicester Collection Villages eVIP privileges."
   },
   {
     "id": "hsbc_visa_platinum",
@@ -1315,7 +1317,8 @@ export const cardProfiles = [
     "base_is_estimate": 0,
     "forex_markup_percent": 2,
     "redemption_value_by_category_inr": {
-      "kotak_unbox_flights_hotels": 1
+      "kotak_unbox_flights_hotels": 1,
+      "accor_all_2_to_1_est": 0.9
     },
     "redemption_browse_url": "https://www.kotak.bank.in/",
     "card_type": "credit",
@@ -1345,8 +1348,8 @@ export const cardProfiles = [
     "rewards_mitc_url": "https://www.kotak.bank.in/",
     "fees_and_charges_page_url": "https://www.kotak.bank.in/",
     "source_url": "https://www.kotak.bank.in/",
-    "last_verified": "2026-12-02",
-    "notes": "Base earn: 2 Air Miles per ₹100 on eligible retail spends. Accelerated travel earn: 5 Air Miles per ₹100 on flight and hotel bookings via the Kotak Unbox portal (1 Air Mile = ₹1 on Kotak Unbox flights/hotels; also transferable to select airline/hotel partners). Joining & annual fee: ₹3,000 + GST (waived at ₹4,00,000 annual spend). Welcome benefit: 2,500 Air Miles within 120 days of issuance on payment of joining fee. Lounge access: 4 domestic visits/year (up to 2/quarter) + 2 international Priority Pass visits/year. Fuel surcharge waiver on ₹400–₹7,500 transactions."
+    "last_verified": "2026-12-29",
+    "notes": "Base earn: 2 Air Miles per ₹100 on eligible domestic retail spends. Accelerated travel earn: 5 Air Miles per ₹100 on flight and hotel bookings via the Kotak Unbox portal (1 Air Mile = ₹1 on Kotak Unbox flights/hotels; also transferable to Accor Live Limitless at 2:1, confirmed via kotak.bank.in 2026-12-29, yielding ~₹0.88–₹1.00/Air Mile at ₹1.75–₹2.00/ALL pt; min 1,000 Air Miles, 3–5 working days). Note: international transactions do NOT earn Air Miles on standard Kotak Air+ (confirmed via kotak.bank.in, 2026-12-29). Joining & annual fee: ₹3,000 + GST (waived at ₹4,00,000 annual spend). Welcome benefit: 2,500 Air Miles within 120 days of issuance on payment of joining fee. Lounge access: 4 domestic visits/year (up to 2/quarter) + 2 international Priority Pass visits/year. Fuel surcharge waiver on ₹400–₹7,500 transactions."
   },
   {
     "id": "kotak_indianoil",
@@ -2555,6 +2558,16 @@ export const exclusions = [
     "extra_fee_cap_inr": null,
     "notes": "Education spends earn zero Air Miles.",
     "source_clause": "Kotak Air+ Credit Card T&C — Excluded Categories",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_air_plus",
+    "category": "international_spend",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "International transactions do not earn Air Miles on the standard Kotak Air+ card (forex markup is 2% + GST).",
+    "source_clause": "Kotak Air+ Credit Card Features & T&C",
     "source_url": "https://www.kotak.bank.in/"
   },
   {
