@@ -26,12 +26,6 @@ export const cardProfile = {
   "lounge": null,
   "category_rates": [
     {
-      "category": "utilities_nps",
-      "rate_percent": 6.6,
-      "label": "Utilities / Insurance / NPS",
-      "cap_note": "Milestone sweet spot: 4 x ₹1,500 txns/mo = 1,000 bonus MR pts (+ 1,000 bonus pts on ₹20k/mo)"
-    },
-    {
       "category": "offline_general",
       "rate_percent": 0.66,
       "label": "Offline Shopping / General",
@@ -39,12 +33,18 @@ export const cardProfile = {
     }
   ],
   "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
-  "last_verified": "2026-12-14",
-  "notes": "Key milestone card: 1,000 bonus MR points per calendar month on 4 transactions of ₹1,500+ each (utilities, insurance, NPS, Amazon Pay vouchers). Additional 1,000 bonus MR points on ₹20,000 monthly spend (enrollment required)."
+  "last_verified": "2026-12-29",
+  "notes": "Base earn: 1 MR pt / ₹50 (fuel, insurance, and utilities do not earn base points). Monthly milestone card: 1,000 bonus MR pts on 4 x ₹1,500+ txns/month + 1,000 bonus MR pts on ₹20,000 monthly spend (enrollment required)."
 };
 
 export const exclusions = [
-  { "card_id": "amex_mrcc", "category": "fuel", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Fuel transactions do not earn base MR points.", "source_clause": "Amex MRCC T&C", "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/" }
+  { "card_id": "amex_mrcc", "category": "fuel", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Fuel transactions do not earn base MR points.", "source_clause": "Amex MRCC T&C", "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/" },
+  { "card_id": "amex_mrcc", "category": "insurance", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Insurance transactions do not earn base MR points.", "source_clause": "Amex MRCC T&C", "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/" },
+  { "card_id": "amex_mrcc", "category": "utilities", "reward_factor": 0, "extra_fee_percent": null, "extra_fee_cap_inr": null, "notes": "Utility transactions do not earn base MR points.", "source_clause": "Amex MRCC T&C", "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/" }
 ];
 
-export const offers = [];
+export const offers = [
+  { "card_id": "amex_mrcc", "offer_type": "other", "condition_type": "flat", "spend_threshold": null, "frequency": "per_booking", "cap_count": 1, "value_description": "Welcome gift: 4,000 bonus Membership Rewards points on joining fee payment and eligible initial spend.", "value_type": "points", "estimated_value_inr": 1320, "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/" },
+  { "card_id": "amex_mrcc", "offer_type": "other", "condition_type": "with_spend", "spend_threshold": 6000, "frequency": "monthly", "cap_count": 1, "value_description": "Monthly milestone 1: 1,000 bonus MR points on completing 4 transactions of ₹1,500+ in a calendar month.", "value_type": "points", "estimated_value_inr": 330, "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/" },
+  { "card_id": "amex_mrcc", "offer_type": "other", "condition_type": "with_spend", "spend_threshold": 20000, "frequency": "monthly", "cap_count": 1, "value_description": "Monthly milestone 2: 1,000 bonus MR points on ₹20,000+ monthly spend (enrollment required).", "value_type": "points", "estimated_value_inr": 330, "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/" }
+];

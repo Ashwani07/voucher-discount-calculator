@@ -20,6 +20,7 @@ export const cardProfile = {
   ],
   "joining_fee": 20000,
   "annual_fee": 20000,
+  "fees_gst_inclusive": false,
   "waiver_spend_threshold": 2500000,
   "waiver_condition": "Annual fee waived from the 2nd year onwards on ₹25,00,000 spend in the previous card year (calculator approximates using your entered annual spend).",
   "base_reward_multiplier": 2,

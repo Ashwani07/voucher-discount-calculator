@@ -19,7 +19,7 @@ export const cardProfile = {
   ],
   "joining_fee": 2500,
   "annual_fee": 2500,
-  "fees_gst_inclusive": null,
+  "fees_gst_inclusive": false,
   "waiver_spend_threshold": 400000,
   "waiver_condition": "Renewal fee waived on ₹4 Lakh/year spend.",
   "base_reward_multiplier": 2.5,

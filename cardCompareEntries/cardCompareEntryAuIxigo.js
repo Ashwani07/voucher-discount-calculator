@@ -31,8 +31,9 @@ export const cardProfile = {
   "network_tier": "visa_platinum",
   "forex_markup_percent": 0,
   "lounge": {
-    "domestic": { "visits": 8, "period": "year", "spend_gate_inr": null, "gate_period": "quarter", "note": "Domestic airport lounge (spend threshold conflicting across sources: ₹20k vs ₹50k/quarter — verify on MITC)" },
-    "railway": { "visits": 8, "period": "year", "spend_gate_inr": null, "gate_period": "quarter", "note": "Railway lounge access (spend threshold conflicting across sources: ₹20k vs ₹50k/quarter — verify on MITC)" }
+    "domestic": { "visits": 8, "period": "year", "spend_gate_inr": 50000, "gate_period": "quarter", "note": "8 domestic airport lounge visits/year (2/quarter), gated on ₹50,000 spend in the preceding calendar quarter" },
+    "railway": { "visits": 8, "period": "year", "spend_gate_inr": 50000, "gate_period": "quarter", "note": "8 railway lounge visits/year, gated on ₹50,000 spend in the preceding calendar quarter" },
+    "international": { "visits": 1, "period": "year", "spend_gate_inr": 0, "gate_period": null, "note": "1 complimentary international airport lounge visit/year via Priority Pass (Visa variant)" }
   },
   "category_rates": [
     { "category": "train_ixigo", "rate_percent": 2.5, "label": "Train / ixigo Bookings", "cap_note": "Zero PG fee on ixigo trains + 10% off flights/hotels/buses" },
@@ -122,9 +123,9 @@ export const exclusions = [
     "reward_factor": 0,
     "extra_fee_percent": null,
     "extra_fee_cap_inr": null,
-    "notes": "As of an April 2026 update, international spend no longer earns points, even though forex markup remains 0%.",
-    "source_clause": "unresolved — needs direct MITC confirmation of this specific claim",
-    "source_url": null
+    "notes": "International spends earn zero reward points (withdrawn to support the 0% forex markup).",
+    "source_clause": "AU Bank ixigo Credit Card Revised T&C",
+    "source_url": "https://www.au.bank.in/pdf/credit-card/revision-of-ixigo-au-credit-card-usage-tnc.pdf"
   }
 ];
 
@@ -136,18 +137,18 @@ export const offers = [
     "spend_threshold": 50000,
     "frequency": "quarterly",
     "cap_count": 8,
-    "value_description": "8 domestic airport lounge visits/year (2/quarter), gated on ₹50,000 spend in the preceding quarter (per third-party reviews; verify against latest T&Cs).",
+    "value_description": "8 domestic airport lounge visits/year (2/quarter), gated on ₹50,000 spend in the preceding quarter.",
     "estimated_value_inr": null,
     "source_url": "https://www.ixigo.com/travel-credit-card/comparison"
   },
   {
     "card_id": "au_ixigo",
     "offer_type": "lounge",
-    "condition_type": "flat",
-    "spend_threshold": null,
-    "frequency": "yearly",
+    "condition_type": "with_spend",
+    "spend_threshold": 50000,
+    "frequency": "quarterly",
     "cap_count": 8,
-    "value_description": "8 domestic railway lounge visits/year, no spend condition",
+    "value_description": "8 domestic railway lounge visits/year, gated on ₹50,000 spend in the preceding quarter.",
     "estimated_value_inr": null,
     "source_url": "https://www.ixigo.com/payments/cbcc"
   }

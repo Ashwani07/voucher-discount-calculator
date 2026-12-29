@@ -55,10 +55,11 @@ export const CARD_AFFILIATES = {
     ctaLabel: 'Check Eligibility'
   },
   axis_atlas: {
-    status: 'active',
+    status: 'closed',
     kind: 'direct',
-    url: 'https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card',
-    ctaLabel: 'Check Eligibility'
+    url: null,
+    ctaLabel: 'Applications Paused',
+    eligibilityHint: 'New applications currently paused by Axis Bank'
   },
   federal_scapia: {
     status: 'active',

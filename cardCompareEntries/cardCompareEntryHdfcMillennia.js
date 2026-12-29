@@ -17,7 +17,10 @@ export const cardProfile = {
   ],
   "joining_fee": 1000,
   "annual_fee": 1000,
-  "fees_gst_inclusive": null,
+  "fees_gst_inclusive": false,
+  "lounge": {
+    "domestic": { "visits": 4, "period": "year", "spend_gate_inr": 100000, "gate_period": "quarter", "note": "1 domestic lounge visit OR ₹1,000 voucher on ₹1 Lakh spend in a calendar quarter" }
+  },
   "waiver_spend_threshold": 100000,
   "waiver_condition": "Renewal fee waived on ₹1 Lakh/year spend.",
   "base_reward_multiplier": 1,
@@ -159,11 +162,11 @@ export const offers = [
     "card_id": "hdfc_millennia",
     "offer_type": "lounge",
     "condition_type": "with_spend",
-    "spend_threshold": null,
+    "spend_threshold": 100000,
     "frequency": "quarterly",
-    "cap_count": null,
-    "value_description": "Airport lounge access status varies by T&C version: the card's dedicated rewards T&C states complimentary lounge access was removed effective 1 Dec 2023, while some HDFC pages still reference spend-gated access. Verify current eligibility in your HDFC portal before travelling.",
+    "cap_count": 1,
+    "value_description": "Choice of 1 complimentary domestic airport lounge visit OR a ₹1,000 gift voucher on ₹1 Lakh spend in a calendar quarter.",
     "estimated_value_inr": null,
-    "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf"
+    "source_url": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card"
   }
 ];

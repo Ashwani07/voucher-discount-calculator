@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-29T15:24:12.905Z
+// Generated: 2026-12-29T16:40:21.677Z
 
 export const cardProfiles = [
   {
@@ -32,12 +32,6 @@ export const cardProfiles = [
     "lounge": null,
     "category_rates": [
       {
-        "category": "utilities_nps",
-        "rate_percent": 6.6,
-        "label": "Utilities / Insurance / NPS",
-        "cap_note": "Milestone sweet spot: 4 x ₹1,500 txns/mo = 1,000 bonus MR pts (+ 1,000 bonus pts on ₹20k/mo)"
-      },
-      {
         "category": "offline_general",
         "rate_percent": 0.66,
         "label": "Offline Shopping / General",
@@ -45,8 +39,8 @@ export const cardProfiles = [
       }
     ],
     "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
-    "last_verified": "2026-12-14",
-    "notes": "Key milestone card: 1,000 bonus MR points per calendar month on 4 transactions of ₹1,500+ each (utilities, insurance, NPS, Amazon Pay vouchers). Additional 1,000 bonus MR points on ₹20,000 monthly spend (enrollment required)."
+    "last_verified": "2026-12-29",
+    "notes": "Base earn: 1 MR pt / ₹50 (fuel, insurance, and utilities do not earn base points). Monthly milestone card: 1,000 bonus MR pts on 4 x ₹1,500+ txns/month + 1,000 bonus MR pts on ₹20,000 monthly spend (enrollment required)."
   },
   {
     "id": "amex_platinum_travel",
@@ -77,18 +71,12 @@ export const cardProfiles = [
       "domestic": {
         "visits": 8,
         "period": "year",
-        "spend_gate_inr": 0,
-        "gate_period": null,
-        "note": "8 complimentary domestic airport lounge visits/year (2/quarter)"
+        "spend_gate_inr": 70000,
+        "gate_period": "quarter",
+        "note": "2 domestic visits/quarter gated on ₹70,000 spend in preceding quarter (Q4 2026) / ₹1,00,000 from Q1 2027"
       }
     },
     "category_rates": [
-      {
-        "category": "utilities_nps",
-        "rate_percent": 4.8,
-        "label": "₹4L Annual Milestone Spends (Incl. Tax/Insurance/NPS)",
-        "cap_note": "48,000 total MR pts + ₹10,000 Taj voucher on ₹4L/year spend"
-      },
       {
         "category": "offline_general",
         "rate_percent": 0.8,
@@ -97,8 +85,8 @@ export const cardProfiles = [
       }
     ],
     "source_url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
-    "last_verified": "2026-12-14",
-    "notes": "Milestone powerhouse at ₹4L/year: 15,000 bonus MR at ₹1.9L + 25,000 bonus MR + ₹10,000 Taj Stay voucher at ₹4L (48,000 total MR pts)."
+    "last_verified": "2026-12-29",
+    "notes": "Base earn: 1 MR pt / ₹50 (excluding fuel, insurance, utilities, cash). Milestones (2026 terms): 10,000 MR points at ₹4L annual spend + ₹20,000 Taj Stay e-gift card at ₹7L annual spend. Domestic lounge access (2/quarter) is gated on ₹70,000 spend in Q4 2026 (₹1,00,000 from Q1 2027)."
   },
   {
     "id": "au_ixigo",
@@ -130,16 +118,23 @@ export const cardProfiles = [
       "domestic": {
         "visits": 8,
         "period": "year",
-        "spend_gate_inr": null,
+        "spend_gate_inr": 50000,
         "gate_period": "quarter",
-        "note": "Domestic airport lounge (spend threshold conflicting across sources: ₹20k vs ₹50k/quarter — verify on MITC)"
+        "note": "8 domestic airport lounge visits/year (2/quarter), gated on ₹50,000 spend in the preceding calendar quarter"
       },
       "railway": {
         "visits": 8,
         "period": "year",
-        "spend_gate_inr": null,
+        "spend_gate_inr": 50000,
         "gate_period": "quarter",
-        "note": "Railway lounge access (spend threshold conflicting across sources: ₹20k vs ₹50k/quarter — verify on MITC)"
+        "note": "8 railway lounge visits/year, gated on ₹50,000 spend in the preceding calendar quarter"
+      },
+      "international": {
+        "visits": 1,
+        "period": "year",
+        "spend_gate_inr": 0,
+        "gate_period": null,
+        "note": "1 complimentary international airport lounge visit/year via Priority Pass (Visa variant)"
       }
     },
     "category_rates": [
@@ -637,7 +632,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 12500,
     "annual_fee": 12500,
-    "fees_gst_inclusive": null,
+    "fees_gst_inclusive": false,
     "waiver_spend_threshold": 1000000,
     "waiver_condition": "Renewal fee waived on ₹10 Lakh/year spend (cards sourced before 18 Oct 2021 have a ₹10,000 fee and ₹8 Lakh waiver).",
     "base_reward_multiplier": 3.33,
@@ -672,7 +667,16 @@ export const cardProfiles = [
     ],
     "joining_fee": 1000,
     "annual_fee": 1000,
-    "fees_gst_inclusive": null,
+    "fees_gst_inclusive": false,
+    "lounge": {
+      "domestic": {
+        "visits": 4,
+        "period": "year",
+        "spend_gate_inr": 100000,
+        "gate_period": "quarter",
+        "note": "1 domestic lounge visit OR ₹1,000 voucher on ₹1 Lakh spend in a calendar quarter"
+      }
+    },
     "waiver_spend_threshold": 100000,
     "waiver_condition": "Renewal fee waived on ₹1 Lakh/year spend.",
     "base_reward_multiplier": 1,
@@ -701,7 +705,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 2500,
     "annual_fee": 2500,
-    "fees_gst_inclusive": null,
+    "fees_gst_inclusive": false,
     "waiver_spend_threshold": 400000,
     "waiver_condition": "Renewal fee waived on ₹4 Lakh/year spend.",
     "base_reward_multiplier": 2.5,
@@ -1235,6 +1239,7 @@ export const cardProfiles = [
     ],
     "joining_fee": 20000,
     "annual_fee": 20000,
+    "fees_gst_inclusive": false,
     "waiver_spend_threshold": 2500000,
     "waiver_condition": "Annual fee waived from the 2nd year onwards on ₹25,00,000 spend in the previous card year (calculator approximates using your entered annual spend).",
     "base_reward_multiplier": 2,
@@ -1642,6 +1647,26 @@ export const exclusions = [
     "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
   },
   {
+    "card_id": "amex_mrcc",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance transactions do not earn base MR points.",
+    "source_clause": "Amex MRCC T&C",
+    "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
+  },
+  {
+    "card_id": "amex_mrcc",
+    "category": "utilities",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Utility transactions do not earn base MR points.",
+    "source_clause": "Amex MRCC T&C",
+    "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
+  },
+  {
     "card_id": "amex_platinum_travel",
     "category": "fuel",
     "reward_factor": 0,
@@ -1729,9 +1754,9 @@ export const exclusions = [
     "reward_factor": 0,
     "extra_fee_percent": null,
     "extra_fee_cap_inr": null,
-    "notes": "As of an April 2026 update, international spend no longer earns points, even though forex markup remains 0%.",
-    "source_clause": "unresolved — needs direct MITC confirmation of this specific claim",
-    "source_url": null
+    "notes": "International spends earn zero reward points (withdrawn to support the 0% forex markup).",
+    "source_clause": "AU Bank ixigo Credit Card Revised T&C",
+    "source_url": "https://www.au.bank.in/pdf/credit-card/revision-of-ixigo-au-credit-card-usage-tnc.pdf"
   },
   {
     "card_id": "axis_atlas",
@@ -2814,24 +2839,96 @@ export const exclusions = [
 
 export const offers = [
   {
+    "card_id": "amex_mrcc",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": 1,
+    "value_description": "Welcome gift: 4,000 bonus Membership Rewards points on joining fee payment and eligible initial spend.",
+    "value_type": "points",
+    "estimated_value_inr": 1320,
+    "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
+  },
+  {
+    "card_id": "amex_mrcc",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 6000,
+    "frequency": "monthly",
+    "cap_count": 1,
+    "value_description": "Monthly milestone 1: 1,000 bonus MR points on completing 4 transactions of ₹1,500+ in a calendar month.",
+    "value_type": "points",
+    "estimated_value_inr": 330,
+    "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
+  },
+  {
+    "card_id": "amex_mrcc",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 20000,
+    "frequency": "monthly",
+    "cap_count": 1,
+    "value_description": "Monthly milestone 2: 1,000 bonus MR points on ₹20,000+ monthly spend (enrollment required).",
+    "value_type": "points",
+    "estimated_value_inr": 330,
+    "source_url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
+  },
+  {
+    "card_id": "amex_platinum_travel",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 15000,
+    "frequency": "per_booking",
+    "cap_count": 1,
+    "value_description": "Welcome benefit: 10,000 Membership Rewards points on spending ₹15,000 within 90 days.",
+    "value_type": "points",
+    "estimated_value_inr": 4000,
+    "source_url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/"
+  },
+  {
+    "card_id": "amex_platinum_travel",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 400000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual milestone tier 1: 10,000 bonus Membership Rewards points on ₹4,00,000 annual spend.",
+    "value_type": "points",
+    "estimated_value_inr": 4000,
+    "source_url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/"
+  },
+  {
+    "card_id": "amex_platinum_travel",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 700000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Annual milestone tier 2: ₹20,000 Taj Stay e-gift card on ₹7,00,000 annual spend.",
+    "value_type": "voucher",
+    "estimated_value_inr": 20000,
+    "source_url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/"
+  },
+  {
     "card_id": "au_ixigo",
     "offer_type": "lounge",
     "condition_type": "with_spend",
     "spend_threshold": 50000,
     "frequency": "quarterly",
     "cap_count": 8,
-    "value_description": "8 domestic airport lounge visits/year (2/quarter), gated on ₹50,000 spend in the preceding quarter (per third-party reviews; verify against latest T&Cs).",
+    "value_description": "8 domestic airport lounge visits/year (2/quarter), gated on ₹50,000 spend in the preceding quarter.",
     "estimated_value_inr": null,
     "source_url": "https://www.ixigo.com/travel-credit-card/comparison"
   },
   {
     "card_id": "au_ixigo",
     "offer_type": "lounge",
-    "condition_type": "flat",
-    "spend_threshold": null,
-    "frequency": "yearly",
+    "condition_type": "with_spend",
+    "spend_threshold": 50000,
+    "frequency": "quarterly",
     "cap_count": 8,
-    "value_description": "8 domestic railway lounge visits/year, no spend condition",
+    "value_description": "8 domestic railway lounge visits/year, gated on ₹50,000 spend in the preceding quarter.",
     "estimated_value_inr": null,
     "source_url": "https://www.ixigo.com/payments/cbcc"
   },
@@ -3169,12 +3266,12 @@ export const offers = [
     "card_id": "hdfc_millennia",
     "offer_type": "lounge",
     "condition_type": "with_spend",
-    "spend_threshold": null,
+    "spend_threshold": 100000,
     "frequency": "quarterly",
-    "cap_count": null,
-    "value_description": "Airport lounge access status varies by T&C version: the card's dedicated rewards T&C states complimentary lounge access was removed effective 1 Dec 2023, while some HDFC pages still reference spend-gated access. Verify current eligibility in your HDFC portal before travelling.",
+    "cap_count": 1,
+    "value_description": "Choice of 1 complimentary domestic airport lounge visit OR a ₹1,000 gift voucher on ₹1 Lakh spend in a calendar quarter.",
     "estimated_value_inr": null,
-    "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf"
+    "source_url": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card"
   },
   {
     "card_id": "hdfc_regalia_gold",
