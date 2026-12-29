@@ -71,8 +71,8 @@ export const cardRules = {
     brand_voucher: {
       sbi_cashback: {
         rewardRate: 5.0,
-        notice: "MCC Dependent: SBI Card officially excludes gift card MCCs (0%). However, Amazon transactions often code under general retail (earning 5%). Cashback is not guaranteed and depends on Amazon's payment gateway MCC.",
-        reason: "Variable MCC at Amazon checkout; earns 5% on retail MCC, 0% if coded under financial/prepaid MCC.",
+        notice: "MCC Dependent: SBI Card excludes gift card MCCs (5947/6540 = 0%), but Amazon often codes under general retail/marketplace MCCs (earning 5%). Check your transaction SMS for favorable descriptors: AMAZONPAYIND (MCC 5262), ASSPL (MCC 5399), or AMAZON PAY INDIA PRIVATE (MCC 5262/5399).",
+        reason: "Variable MCC at Amazon checkout; earns 5% on retail/marketplace MCCs (e.g. AMAZONPAYIND 5262, ASSPL 5399, AMAZON PAY INDIA PRIVATE 5262/5399), 0% if coded under 5947/6540.",
         sourceUrl: "https://www.sbicard.com/en/personal/credit-cards/rewards/cashback-sbi-card.page"
       },
       axis_atlas: {
@@ -348,5 +348,12 @@ export const cardRules = {
     4900: "Electric, gas, and water utilities",
     5541: "Fuel and service stations",
     6211: "Securities and investment brokers"
+  },
+
+  // Favorable Amazon checkout SMS merchant descriptors & retail/marketplace MCCs
+  favorableAmazonMCCs: {
+    AMAZONPAYIND: { mccs: [5262], note: "Marketplace MCC 5262 — typically eligible for 5% SBI Cashback & base retail rewards" },
+    ASSPL: { mccs: [5399], note: "General Merchandise MCC 5399 — typically eligible for 5% SBI Cashback & base retail rewards" },
+    "AMAZON PAY INDIA PRIVATE": { mccs: [5262, 5399], note: "Marketplace / General Merchandise MCC 5262/5399" }
   }
 };
