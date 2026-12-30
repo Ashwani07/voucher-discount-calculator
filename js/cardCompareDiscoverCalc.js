@@ -66,6 +66,39 @@ export function computeCategoryEffectiveRate(cardProfile, exclusionsForCard, cat
  * "surface the gap, don't hide it" rule used throughout the compare page.
  */
 export function rankCardsForCategory(cardProfiles, exclusionsLookupFn, category) {
+  if (category === 'cashback') {
+    const cashbackCards = cardProfiles.filter(c => (c.tags || []).includes('cashback'));
+    const eligible = cashbackCards.map(card => {
+      const rates = Array.isArray(card.category_rates) ? card.category_rates : [];
+      const sortedRates = [...rates].sort((a, b) => (Number(b.rate_percent) || 0) - (Number(a.rate_percent) || 0));
+      const top = sortedRates[0];
+      const basePct = (card.base_reward_multiplier != null && card.base_point_value_inr != null)
+        ? Math.round(Number(card.base_reward_multiplier) * Number(card.base_point_value_inr) * 100) / 100
+        : null;
+      const headline = top && Number(top.rate_percent) > 0 ? Number(top.rate_percent) : (basePct || 0);
+      const exList = exclusionsLookupFn(card.id).map(e => e.category.replace(/_/g, ' '));
+      const feeText = card.annual_fee === 0 ? 'Lifetime Free' : `₹${Number(card.annual_fee).toLocaleString('en-IN')}/yr`;
+      const bestFor = top ? `${top.label}` : 'General spends';
+      const capInfo = top?.cap_note ? top.cap_note : (basePct != null ? `${basePct}% base cashback` : '');
+      const limitInfo = exList.length ? `Excludes: ${exList.slice(0, 4).join(', ')}` : '';
+      return {
+        card,
+        meta: {
+          category,
+          effectiveRatePercent: headline,
+          isExcluded: false,
+          isUnknownFactor: false,
+          dataInsufficient: false,
+          isEstimate: card.base_is_estimate === 1,
+          extraFeePercent: 0,
+          customWhy: `Best for: ${bestFor}. ${capInfo}. Fee: ${feeText}${limitInfo ? ' · ' + limitInfo : ''}.`
+        }
+      };
+    }).sort((a, b) => b.meta.effectiveRatePercent - a.meta.effectiveRatePercent);
+
+    return { eligible, flagged: [] };
+  }
+
   const scored = cardProfiles.map(card => {
     const exclusionsForCard = exclusionsLookupFn(card.id);
     const meta = computeCategoryEffectiveRate(card, exclusionsForCard, category);
@@ -87,6 +120,7 @@ export function rankCardsForCategory(cardProfiles, exclusionsLookupFn, category)
  * same split as cardCompareCalc.js / cardCompareEvents.js.
  */
 export function buildWhyLine(meta) {
+  if (meta.customWhy) return meta.customWhy;
   if (meta.isExcluded) {
     return `No rewards earned on this category — excluded by the issuer's own terms.`;
   }

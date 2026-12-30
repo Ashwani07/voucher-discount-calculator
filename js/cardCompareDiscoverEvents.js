@@ -95,9 +95,12 @@ export function render() {
   dom.unsupportedNotice.innerHTML = '';
 
   const { eligible, flagged } = rankCardsForCategory(cardProfiles, getExclusionsForCard, config.key);
+  const topList = config.key === 'cashback' ? eligible : eligible.slice(0, TOP_N);
 
-  dom.topPicksRow.innerHTML = eligible.slice(0, TOP_N).map(({ card, meta }) => renderCard(card, meta)).join('')
+  dom.topPicksRow.innerHTML = topList.map(({ card, meta }) => renderCard(card, meta)).join('')
     || '<p class="empty-note">No card currently has a confirmed positive rate for this category \u2014 see below for what\u2019s excluded or unverified.</p>';
 
   dom.flaggedRow.innerHTML = flagged.map(({ card, meta }) => renderCard(card, meta)).join('');
+  const flaggedSection = dom.flaggedRow.closest('section');
+  if (flaggedSection) flaggedSection.style.display = flagged.length ? '' : 'none';
 }

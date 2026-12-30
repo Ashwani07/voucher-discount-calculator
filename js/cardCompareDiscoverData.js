@@ -14,6 +14,12 @@
 //                   below for why.
 
 export const DISCOVERY_CATEGORIES = {
+  cashback: {
+    label: 'Cashback cards',
+    slug: 'cashback',
+    metaDescription: 'Compare India’s top cashback credit cards — what each card is best for, monthly cashback caps, and key exclusions.',
+    coverageStatus: 'confirmed'
+  },
   education: {
     label: 'Education payments',
     slug: 'education',

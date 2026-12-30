@@ -2,9 +2,73 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-29T16:40:21.677Z
+// Generated: 2026-12-30T16:05:49.919Z
 
 export const cardProfiles = [
+  {
+    "id": "axis_airtel",
+    "slug": "airtel-axis",
+    "name": "Airtel Axis Bank Credit Card",
+    "issuer": "Axis Bank",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "Mastercard / RuPay",
+    "network_tier": "standard",
+    "eligibility_notes": "Standard Axis Bank salaried/self-employed eligibility; Airtel Thanks app required for bill cashback.",
+    "tags": [
+      "cashback",
+      "utilities",
+      "dining",
+      "lounge-access"
+    ],
+    "joining_fee": 500,
+    "annual_fee": 500,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 200000,
+    "waiver_condition": "Annual fee ₹500 + GST waived on ₹2,00,000 annual spend.",
+    "base_reward_multiplier": 1,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 4,
+        "period": "year",
+        "spend_gate_inr": 50000,
+        "gate_period": "quarter",
+        "note": "4 domestic airport lounge visits/year, gated on ₹50,000 spend in the preceding 3 calendar months"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "utilities",
+        "rate_percent": 25,
+        "label": "Airtel Bills (via Airtel Thanks)",
+        "cap_note": "25% cashback on Airtel mobile, broadband, Wi-Fi & DTH via Airtel Thanks (cap ₹250/month)"
+      },
+      {
+        "category": "utility_bill_via_app",
+        "rate_percent": 10,
+        "label": "Utility Bills (via Airtel Thanks)",
+        "cap_note": "10% cashback on electricity, water & gas via Airtel Thanks (cap ₹250/month)"
+      },
+      {
+        "category": "dining_pos",
+        "rate_percent": 10,
+        "label": "Swiggy, Zomato & BigBasket",
+        "cap_note": "10% cashback on Swiggy, Zomato & BigBasket (combined cap ₹500/month)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1,
+        "label": "All Other Eligible Spends",
+        "cap_note": "1% unlimited cashback on other eligible retail spends"
+      }
+    ],
+    "source_url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+    "last_verified": "2026-12-30",
+    "notes": "Best for: Airtel bills, monthly utilities (via Airtel Thanks), and Swiggy/Zomato/BigBasket. Cashback limits: ₹250/mo on Airtel bills, ₹250/mo on other utilities, ₹500/mo on Swiggy/Zomato/BigBasket (₹1,000/mo max accelerated). Limitations: 25%/10% bill cashback requires paying inside the Airtel Thanks app; 1% base elsewhere; domestic lounge gated on ₹50,000/quarter spend."
+  },
   {
     "id": "amex_mrcc",
     "slug": "amex-mrcc",
@@ -156,6 +220,64 @@ export const cardProfiles = [
     "notes": "RESOLVED — base rate gap closed. Real effective rate is 1.25% (best-case, via ixigo Money), not the \"5 points/₹200\" framing alone. ₹99+GST redemption fee applies per redemption (min 200 points) — a real friction cost worth surfacing in UI. Monthly earn cap: 10,000 points/statement cycle. Quarterly milestone: ₹75,000 spend → 5,000 bonus points (₹2,500 best-case value). Train bookings via ixigo earn at 2.5% (stated directly as a rupee-value %, not coin-count — unlike the base rate; source doesn't clarify, treat with same caution as Scapia's RuPay ambiguity). Lounge spend threshold conflicting across sources (₹20,000 vs ₹50,000/quarter) — see offers entry. NOTE re: variants — unlike Scapia, ixigo AU's Visa and RuPay variants earn the SAME base rate (5 points/₹200 both) per the official comparison page — no `variants` array needed here. The two variants differ on features instead: UPI support and ₹2L travel insurance are RuPay-only, international acceptance and Priority Pass lounge are Visa-only. Don't assume every co-branded card needs a variants split — check each one."
   },
   {
+    "id": "axis_ace",
+    "slug": "axis-ace",
+    "name": "Axis Bank ACE Credit Card",
+    "issuer": "Axis Bank",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "standard",
+    "eligibility_notes": "Standard Axis Bank salaried/self-employed eligibility.",
+    "tags": [
+      "cashback",
+      "utilities",
+      "dining",
+      "lounge-access"
+    ],
+    "joining_fee": 499,
+    "annual_fee": 499,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 200000,
+    "waiver_condition": "Annual fee ₹499 + GST waived on ₹2,00,000 annual spend.",
+    "base_reward_multiplier": 1.5,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 4,
+        "period": "year",
+        "spend_gate_inr": 50000,
+        "gate_period": "quarter",
+        "note": "4 domestic airport lounge visits/year, gated on ₹50,000 spend in the preceding 3 calendar months"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "utility_bill_via_app",
+        "rate_percent": 5,
+        "label": "Utility Bills & Recharges (Google Pay)",
+        "cap_note": "5% cashback on utility bills/recharges via Google Pay (shares ₹500/month cap with 4% partners)"
+      },
+      {
+        "category": "dining_pos",
+        "rate_percent": 4,
+        "label": "Swiggy, Zomato & Ola",
+        "cap_note": "4% cashback on Swiggy, Zomato & Ola (shares ₹500/month cap with 5% Google Pay bills)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1.5,
+        "label": "All Other Eligible Spends",
+        "cap_note": "1.5% unlimited cashback on offline & online retail spends"
+      }
+    ],
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+    "last_verified": "2026-12-30",
+    "notes": "Best for: Google Pay utility bills (5%) and flat 1.5% unlimited offline/general cashback. Cashback limit: 5% + 4% categories share a ₹500/month cap; 1.5% base cashback is unlimited. Limitations: 5% bill cashback requires Google Pay (Android); domestic lounge gated on ₹50,000/quarter spend; fuel, rent, wallet loads, and govt spends excluded."
+  },
+  {
     "id": "axis_atlas",
     "slug": "axis-atlas",
     "name": "Axis Bank ATLAS Credit Card",
@@ -192,6 +314,54 @@ export const cardProfiles = [
     "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
     "last_verified": "2026-12-29",
     "notes": "Post-devaluation profile (2027 revisions). Base earn: 2 EDGE Miles (EM) per ₹100 on eligible retail spends; 5 EM per ₹100 on eligible airline, hotel, and Travel EDGE bookings (capped at ₹2,00,000/month travel spend; base 2 EM/₹100 thereafter). Effective 01-01-2027, Miles Transfer ratios revised down from the previous 1:2 (1 EM = 2 partner miles/points) ratio: Group A = 2 EM : 1 Partner Mile/Point (75% cut from 1:2, capped at 30,000 EM/calendar year), Group B = 1 EM : 1 Partner Mile/Point (50% cut from 1:2, capped at 1,20,000 EM/calendar year). Effective 01-07-2027, annual fee doubles to ₹10,000 + GST (₹11,800). base_point_value_inr is set to ₹1.00 reflecting 1:1 voucher redemption, Travel EDGE portal redemption (1 EM = ₹1), and 1:1 Group B partner transfers (Group A drops to ₹0.50/EM at ₹1/partner mile from 01-01-2027). Forex markup: 3.5% + GST. Lounge access is NOT gated by quarterly spend requirements: Silver 8 domestic / 4 international per year; Gold (₹7.5L annual spend) 12 domestic / 4 international; Platinum (₹15L annual spend) 18 domestic / 4 international."
+  },
+  {
+    "id": "axis_cashback",
+    "slug": "axis-cashback",
+    "name": "Axis Bank Cashback Credit Card",
+    "issuer": "Axis Bank",
+    "bucket": "mid-tier",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "standard",
+    "eligibility_notes": "Standard Axis Bank salaried/self-employed eligibility.",
+    "tags": [
+      "cashback",
+      "shopping"
+    ],
+    "joining_fee": 1000,
+    "annual_fee": 1000,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 400000,
+    "waiver_condition": "Annual fee ₹1,000 + GST waived on ₹4,00,000 annual spend.",
+    "base_reward_multiplier": 0.75,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": null,
+    "category_rates": [
+      {
+        "category": "online_shopping",
+        "rate_percent": 7,
+        "label": "Online Spends (Tiered 2% / 5% / 7%)",
+        "cap_note": "2% up to ₹5k/mo (max ₹100) · 5% on ₹5,001–₹40k/mo (max ₹1,750) · 7% above ₹40k/mo; total online cashback capped at ₹4,000/month"
+      },
+      {
+        "category": "utilities",
+        "rate_percent": 0.5,
+        "label": "Utility Bill Payments",
+        "cap_note": "0.5% cashback on utilities capped at ₹100/statement month"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 0.75,
+        "label": "Offline & Travel Spends",
+        "cap_note": "0.75% unlimited cashback on offline & travel spends"
+      }
+    ],
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-cashback-credit-card",
+    "last_verified": "2026-12-30",
+    "notes": "Best for: High-volume monthly online shopping (>₹40,000/mo unlocks the 7% slab). Cashback limits: ₹4,000/month cap on accelerated online cashback; ₹100/month cap on utilities (0.5%). Limitations: Spends under ₹5k/mo earn only 2%; no airport lounge access; ₹4L/yr fee waiver is higher than SBI Cashback (₹2L/yr)."
   },
   {
     "id": "axis_flipkart",
@@ -684,6 +854,20 @@ export const cardProfiles = [
     "base_is_estimate": 0,
     "forex_markup_percent": 3.5,
     "accelerated_category_rate": 5,
+    "category_rates": [
+      {
+        "category": "online_shopping",
+        "rate_percent": 5,
+        "label": "10 Partner Merchants (Amazon, Flipkart, Myntra, Swiggy, Zomato, etc.)",
+        "cap_note": "5% cashback (CashPoints) capped at ₹1,000/month"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1,
+        "label": "Other Eligible Spends",
+        "cap_note": "1% cashback capped at ₹1,000/month (₹2,000/mo combined max)"
+      }
+    ],
     "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
     "rewards_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
     "source_url": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
@@ -1012,6 +1196,65 @@ export const cardProfiles = [
     "source_url": "https://www.hsbc.co.in/credit-cards/products/premier/",
     "last_verified": "2026-08-14",
     "notes": "Eligibility-gated card — requires existing HSBC Premier relationship (₹50L+ TRB, or ₹3L/month salary, or ₹1.15cr+ mortgage as of Jan 2026). Not open-market. Flag prominently in UI, not just in this note. REAL CONFLICT: marketing page states 0.99% forex markup; the official MITC tariff sheet states 1.99%. MITC footer reads \"PREM MITC 01/2023\" — may be unupdated, or the marketing page may be wrong. Flag both to the reader, don't pick one. POINT VALUE now sourced: HSBC's own redemption FAQ states the range is ₹0.25–₹1.00 depending on redemption path — Apple sits at the ₹1 ceiling; the Accor hotel path calculates out to roughly ₹1.78/point (2,000 points = EUR40 ≈ ₹3,560 per the rewards page, using a Dec 2024 FX rate) — actually ABOVE the stated ceiling, meaning the \"up to ₹1.00\" claim is itself understated for at least one real redemption path. This is the kind of thing worth verifying with a fresh FX rate before publishing, since the source date is stale. Fuel surcharge waiver: 1% on ₹400–4,000. Rent: 1% processing fee + tax, no cap. Cash advance: 2.5% (min ₹300). Finance charge: 2.49%/month (29.88% p.a.). Redemption handling fee: reported as ₹50/redemption by a third-party source (bankbazaar) — not yet confirmed against the official T&Cs, treat cautiously."
+  },
+  {
+    "id": "hsbc_rupay_cashback",
+    "slug": "hsbc-rupay-cashback",
+    "name": "HSBC RuPay Cashback Credit Card",
+    "issuer": "HSBC",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "RuPay",
+    "network_tier": "rupay_select",
+    "eligibility_notes": "Salaried/self-employed in serviceable HSBC India cities.",
+    "tags": [
+      "cashback",
+      "dining",
+      "upi",
+      "lounge-access"
+    ],
+    "joining_fee": 499,
+    "annual_fee": 499,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 200000,
+    "waiver_condition": "Annual fee ₹499 + GST waived on ₹2,00,000 annual spend.",
+    "base_reward_multiplier": 1,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 8,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": "quarter",
+        "note": "Up to 2 domestic airport lounge visits/quarter (check HSBC T&Cs for spend criteria)"
+      },
+      "international": {
+        "visits": 2,
+        "period": "year",
+        "spend_gate_inr": null,
+        "gate_period": null,
+        "note": "Complimentary international lounge visits/year (verify exact count on HSBC T&Cs)"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "dining_pos",
+        "rate_percent": 10,
+        "label": "Dining, Food Delivery & Groceries",
+        "cap_note": "10% cashback on dining, food delivery & groceries; combined domestic cashback capped at ₹400/month"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1,
+        "label": "UPI & All Other Eligible Spends",
+        "cap_note": "1% cashback on UPI Scan & Pay and other spends (shares ₹400/month overall cap)"
+      }
+    ],
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/rupay-cashback-credit-card/",
+    "last_verified": "2026-12-30",
+    "notes": "Best for: UPI + everyday dining/groceries on a low ₹499 fee. Cashback limit: ₹400/month total across all domestic categories (₹4,000/mo at 10%). Limitations: lower monthly cap than HSBC Live+ (₹400 vs ₹1,200); fuel, rent, wallet loads, and govt spends excluded."
   },
   {
     "id": "hsbc_travel_one",
@@ -1357,6 +1600,56 @@ export const cardProfiles = [
     "notes": "Base earn: 2 Air Miles per ₹100 on eligible domestic retail spends. Accelerated travel earn: 5 Air Miles per ₹100 on flight and hotel bookings via the Kotak Unbox portal (1 Air Mile = ₹1 on Kotak Unbox flights/hotels; also transferable to Accor Live Limitless at 2:1, confirmed via kotak.bank.in 2026-12-29, yielding ~₹0.88–₹1.00/Air Mile at ₹1.75–₹2.00/ALL pt; min 1,000 Air Miles, 3–5 working days). Note: international transactions do NOT earn Air Miles on standard Kotak Air+ (confirmed via kotak.bank.in, 2026-12-29). Joining & annual fee: ₹3,000 + GST (waived at ₹4,00,000 annual spend). Welcome benefit: 2,500 Air Miles within 120 days of issuance on payment of joining fee. Lounge access: 4 domestic visits/year (up to 2/quarter) + 2 international Priority Pass visits/year. Fuel surcharge waiver on ₹400–₹7,500 transactions."
   },
   {
+    "id": "kotak_cashback_plus",
+    "slug": "kotak-cashback-plus",
+    "name": "Kotak Cashback+ Credit Card",
+    "issuer": "Kotak Mahindra Bank",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "Visa / RuPay",
+    "network_tier": "standard",
+    "eligibility_notes": "Standard Kotak Mahindra Bank salaried/self-employed eligibility.",
+    "tags": [
+      "cashback",
+      "dining",
+      "fuel",
+      "shopping"
+    ],
+    "joining_fee": 750,
+    "annual_fee": 750,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 200000,
+    "waiver_condition": "Annual fee ₹750 + GST waived on ₹2,00,000 annual spend.",
+    "base_reward_multiplier": 0.5,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": null,
+    "category_rates": [
+      {
+        "category": "dining_pos",
+        "rate_percent": 5,
+        "label": "Online Grocery, Food Delivery & OTT",
+        "cap_note": "5% cashback on online grocery, food delivery, entertainment & OTT (shares ₹750/month cap with 3% fuel)"
+      },
+      {
+        "category": "fuel",
+        "rate_percent": 3,
+        "label": "Fuel Spends",
+        "cap_note": "3% back on fuel + surcharge waiver (shares ₹750/month cap with 5% categories)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 0.5,
+        "label": "All Other Eligible Spends (Incl. UPI)",
+        "cap_note": "0.5% unlimited cashback on other eligible spends"
+      }
+    ],
+    "source_url": "https://www.kotak.bank.in/",
+    "last_verified": "2026-12-30",
+    "notes": "Best for: Online groceries, food delivery, OTT subscriptions & fuel on a ₹750 fee card. Cashback limit: ₹750/month combined cap across 5% and 3% categories. Limitations: 0.5% base rate is lower than SBI Cashback/Axis ACE; no airport lounge access; rent, wallet loads, and govt spends excluded."
+  },
+  {
     "id": "kotak_indianoil",
     "slug": "kotak-indianoil",
     "name": "Kotak IndianOil Credit Card",
@@ -1632,10 +1925,154 @@ export const cardProfiles = [
     "source_url": "https://www.sbicard.com/en/personal/credit-cards/rewards/cashback-sbi-card.page",
     "last_verified": "2026-12-14",
     "notes": "5% cashback on online spends (excluding utilities, rent, fuel, insurance, jewellery, gift cards, wallets, education, railways) capped at ₹5,000 per billing cycle; 1% on offline eligible spends. Excluded from SBI instant bank discount promos."
+  },
+  {
+    "id": "sc_smart",
+    "slug": "standard-chartered-smart",
+    "name": "Standard Chartered Smart Credit Card",
+    "issuer": "Standard Chartered",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "Visa",
+    "network_tier": "standard",
+    "eligibility_notes": "Salaried/self-employed in serviceable Standard Chartered cities.",
+    "tags": [
+      "cashback",
+      "shopping",
+      "utilities"
+    ],
+    "joining_fee": 499,
+    "annual_fee": 499,
+    "fees_gst_inclusive": false,
+    "waiver_spend_threshold": 120000,
+    "waiver_condition": "Annual fee ₹499 + GST waived on ₹1,20,000 spend in the preceding anniversary year.",
+    "base_reward_multiplier": 1,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": null,
+    "category_rates": [
+      {
+        "category": "online_shopping",
+        "rate_percent": 2,
+        "label": "All Online Spends (Incl. Utilities)",
+        "cap_note": "2% cashback on all online spends (capped at ₹1,000/month = ₹50,000 spend)"
+      },
+      {
+        "category": "offline_general",
+        "rate_percent": 1,
+        "label": "Offline & Other Spends",
+        "cap_note": "1% cashback on offline spends (capped at ₹500/month = ₹50,000 spend)"
+      }
+    ],
+    "source_url": "https://www.sc.com/in/credit-cards/smart-credit-card/",
+    "last_verified": "2026-12-30",
+    "notes": "Best for: Flat 2% on all online spends (including online utilities & telecom) on a ₹499 fee card. Cashback limits: ₹1,000/month on online spends + ₹500/month on offline spends (₹1,500/mo total). Limitations: No airport lounge access; fuel transactions earn zero cashback; 3.5% + GST forex markup."
+  },
+  {
+    "id": "yes_kiwi_klick",
+    "slug": "yes-kiwi-klick",
+    "name": "YES Bank Kiwi (Klick) RuPay Credit Card",
+    "issuer": "YES Bank",
+    "bucket": "entry",
+    "card_type": "credit",
+    "network": "RuPay",
+    "network_tier": "rupay_select",
+    "eligibility_notes": "Salaried/self-employed Indian residents; applied via Kiwi app.",
+    "tags": [
+      "cashback",
+      "upi",
+      "lounge-access"
+    ],
+    "joining_fee": 0,
+    "annual_fee": 0,
+    "fees_gst_inclusive": true,
+    "waiver_spend_threshold": null,
+    "waiver_condition": "Lifetime Free base card (₹0). Optional Kiwi Neon membership costs ₹999 + GST/year for 2%–5% milestone tiers & lounge access.",
+    "base_reward_multiplier": 1.5,
+    "base_point_value_inr": 1,
+    "base_is_estimate": 0,
+    "forex_markup_percent": 3.5,
+    "lounge": {
+      "domestic": {
+        "visits": 3,
+        "period": "year",
+        "spend_gate_inr": 50000,
+        "gate_period": "year",
+        "note": "Requires Kiwi Neon (₹999 + GST/yr): unlocks airport lounge visits at ₹50k / ₹1L / ₹1.5L yearly spend tiers"
+      }
+    },
+    "category_rates": [
+      {
+        "category": "offline_general",
+        "rate_percent": 1.5,
+        "label": "UPI Scan & Pay (Offline QR)",
+        "cap_note": "1.5% base cashback (up to 5% with paid Kiwi Neon at ₹1.5L/yr); monthly base UPI cashback capped at 1% of credit limit"
+      },
+      {
+        "category": "online_shopping",
+        "rate_percent": 0.5,
+        "label": "Online UPI Spends",
+        "cap_note": "0.5% cashback on online UPI payments (min 500 Kiwis = ₹125 to redeem)"
+      }
+    ],
+    "source_url": "https://gokiwi.in/",
+    "last_verified": "2026-12-30",
+    "notes": "Best for: Lifetime-free UPI Scan & Pay (1.5% base, up to 5% with ₹999 + GST Kiwi Neon). Cashback limit: monthly base UPI cashback capped at 1% of your credit limit; min ₹125 (500 Kiwis) to redeem. Limitations: 0.5% on online UPI; fuel, utilities, insurance, rent, wallet loads, and govt spends excluded."
   }
 ];
 
 export const exclusions = [
+  {
+    "card_id": "axis_airtel",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel transactions do not earn cashback (1% surcharge waiver on ₹400–₹4,000).",
+    "source_clause": "Airtel Axis T&C",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card"
+  },
+  {
+    "card_id": "axis_airtel",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero cashback and attract a 1% + GST surcharge.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card"
+  },
+  {
+    "card_id": "axis_airtel",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads earn zero cashback and may attract a 1% + GST fee.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card"
+  },
+  {
+    "card_id": "axis_airtel",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends earn zero cashback.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card"
+  },
+  {
+    "card_id": "axis_airtel",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance payments earn zero cashback.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card"
+  },
   {
     "card_id": "amex_mrcc",
     "category": "fuel",
@@ -1759,6 +2196,56 @@ export const exclusions = [
     "source_url": "https://www.au.bank.in/pdf/credit-card/revision-of-ixigo-au-credit-card-usage-tnc.pdf"
   },
   {
+    "card_id": "axis_ace",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel transactions earn zero cashback (1% surcharge waiver on ₹400–₹4,000).",
+    "source_clause": "Axis ACE T&C",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card"
+  },
+  {
+    "card_id": "axis_ace",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero cashback and attract a 1% + GST surcharge.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card"
+  },
+  {
+    "card_id": "axis_ace",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads earn zero cashback and may attract a 1% + GST fee.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card"
+  },
+  {
+    "card_id": "axis_ace",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends earn zero cashback.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card"
+  },
+  {
+    "card_id": "axis_ace",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance spends earn zero cashback.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card"
+  },
+  {
     "card_id": "axis_atlas",
     "category": "fuel",
     "reward_factor": 0,
@@ -1837,6 +2324,46 @@ export const exclusions = [
     "notes": "Cash advances, EMI conversions, and card fees/charges earn zero EDGE Miles.",
     "source_clause": "Axis Bank ATLAS Credit Card T&C — Excluded Categories",
     "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-atlas-credit-card-terms-and-conditions.pdf"
+  },
+  {
+    "card_id": "axis_cashback",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends do not earn cashback.",
+    "source_clause": "Axis Cashback T&C",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-cashback-credit-card"
+  },
+  {
+    "card_id": "axis_cashback",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero cashback and attract a 1% + GST surcharge.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-cashback-credit-card"
+  },
+  {
+    "card_id": "axis_cashback",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads earn zero cashback and may attract a 1% + GST fee.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-cashback-credit-card"
+  },
+  {
+    "card_id": "axis_cashback",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends earn zero cashback.",
+    "source_clause": "Axis Bank MITC",
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-cashback-credit-card"
   },
   {
     "card_id": "axis_flipkart",
@@ -2312,6 +2839,46 @@ export const exclusions = [
     "source_url": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/premier_cc_tariff_mitc.pdf"
   },
   {
+    "card_id": "hsbc_rupay_cashback",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel transactions do not earn cashback.",
+    "source_clause": "HSBC RuPay Cashback T&C",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/rupay-cashback-credit-card/"
+  },
+  {
+    "card_id": "hsbc_rupay_cashback",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero cashback and attract a 1% + GST fee.",
+    "source_clause": "HSBC RuPay Cashback T&C",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/rupay-cashback-credit-card/"
+  },
+  {
+    "card_id": "hsbc_rupay_cashback",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads do not earn cashback.",
+    "source_clause": "HSBC RuPay Cashback T&C",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/rupay-cashback-credit-card/"
+  },
+  {
+    "card_id": "hsbc_rupay_cashback",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government payments do not earn cashback.",
+    "source_clause": "HSBC RuPay Cashback T&C",
+    "source_url": "https://www.hsbc.bank.in/credit-cards/products/rupay-cashback-credit-card/"
+  },
+  {
     "card_id": "hsbc_travel_one",
     "category": "fuel",
     "reward_factor": 0,
@@ -2606,6 +3173,36 @@ export const exclusions = [
     "source_url": "https://www.kotak.bank.in/"
   },
   {
+    "card_id": "kotak_cashback_plus",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments earn zero cashback and attract a 1% + GST fee.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_cashback_plus",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads earn zero cashback and may attract a 1% + GST fee.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
+    "card_id": "kotak_cashback_plus",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends earn zero cashback.",
+    "source_clause": "Kotak Credit Card T&C",
+    "source_url": "https://www.kotak.bank.in/"
+  },
+  {
     "card_id": "kotak_indianoil",
     "category": "rent",
     "reward_factor": 0,
@@ -2834,10 +3431,92 @@ export const exclusions = [
     "notes": "Rent payments excluded from cashback.",
     "source_clause": "Cashback SBI Card T&C",
     "source_url": "https://www.sbicard.com/en/personal/credit-cards/rewards/cashback-sbi-card.page"
+  },
+  {
+    "card_id": "sc_smart",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel transactions do not earn cashback.",
+    "source_clause": "Standard Chartered Smart Credit Card T&C",
+    "source_url": "https://www.sc.com/in/credit-cards/smart-credit-card/"
+  },
+  {
+    "card_id": "yes_kiwi_klick",
+    "category": "fuel",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Fuel spends do not earn Kiwis/cashback.",
+    "source_clause": "Kiwi / YES Bank T&C",
+    "source_url": "https://gokiwi.in/"
+  },
+  {
+    "card_id": "yes_kiwi_klick",
+    "category": "utilities",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Utility transactions do not earn Kiwis/cashback.",
+    "source_clause": "Kiwi / YES Bank T&C",
+    "source_url": "https://gokiwi.in/"
+  },
+  {
+    "card_id": "yes_kiwi_klick",
+    "category": "insurance",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Insurance payments do not earn Kiwis/cashback.",
+    "source_clause": "Kiwi / YES Bank T&C",
+    "source_url": "https://gokiwi.in/"
+  },
+  {
+    "card_id": "yes_kiwi_klick",
+    "category": "rent",
+    "reward_factor": 0,
+    "extra_fee_percent": 1,
+    "extra_fee_cap_inr": null,
+    "notes": "Rent payments do not earn cashback and may attract a surcharge.",
+    "source_clause": "Kiwi / YES Bank T&C",
+    "source_url": "https://gokiwi.in/"
+  },
+  {
+    "card_id": "yes_kiwi_klick",
+    "category": "wallet_load",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Wallet loads do not earn Kiwis/cashback.",
+    "source_clause": "Kiwi / YES Bank T&C",
+    "source_url": "https://gokiwi.in/"
+  },
+  {
+    "card_id": "yes_kiwi_klick",
+    "category": "government_payment",
+    "reward_factor": 0,
+    "extra_fee_percent": null,
+    "extra_fee_cap_inr": null,
+    "notes": "Government spends do not earn Kiwis/cashback.",
+    "source_clause": "Kiwi / YES Bank T&C",
+    "source_url": "https://gokiwi.in/"
   }
 ];
 
 export const offers = [
+  {
+    "card_id": "axis_airtel",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": 1,
+    "value_description": "Welcome benefit: ₹500 Amazon e-voucher on first transaction within 30 days of card issuance.",
+    "value_type": "voucher",
+    "estimated_value_inr": 500,
+    "source_url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card"
+  },
   {
     "card_id": "amex_mrcc",
     "offer_type": "other",
@@ -3015,6 +3694,18 @@ export const offers = [
     "value_type": "lounge",
     "estimated_value_inr": null,
     "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card"
+  },
+  {
+    "card_id": "axis_cashback",
+    "offer_type": "other",
+    "condition_type": "flat",
+    "spend_threshold": null,
+    "frequency": "per_booking",
+    "cap_count": 1,
+    "value_description": "Welcome benefit: 5,000 EDGE Reward points (worth ₹1,000) on first transaction within 30 days.",
+    "value_type": "points",
+    "estimated_value_inr": 1000,
+    "source_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-cashback-credit-card"
   },
   {
     "card_id": "axis_horizon",
@@ -3919,5 +4610,17 @@ export const offers = [
     "value_description": "Annual milestone: ₹2,000 e-gift voucher (Aditya Birla Fashion / Yatra / Bata) on ₹3 Lakh annual spend.",
     "estimated_value_inr": 2000,
     "source_url": "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card-octane.page"
+  },
+  {
+    "card_id": "yes_kiwi_klick",
+    "offer_type": "other",
+    "condition_type": "with_spend",
+    "spend_threshold": 150000,
+    "frequency": "yearly",
+    "cap_count": 1,
+    "value_description": "Kiwi Neon tier (₹999 + GST/yr): boosts Scan & Pay to 2% base, 3% at ₹50k/yr, 4% at ₹1L/yr, and 5% at ₹1.5L/yr.",
+    "value_type": "points",
+    "estimated_value_inr": null,
+    "source_url": "https://gokiwi.in/"
   }
 ];

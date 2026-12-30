@@ -28,6 +28,10 @@ export const cardProfile = {
   "base_is_estimate": 0,
   "forex_markup_percent": 3.5,
   "accelerated_category_rate": 5,
+  "category_rates": [
+    { "category": "online_shopping", "rate_percent": 5.0, "label": "10 Partner Merchants (Amazon, Flipkart, Myntra, Swiggy, Zomato, etc.)", "cap_note": "5% cashback (CashPoints) capped at ₹1,000/month" },
+    { "category": "offline_general", "rate_percent": 1.0, "label": "Other Eligible Spends", "cap_note": "1% cashback capped at ₹1,000/month (₹2,000/mo combined max)" }
+  ],
   "fees_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
   "rewards_mitc_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
   "source_url": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
