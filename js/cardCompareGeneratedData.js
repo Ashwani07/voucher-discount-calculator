@@ -2,7 +2,7 @@
 // GENERATED FILE — do not hand-edit.
 // Source of truth is cardCompareEntries/*.js (one file per card).
 // Regenerate with: node cardCompareBuildData.js
-// Generated: 2026-12-30T16:05:49.919Z
+// Generated: 2026-12-31T07:58:03.251Z
 
 export const cardProfiles = [
   {
@@ -1913,18 +1913,18 @@ export const cardProfiles = [
         "category": "online_shopping",
         "rate_percent": 5,
         "label": "Online Shopping",
-        "cap_note": "5% cashback on online spends without merchant restriction, capped at ₹5,000/month (₹1L spend)"
+        "cap_note": "5% cashback on online spends without merchant restriction, capped at ₹2,000/month (₹40,000 spend)"
       },
       {
         "category": "offline_general",
         "rate_percent": 1,
         "label": "Offline Shopping / General",
-        "cap_note": "1% cashback on offline spends"
+        "cap_note": "1% cashback on offline spends, capped at ₹2,000/month (₹4,000/mo combined max)"
       }
     ],
     "source_url": "https://www.sbicard.com/en/personal/credit-cards/rewards/cashback-sbi-card.page",
-    "last_verified": "2026-12-14",
-    "notes": "5% cashback on online spends (excluding utilities, rent, fuel, insurance, jewellery, gift cards, wallets, education, railways) capped at ₹5,000 per billing cycle; 1% on offline eligible spends. Excluded from SBI instant bank discount promos."
+    "last_verified": "2026-12-31",
+    "notes": "5% cashback on online spends (excluding utilities, rent, fuel, insurance, jewellery, gift cards, wallets, education, railways) capped at ₹2,000 per billing cycle (max ₹40K spend); 1% on offline eligible spends capped at ₹2,000 per billing cycle (₹4,000/mo combined, effective 1 Apr 2026). Excluded from SBI instant bank discount promos."
   },
   {
     "id": "sc_smart",
